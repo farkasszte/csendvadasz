@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 116">
+  <!-- Legs. -->
+  <rect x="48" y="86" width="20" height="28" rx="9" fill="#7a5a44"/>
+  <rect x="94" y="86" width="20" height="28" rx="9" fill="#5c4334"/>
+  <ellipse cx="58" cy="112" rx="12" ry="5" fill="#5c4334"/>
+  <ellipse cx="104" cy="112" rx="12" ry="5" fill="#5c4334"/>
+  <!-- Body. -->
+  <ellipse cx="82" cy="70" rx="44" ry="32" fill="#8a6a4f"/>
+  <path d="M38 70 A 44 32 0 0 0 126 70 A 44 32 0 0 0 38 70 Z" fill="#2b2b3a" opacity="0.1"/>
+  <ellipse cx="92" cy="88" rx="30" ry="12" fill="#c9a27a"/>
+  <!-- Ears. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <circle cx="112" cy="30" r="9" fill="#7a5a44"/>
+    <circle cx="112" cy="30" r="4.5" fill="#c9a27a"/>
+    <circle cx="132" cy="36" r="9" fill="#7a5a44"/>
+    <circle cx="132" cy="36" r="4.5" fill="#c9a27a"/>
+  </g>
+  <!-- Head. -->
+  <circle cx="124" cy="52" r="21" fill="#8a6a4f"/>
+  <circle cx="124" cy="52" r="21" fill="#2b2b3a" opacity="0.05"/>
+  <!-- Muzzle. -->
+  <ellipse cx="140" cy="60" rx="12" ry="9" fill="#c9a27a"/>
+  <ellipse cx="148" cy="56" rx="5" ry="4" fill="#5c4334"/>
+  <path d="M142 66 Q 146 70, 149 64" fill="none" stroke="#5c4334" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Signature eye. -->
+  <circle cx="130" cy="46" r="4" fill="#2b2b3a"/>
+  <circle cx="128.7" cy="44.7" r="1.1" fill="#ffffff"/>
+  <ellipse cx="124" cy="60" rx="4.6" ry="3" fill="#ff7a8a" opacity="0.4"/>
+</svg>

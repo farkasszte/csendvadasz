@@ -1,8 +1,9 @@
 # Csendvadász
 
 Nyugodt jelenet a tanterem kivetítőjén: szavanna, korallzátony, mélyűr,
-dinoszauruszok kora, erdei tisztás, dzsungel, jeges tenger vagy mitikus völgy
-(tündér, sárkány, egyszarvú, sellő) — ahol félénk állatok jönnek elő, minél
+dinoszauruszok kora, erdei tisztás, dzsungel, jeges tenger, mitikus völgy
+(tündér, sárkány, egyszarvú, sellő) vagy magyar népmesék (csodaszarvas, turul,
+táltos paripa) — ahol félénk állatok jönnek elő, minél
 tovább marad csendes a terem. Ha túl hangos a terem,
 rejtve maradnak, míg újra csend nem lesz.
 

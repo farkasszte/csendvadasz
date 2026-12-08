@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 240">
+  <!-- A clump of reeds, rooted on the bottom edge so the Scene can sway it. -->
+  <g fill="#8f9c5e">
+    <path d="M28 240 C 24 190, 20 150, 16 118 C 22 126, 26 160, 32 196 Z"/>
+    <path d="M46 240 C 46 186, 48 140, 52 104 C 56 142, 56 190, 54 240 Z"/>
+    <path d="M64 240 C 68 196, 76 158, 86 130 C 84 170, 76 206, 70 240 Z"/>
+    <path d="M96 240 C 102 200, 110 172, 122 152 C 114 186, 106 214, 102 240 Z"/>
+  </g>
+  <g fill="#a8b978">
+    <path d="M36 240 C 34 198, 32 166, 30 140 C 34 168, 40 200, 42 240 Z"/>
+    <path d="M56 240 C 58 192, 62 156, 68 128 C 66 168, 62 204, 60 240 Z"/>
+    <path d="M84 240 C 86 204, 92 176, 100 156 C 94 186, 90 212, 88 240 Z"/>
+  </g>
+  <!-- Seed heads. -->
+  <g fill="#7a5a3d" opacity="0.75">
+    <ellipse cx="16" cy="116" rx="4" ry="12" transform="rotate(-12 16 116)"/>
+    <ellipse cx="52" cy="102" rx="4" ry="13" transform="rotate(6 52 102)"/>
+    <ellipse cx="86" cy="128" rx="4" ry="12" transform="rotate(16 86 128)"/>
+    <ellipse cx="122" cy="150" rx="4" ry="11" transform="rotate(22 122 150)"/>
+  </g>
+</svg>

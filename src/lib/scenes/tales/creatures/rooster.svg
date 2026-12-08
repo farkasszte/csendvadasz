@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104">
+  <!-- Tail: three long sickle feathers rising from the rump. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 90%">
+    <path d="M40 60 C 30 44, 18 30, 8 20 C 6 26, 12 36, 20 46 C 26 54, 32 60, 40 64 Z" fill="#4f7a4a"/>
+    <path d="M40 64 C 28 54, 16 44, 6 38 C 6 45, 16 56, 28 66 Z" fill="#3f6b40"/>
+    <path d="M40 68 C 30 66, 18 62, 8 58 C 12 66, 24 74, 38 76 Z" fill="#3f6b40"/>
+  </g>
+  <!-- Legs, feet on the bottom edge of the box. -->
+  <rect x="52" y="82" width="3.5" height="16" rx="1.7" fill="#e9a93c"/>
+  <path d="M46 100 C 46 97.5, 49 96.5, 53.8 96.5 L 59 96.5 C 62 96.5, 62 100, 59 100 Z" fill="#e9a93c"/>
+  <rect x="64" y="82" width="3.5" height="16" rx="1.7" fill="#d9972f"/>
+  <path d="M58 100 C 58 97.5, 61 96.5, 65.8 96.5 L 71 96.5 C 74 96.5, 74 100, 71 100 Z" fill="#d9972f"/>
+  <!-- Body, wing, breast. -->
+  <ellipse cx="62" cy="66" rx="28" ry="21" fill="#c9483a"/>
+  <path d="M34 66 A 28 21 0 0 0 90 66 A 28 21 0 0 0 34 66 Z" fill="#2b2b3a" opacity="0.1"/>
+  <ellipse cx="47" cy="70" rx="13" ry="9" fill="#a83a2e"/>
+  <ellipse cx="47" cy="70" rx="13" ry="9" fill="#2b2b3a" opacity="0.12"/>
+  <ellipse cx="74" cy="74" rx="17" ry="12" fill="#e8b07a"/>
+  <path d="M57 74 A 17 12 0 0 0 91 74 A 17 12 0 0 0 57 74 Z" fill="#2b2b3a" opacity="0.08"/>
+  <!-- Neck and head. -->
+  <path d="M70 50 C 70 40, 76 34, 84 34 L 92 40 C 92 52, 86 60, 78 64 Z" fill="#c9483a"/>
+  <circle cx="86" cy="36" r="14" fill="#c9483a"/>
+  <circle cx="86" cy="36" r="14" fill="#2b2b3a" opacity="0.06"/>
+  <!-- Comb and wattle. -->
+  <path d="M76 24 C 76 18, 80 16, 82 19 C 82 14, 87 13, 89 17 C 91 13, 96 15, 95 20 C 98 20, 98 25, 94 26 Z" fill="#e05a3f"/>
+  <ellipse cx="92" cy="52" rx="4.5" ry="6.5" fill="#e05a3f"/>
+  <!-- Beak. -->
+  <path d="M98 33 L 108 37 L 98 41 Z" fill="#e9a93c"/>
+  <!-- Signature eye. -->
+  <circle cx="88" cy="32" r="3.6" fill="#2b2b3a"/>
+  <circle cx="86.9" cy="30.9" r="1" fill="#ffffff"/>
+  <ellipse cx="82" cy="44" rx="4" ry="2.6" fill="#ff7a8a" opacity="0.55"/>
+</svg>

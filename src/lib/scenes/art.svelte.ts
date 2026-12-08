@@ -77,6 +77,12 @@ const loaders: Record<SceneId, () => Promise<SceneArt>> = {
       listeningArt: art.LISTENING_ART,
       ambientArt: art.AMBIENT_ART,
     })),
+  tales: () =>
+    import("./tales/artwork").then((art) => ({
+      creatureArt: art.CREATURE_ART,
+      listeningArt: art.LISTENING_ART,
+      ambientArt: art.AMBIENT_ART,
+    })),
   halloween: () =>
     import("./halloween/artwork").then((art) => ({
       creatureArt: art.CREATURE_ART,

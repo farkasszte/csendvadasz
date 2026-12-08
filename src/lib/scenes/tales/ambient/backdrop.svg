@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="tales-backdrop-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fc0da"/>
+      <stop offset="0.45" stop-color="#cfe0e6"/>
+      <stop offset="0.78" stop-color="#f6d9a0"/>
+      <stop offset="1" stop-color="#f2c98a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- A late afternoon sky, warm at the horizon. -->
+  <rect width="1920" height="1080" fill="url(#tales-backdrop-sky)"/>
+
+  <!-- The sun, low on the left, clear of the middle of the sky. -->
+  <circle cx="250" cy="240" r="120" fill="#ffd166" opacity="0.22"/>
+  <circle cx="250" cy="240" r="72" fill="#ffe0a0" opacity="0.9"/>
+
+  <!-- Two soft clouds on the right, far from where a Note goes. -->
+  <ellipse cx="1560" cy="210" rx="150" ry="34" fill="#f7ead0" opacity="0.85"/>
+  <ellipse cx="1610" cy="190" rx="86" ry="30" fill="#f7ead0" opacity="0.85"/>
+  <ellipse cx="1760" cy="150" rx="110" ry="26" fill="#f7ead0" opacity="0.7"/>
+
+  <!-- Far hills. -->
+  <path d="M0 560 C 220 500, 420 520, 620 548 C 840 578, 1080 520, 1320 540 C 1560 560, 1740 528, 1920 556 L 1920 700 L 0 700 Z" fill="#c2cf9f"/>
+  <path d="M0 600 C 260 556, 520 584, 760 600 C 1020 618, 1260 572, 1500 592 C 1680 606, 1820 588, 1920 600 L 1920 700 L 0 700 Z" fill="#b3c491"/>
+
+  <!-- The wood at the far edge of the village. -->
+  <path d="M0 636 C 60 618, 120 632, 176 620 C 232 608, 268 628, 322 622 C 380 616, 420 634, 470 628 L 470 700 L 0 700 Z" fill="#8ba576"/>
+  <path d="M1180 640 C 1240 620, 1300 636, 1360 624 C 1420 612, 1470 630, 1530 622 C 1600 612, 1660 632, 1720 624 C 1790 614, 1850 632, 1920 626 L 1920 700 L 1180 700 Z" fill="#8ba576"/>
+
+  <!-- The village: two cottages, the nearer one with a chimney. -->
+  <g>
+    <!-- The far cottage. -->
+    <rect x="700" y="640" width="150" height="60" fill="#f4ead3"/>
+    <rect x="700" y="640" width="150" height="60" fill="#2b2b3a" opacity="0.06"/>
+    <path d="M688 642 L 775 600 L 862 642 Z" fill="#b07f3f"/>
+    <path d="M688 642 L 775 600 L 862 642 Z" fill="#2b2b3a" opacity="0.12"/>
+    <rect x="742" y="664" width="24" height="36" fill="#7a5a3d"/>
+    <rect x="792" y="656" width="22" height="18" fill="#9fc0da"/>
+
+    <!-- The near cottage with the swept roof. -->
+    <rect x="300" y="656" width="230" height="86" fill="#f4ead3"/>
+    <rect x="300" y="712" width="230" height="30" fill="#2b2b3a" opacity="0.08"/>
+    <path d="M282 660 L 415 592 L 548 660 Z" fill="#b07f3f"/>
+    <path d="M282 660 L 415 592 L 548 660 Z" fill="#2b2b3a" opacity="0.1"/>
+    <path d="M300 660 L 415 600 L 530 660" fill="none" stroke="#8c6230" stroke-width="6" opacity="0.5"/>
+    <rect x="360" y="686" width="30" height="56" rx="3" fill="#7a5a3d"/>
+    <rect x="424" y="676" width="34" height="28" fill="#9fc0da"/>
+    <rect x="424" y="676" width="34" height="28" fill="none" stroke="#7a5a3d" stroke-width="4"/>
+    <rect x="486" y="686" width="28" height="24" fill="#9fc0da"/>
+    <rect x="486" y="686" width="28" height="24" fill="none" stroke="#7a5a3d" stroke-width="4"/>
+    <!-- Chimney. -->
+    <rect x="470" y="600" width="26" height="44" fill="#8c6230"/>
+    <rect x="466" y="596" width="34" height="10" rx="3" fill="#7a5a3d"/>
+  </g>
+
+  <!-- The sweep well at the edge of the road. -->
+  <g>
+    <rect x="944" y="676" width="14" height="76" rx="4" fill="#7a5a3d"/>
+    <rect x="1030" y="690" width="14" height="62" rx="4" fill="#7a5a3d"/>
+    <path d="M952 676 L 1014 622 L 1022 632 L 960 686 Z" fill="#8c6230"/>
+    <path d="M1014 622 L 1014 700" stroke="#5c4334" stroke-width="5" stroke-linecap="round"/>
+    <rect x="1004" y="700" width="20" height="18" rx="3" fill="#a8804d"/>
+  </g>
+
+  <!-- The road, from the village down to the bottom of the Scene. -->
+  <path d="M520 742 C 640 800, 760 880, 900 1080 L 1180 1080 C 1040 900, 760 800, 560 742 Z" fill="#d8b98c"/>
+  <path d="M520 742 C 640 800, 760 880, 900 1080 L 1180 1080 C 1040 900, 760 800, 560 742 Z" fill="#2b2b3a" opacity="0.05"/>
+
+  <!-- The ground: a meadow running from the village to the bottom edge. -->
+  <path d="M0 700 C 240 686, 460 706, 700 700 C 980 692, 1240 710, 1500 700 C 1700 692, 1830 706, 1920 700 L 1920 1080 L 0 1080 Z" fill="#a8c07a"/>
+  <path d="M0 720 C 300 706, 620 726, 900 718 C 1200 710, 1520 726, 1920 716 L 1920 760 L 0 760 Z" fill="#2b2b3a" opacity="0.05"/>
+
+  <!-- The pond, below the wood on the right. -->
+  <ellipse cx="1420" cy="766" rx="230" ry="52" fill="#7fa5b4"/>
+  <ellipse cx="1420" cy="762" rx="212" ry="44" fill="#9cc4d4"/>
+  <ellipse cx="1370" cy="752" rx="90" ry="14" fill="#c3dde6" opacity="0.8"/>
+  <ellipse cx="1470" cy="774" rx="70" ry="10" fill="#c3dde6" opacity="0.6"/>
+
+  <!-- Grass tufts, so the meadow is not a flat field. -->
+  <g fill="#8fae64" opacity="0.9">
+    <path d="M120 780 q 6 -18 12 0 q 4 -14 10 0 z"/>
+    <path d="M420 812 q 7 -20 14 0 q 5 -16 12 0 z"/>
+    <path d="M760 860 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M1180 906 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M1720 830 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M160 980 q 10 -26 20 0 q 8 -22 18 0 z"/>
+    <path d="M640 1010 q 10 -26 20 0 q 8 -22 18 0 z"/>
+    <path d="M1460 1040 q 10 -26 20 0 q 8 -22 18 0 z"/>
+  </g>
+</svg>

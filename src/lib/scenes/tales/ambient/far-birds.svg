@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 90">
+  <!-- A far skein of cranes: flat silhouettes, no detail, never a Creature. -->
+  <g fill="#6f7a84" opacity="0.7">
+    <path d="M20 40 q 10 -8 20 0 q 10 -8 20 0 q -10 -4 -20 4 q -10 -8 -20 -4 z"/>
+    <path d="M70 26 q 9 -7 18 0 q 9 -7 18 0 q -9 -4 -18 4 q -9 -8 -18 -4 z"/>
+    <path d="M118 44 q 10 -8 20 0 q 10 -8 20 0 q -10 -4 -20 4 q -10 -8 -20 -4 z"/>
+    <path d="M170 22 q 9 -7 18 0 q 9 -7 18 0 q -9 -4 -18 4 q -9 -8 -18 -4 z"/>
+    <path d="M212 52 q 9 -7 18 0 q 9 -7 18 0 q -9 -4 -18 4 q -9 -8 -18 -4 z"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 88">
+  <!-- Curly tail. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M22 52 C 12 48, 6 52, 8 58 C 10 63, 18 62, 18 56 C 18 52, 13 51, 12 55" fill="none" stroke="#c98f5c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Little legs, feet on the bottom edge. -->
+  <rect x="32" y="70" width="7" height="16" rx="3.5" fill="#c98f5c"/>
+  <rect x="52" y="70" width="7" height="16" rx="3.5" fill="#b8801a"/>
+  <ellipse cx="35" cy="84" rx="8" ry="4" fill="#b8801a"/>
+  <ellipse cx="55" cy="84" rx="8" ry="4" fill="#c98f5c"/>
+  <!-- The round dumpling body. -->
+  <circle cx="46" cy="46" r="30" fill="#e6b071"/>
+  <path d="M46 16 A 30 30 0 0 0 46 76 A 30 30 0 0 0 46 16 Z" fill="#2b2b3a" opacity="0.07"/>
+  <ellipse cx="46" cy="62" rx="21" ry="11" fill="#f4e3c4"/>
+  <!-- Ears. -->
+  <path d="M60 22 C 62 12, 70 12, 70 22 Z" fill="#d99a55"/>
+  <!-- Snout with two nostrils. -->
+  <ellipse cx="72" cy="46" rx="9" ry="7" fill="#f0cfa6"/>
+  <circle cx="70" cy="45" r="1.5" fill="#7a5a44"/>
+  <circle cx="75" cy="45" r="1.5" fill="#7a5a44"/>
+  <!-- Signature eye. -->
+  <circle cx="60" cy="38" r="3.4" fill="#2b2b3a"/>
+  <circle cx="58.9" cy="36.9" r="1" fill="#ffffff"/>
+  <ellipse cx="52" cy="48" rx="4" ry="2.6" fill="#ff7a8a" opacity="0.5"/>
+</svg>

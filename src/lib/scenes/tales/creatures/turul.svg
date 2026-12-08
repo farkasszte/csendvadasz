@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 170">
+  <!-- The far wing. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 60% 90%">
+    <path d="M120 74 C 96 46, 62 26, 20 18 C 50 40, 78 62, 96 80 C 70 76, 44 78, 22 86 C 56 96, 90 94, 116 88 Z" fill="#7a5a3d"/>
+  </g>
+  <!-- Tail fan. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 10%">
+    <path d="M132 96 C 110 112, 88 122, 62 124 C 84 130, 112 124, 138 108 Z" fill="#8a6a4f"/>
+    <path d="M130 90 C 108 96, 84 98, 58 96 C 84 106, 112 104, 136 98 Z" fill="#a87a34"/>
+  </g>
+  <!-- Body. -->
+  <ellipse cx="150" cy="86" rx="42" ry="26" fill="#8a6a4f"/>
+  <ellipse cx="156" cy="94" rx="26" ry="14" fill="#f4e3c4"/>
+  <!-- The near wing, swept back. -->
+  <path d="M150 74 C 168 52, 196 38, 232 34 C 210 54, 188 70, 174 82 C 196 80, 216 82, 236 90 C 208 100, 178 100, 158 92 Z" fill="#a87a34"/>
+  <path d="M162 78 C 180 60, 204 48, 230 44 C 206 60, 186 72, 174 82 Z" fill="#c9a878" opacity="0.7"/>
+  <!-- Head. -->
+  <circle cx="192" cy="78" r="17" fill="#f4e3c4"/>
+  <!-- Hooked beak. -->
+  <path d="M206 74 C 218 74, 226 80, 224 88 C 218 84, 212 82, 206 82 Z" fill="#e0a33c"/>
+  <!-- Crest. -->
+  <path d="M186 62 C 184 52, 190 46, 196 50 C 192 54, 192 58, 194 62 Z" fill="#c9a878"/>
+  <!-- Signature eye. -->
+  <circle cx="198" cy="74" r="3.4" fill="#2b2b3a"/>
+  <circle cx="196.9" cy="72.9" r="0.95" fill="#ffffff"/>
+</svg>

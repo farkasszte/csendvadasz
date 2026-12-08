@@ -15,6 +15,7 @@ import { MYTHICAL_ROSTER } from "./mythical/roster";
 import { PREHISTORIC_ROSTER } from "./prehistoric/roster";
 import { REEF_ROSTER } from "./reef/roster";
 import { SAVANNA_ROSTER } from "./savanna/roster";
+import { TALES_ROSTER } from "./tales/roster";
 import { SPACE_ROSTER } from "./space/roster";
 import { ANIMATABLE_PARTS, type CreatureDef, type SceneId } from "./types";
 
@@ -27,6 +28,7 @@ const ROSTERS: Record<SceneId, CreatureDef[]> = {
   jungle: JUNGLE_ROSTER,
   arctic: ARCTIC_ROSTER,
   mythical: MYTHICAL_ROSTER,
+  tales: TALES_ROSTER,
   halloween: HALLOWEEN_ROSTER,
 };
 

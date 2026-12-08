@@ -1,0 +1,125 @@
+/* The tales Scene's own styles: its Ambient Life, its page colour and its
+   Too Loud haze. Its Creatures are drawn as the savanna's are and move with
+   the shared part animations (routes/layout.css, scenes/savanna/creatures.css).
+   Everything here is prefixed `tales-`, so nothing reaches another Scene. */
+
+/* --- Ambient Life -------------------------------------------------------- */
+
+@keyframes tales-reed {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.tales-reed {
+  animation-name: tales-reed;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  transform-origin: 50% 100%;
+}
+
+/* Fireflies drift a little and dim as they go, never flashing. */
+@keyframes tales-firefly {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.15;
+  }
+  25% {
+    transform: translate3d(9%, -14%, 0);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate3d(18%, -6%, 0);
+    opacity: 0.45;
+  }
+  75% {
+    transform: translate3d(8%, -19%, 0);
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.15;
+  }
+}
+
+.tales-firefly {
+  animation-name: tales-firefly;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* A far skein of cranes crosses the whole sky, very slowly. */
+@keyframes tales-birds {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(480%);
+  }
+}
+
+.tales-birds {
+  animation: tales-birds 190s linear infinite;
+  animation-delay: -40s;
+}
+
+/* --- The page, and Too Loud ---------------------------------------------- */
+
+/* The page behind the Scene, so a phone's over-scroll is warm meadow too. */
+html:has(.scene-stage[data-scene="tales"]),
+html:has(.scene-stage[data-scene="tales"]) body {
+  background: #a8c07a;
+}
+
+html[data-scene="tales"]:not(:has(.scene-stage)) body {
+  background: #f2c98a;
+}
+
+.scene-stage[data-scene="tales"][data-murky="true"] {
+  filter: saturate(0.62) brightness(0.93) blur(1px);
+}
+
+/* Too Loud rolls a warm dusk haze in off the fields. */
+.scene-stage[data-scene="tales"] .too-loud-veil {
+  background:
+    radial-gradient(
+      ellipse 60% 18% at 25% 74%,
+      rgb(246 226 186 / 0.92),
+      rgb(246 226 186 / 0) 70%
+    ),
+    radial-gradient(
+      ellipse 55% 16% at 74% 66%,
+      rgb(246 226 186 / 0.88),
+      rgb(246 226 186 / 0) 70%
+    ),
+    linear-gradient(
+      to top,
+      #f0d7a8 0%,
+      #f0d7a8 30%,
+      rgb(240 215 168 / 0.55) 100%
+    );
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.scene-stage[data-scene="tales"][data-murky="true"] .too-loud-veil {
+  opacity: 0.4;
+}
+
+/* When animals run away the freeze and the bolting carry the message, so the
+   haze is only a hint. */
+.scene-stage[data-scene="tales"][data-scares="true"][data-murky="true"] {
+  filter: saturate(0.85) brightness(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tales-reed,
+  .tales-firefly,
+  .tales-birds {
+    animation: none;
+  }
+}

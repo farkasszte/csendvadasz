@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <!-- Fireflies over the meadow: soft lights, never the signature eye. -->
+  <g fill="#ffe9a8">
+    <circle cx="18" cy="26" r="4" opacity="0.9"/>
+    <circle cx="52" cy="18" r="3" opacity="0.7"/>
+    <circle cx="66" cy="46" r="3.6" opacity="0.85"/>
+    <circle cx="34" cy="58" r="3.2" opacity="0.75"/>
+    <circle cx="10" cy="52" r="2.4" opacity="0.6"/>
+  </g>
+  <g fill="#ffd166" opacity="0.35">
+    <circle cx="18" cy="26" r="8"/>
+    <circle cx="66" cy="46" r="7"/>
+    <circle cx="52" cy="18" r="6"/>
+    <circle cx="34" cy="58" r="6"/>
+  </g>
+</svg>

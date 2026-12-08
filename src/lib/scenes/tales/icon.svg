@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs><clipPath id="icon-tales-tile"><rect width="48" height="48" rx="11"/></clipPath></defs>
+  <g clip-path="url(#icon-tales-tile)">
+    <rect width="48" height="48" fill="#f6d9a0"/>
+    <circle cx="12" cy="13" r="6" fill="#ffe0a0"/>
+    <path d="M0 27c12-4 30-4 48 0v21H0Z" fill="#b3c491"/>
+    <path d="M0 32c12-3 30-3 48 0v16H0Z" fill="#a8c07a"/>
+    <rect x="18" y="25" width="16" height="11" fill="#f4ead3"/>
+    <path d="M16 26 26 18 36 26Z" fill="#b07f3f"/>
+    <rect x="24" y="29" width="4" height="7" fill="#7a5a3d"/>
+    <path d="M11 40h26" stroke="#d8b98c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

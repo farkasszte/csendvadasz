@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 124">
+  <!-- Long legs, feet on the bottom edge. -->
+  <rect x="66" y="82" width="3.4" height="40" rx="1.7" fill="#e0553f"/>
+  <path d="M60 122 C 60 119.8, 63 119, 67 119 L 73 119 C 76 119, 76 122, 73 122 Z" fill="#e0553f"/>
+  <rect x="80" y="82" width="3.4" height="40" rx="1.7" fill="#c9483a"/>
+  <path d="M76 122 C 76 119.8, 79 119, 83 119 L 89 119 C 92 119, 92 122, 89 122 Z" fill="#c9483a"/>
+  <!-- Body. -->
+  <ellipse cx="70" cy="66" rx="30" ry="22" fill="#f4f1de"/>
+  <path d="M40 66 A 30 22 0 0 0 100 66 A 30 22 0 0 0 40 66 Z" fill="#2b2b3a" opacity="0.07"/>
+  <!-- Tail feathers. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M46 62 C 34 60, 22 64, 14 72 C 26 76, 40 74, 50 68 Z" fill="#3d4050"/>
+  </g>
+  <!-- Wing with black tips. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 100% 0%">
+    <path d="M44 60 C 58 52, 76 54, 88 62 C 78 76, 58 78, 44 70 Z" fill="#e9e6d8"/>
+    <path d="M50 66 C 62 60, 78 62, 88 64 C 80 74, 62 76, 50 66 Z" fill="#3d4050"/>
+  </g>
+  <!-- Neck and head. -->
+  <path d="M92 58 C 96 44, 100 34, 96 26 L 86 30 C 88 40, 86 52, 84 60 Z" fill="#f4f1de"/>
+  <circle cx="92" cy="22" r="10" fill="#f4f1de"/>
+  <!-- Red beak. -->
+  <path d="M100 20 L 118 24 L 100 28 Z" fill="#e0553f"/>
+  <!-- Signature eye. -->
+  <circle cx="94" cy="19" r="2.8" fill="#2b2b3a"/>
+  <circle cx="93.2" cy="18.2" r="0.8" fill="#ffffff"/>
+</svg>
