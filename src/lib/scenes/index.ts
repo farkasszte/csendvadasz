@@ -246,8 +246,10 @@ export const SCENES: Record<SceneId, SceneDef> = {
     departure: "run",
     whilePaused: "listen",
     note: HUNGARY_NOTE,
-    // A tó a háttérben: a rét mélységeit kihagyja, hogy senki ne álljon a vízbe.
-    keepOut: { xMin: 0.62, xMax: 0.86, yMin: 0.657, yMax: 0.754 },
+    // A rét járható része a tó innenső partjától indul. A tó és a fölötte lévő
+    // sáv díszlet: a horizont (0,648) fölött nincs talaj, ezért az ott álló
+    // állat a levegőben lógna, a tó tetején pedig a vízen járna.
+    keepOut: { xMin: 0, xMax: 1, yMin: 0.62, yMax: 0.762 },
     isNew: true,
   },
   halloween: {
