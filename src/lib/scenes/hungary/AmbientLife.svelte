@@ -28,12 +28,22 @@
     { x: 88, base: 0.6, size: 4.2, layer: 1160, sway: 12, delay: -7 },
   ];
 
-  /** Fireflies: slow, soft lights over the meadow, well behind the animals. */
+  /**
+   * Fireflies: single dots scattered over the meadow rather than copies of one
+   * cluster — an even row of identical groups reads as a pattern, and the gold
+   * of a Rare Creature's glow must not be mistaken for scenery. Kept small,
+   * low and slow: they sit behind the animals and never pull the eye.
+   */
   const fireflies = [
-    { x: 22, base: 26, size: 5, delay: 0, duration: 14 },
-    { x: 45, base: 18, size: 4, delay: -5, duration: 17 },
-    { x: 66, base: 30, size: 5.5, delay: -9, duration: 15 },
-    { x: 80, base: 22, size: 3.6, delay: -3, duration: 19 },
+    { x: 9, base: 22, size: 3.2, delay: 0, duration: 15 },
+    { x: 17, base: 38, size: 2.6, delay: -6, duration: 19 },
+    { x: 26, base: 14, size: 3.6, delay: -2.5, duration: 13 },
+    { x: 38, base: 44, size: 2.8, delay: -11, duration: 21 },
+    { x: 47, base: 26, size: 3.4, delay: -4, duration: 16 },
+    { x: 59, base: 12, size: 2.4, delay: -8, duration: 18 },
+    { x: 64, base: 34, size: 3, delay: -1.5, duration: 14 },
+    { x: 75, base: 20, size: 3.8, delay: -13, duration: 20 },
+    { x: 86, base: 40, size: 2.6, delay: -9, duration: 17 },
   ];
 </script>
 

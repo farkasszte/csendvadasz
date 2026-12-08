@@ -1,16 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
-  <!-- Fireflies over the meadow: soft lights, never the signature eye. -->
-  <g fill="#ffe9a8">
-    <circle cx="18" cy="26" r="4" opacity="0.9"/>
-    <circle cx="52" cy="18" r="3" opacity="0.7"/>
-    <circle cx="66" cy="46" r="3.6" opacity="0.85"/>
-    <circle cx="34" cy="58" r="3.2" opacity="0.75"/>
-    <circle cx="10" cy="52" r="2.4" opacity="0.6"/>
-  </g>
-  <g fill="#ffd166" opacity="0.35">
-    <circle cx="18" cy="26" r="8"/>
-    <circle cx="66" cy="46" r="7"/>
-    <circle cx="52" cy="18" r="6"/>
-    <circle cx="34" cy="58" r="6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <!-- Egyetlen szentjánosbogár: halványzöld pont, szándékosan nem arany —
+       az arany (#ffd166) a ritka állatok fénye, és össze ne keveredjen vele. -->
+  <circle cx="10" cy="10" r="6.4" fill="#d7e9a8" opacity="0.3"/>
+  <circle cx="10" cy="10" r="3.4" fill="#e6f3bc" opacity="0.55"/>
+  <circle cx="10" cy="10" r="1.7" fill="#f2fad4" opacity="0.95"/>
 </svg>
