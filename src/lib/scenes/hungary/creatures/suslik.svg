@@ -1,32 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 104">
-  <!-- Short tail. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 106">
+  <!-- Rövid farok. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 0% 50%">
-    <path d="M24 78 C 16 78, 10 82, 8 88 C 14 90, 20 88, 26 84 Z" fill="#c9a27a"/>
+    <path d="M22 76 C 14 76, 9 80, 8 86 C 14 87, 19 85, 24 82 Z" fill="#c9a27a"/>
   </g>
-  <!-- Feet on the bottom edge. -->
-  <ellipse cx="34" cy="98" rx="11" ry="6" fill="#d8b485"/>
-  <ellipse cx="54" cy="98" rx="11" ry="6" fill="#c9a27a"/>
-  <!-- Upright body. -->
-  <ellipse cx="44" cy="66" rx="26" ry="32" fill="#c9a27a"/>
-  <path d="M18 66 A 26 32 0 0 0 70 66 A 26 32 0 0 0 18 66 Z" fill="#2b2b3a" opacity="0.07"/>
-  <ellipse cx="46" cy="72" rx="16" ry="20" fill="#f4e3c4"/>
-  <!-- Little front paws. -->
-  <ellipse cx="44" cy="60" rx="6" ry="8" fill="#d8b485" transform="rotate(-14 44 60)"/>
-  <ellipse cx="56" cy="62" rx="6" ry="8" fill="#c9a27a" transform="rotate(12 56 62)"/>
-  <!-- Head. -->
-  <circle cx="46" cy="26" r="20" fill="#c9a27a"/>
-  <!-- Ears: small, round, set wide. -->
+
+  <!-- Mancsok a képernyő alján. -->
+  <ellipse cx="34" cy="100" rx="11" ry="6" fill="#d8b485"/>
+  <ellipse cx="56" cy="100" rx="11" ry="6" fill="#c9a27a"/>
+
+  <!-- Felálló test. -->
+  <ellipse cx="46" cy="68" rx="26" ry="32" fill="#c9a27a"/>
+  <path d="M20 68 A 26 32 0 0 0 72 68 A 26 32 0 0 0 20 68 Z" fill="#2b2b3a" opacity="0.07"/>
+  <ellipse cx="48" cy="74" rx="16" ry="20" fill="#f4e3c4"/>
+
+  <!-- Mellső mancsok a mell előtt. -->
+  <ellipse cx="46" cy="60" rx="6" ry="8" fill="#d8b485" transform="rotate(-14 46 60)"/>
+  <ellipse cx="58" cy="62" rx="6" ry="8" fill="#c9a27a" transform="rotate(12 58 62)"/>
+
+  <!-- Fej: oldalnézet, előre nyúló orral. -->
+  <ellipse cx="48" cy="28" rx="20" ry="17" fill="#c9a27a"/>
+  <path d="M58 22 C 68 22, 78 26, 82 32 C 78 38, 68 40, 58 38 Z" fill="#c9a27a"/>
+  <ellipse cx="82" cy="32" rx="4" ry="3.4" fill="#e2cda6"/>
+  <circle cx="84" cy="31" r="2.2" fill="#7a5a44"/>
+
+  <!-- Fül: egy látható, egy mögötte. -->
   <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
-    <circle cx="31" cy="12" r="6.5" fill="#b08a60"/>
-    <circle cx="61" cy="12" r="6.5" fill="#b08a60"/>
+    <circle cx="44" cy="12" r="7" fill="#b08a60"/>
+    <circle cx="34" cy="15" r="5.5" fill="#a87a54"/>
   </g>
-  <!-- Muzzle and nose. -->
-  <ellipse cx="52" cy="32" rx="9" ry="7" fill="#f4e3c4"/>
-  <circle cx="57" cy="30" r="2.2" fill="#8a6a4f"/>
-  <path d="M50 37 Q 54 40, 57 36" fill="none" stroke="#8a6a4f" stroke-width="1.5" stroke-linecap="round"/>
-  <!-- Fehér szemsáv: így az ürge szeme minden pózban olvasható. -->
-  <circle cx="50" cy="22" r="6.4" fill="#ffffff" opacity="0.95"/>
-  <circle cx="50" cy="22" r="4" fill="#2b2b3a"/>
-  <circle cx="48.8" cy="20.8" r="1.1" fill="#ffffff"/>
-  <ellipse cx="40" cy="32" rx="3.4" ry="2.2" fill="#ff7a8a" opacity="0.4"/>
+
+  <!-- Pofa és száj. -->
+  <ellipse cx="64" cy="38" rx="10" ry="7" fill="#f4e3c4"/>
+  <path d="M66 44 Q 70 47, 74 43" fill="none" stroke="#8a6a4f" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Szignatúra-szem, a fej elülső harmadában. -->
+  <circle cx="62" cy="26" r="3.6" fill="#2b2b3a"/>
+  <circle cx="60.9" cy="24.9" r="1" fill="#ffffff"/>
+  <ellipse cx="52" cy="36" rx="3.4" ry="2.2" fill="#ff7a8a" opacity="0.4"/>
 </svg>

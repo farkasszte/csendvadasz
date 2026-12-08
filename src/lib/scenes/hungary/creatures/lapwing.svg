@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 86">
-  <!-- The crest, its signature. -->
-  <path d="M62 20 C 66 8, 74 2, 80 6 C 74 12, 70 18, 68 24 Z" fill="#2b2b3a"/>
+  <!-- Konty: négy vékony, hegyben végződő, hátrafésült toll. -->
+  <g fill="#2b2b3a">
+    <path d="M64 20 C 68 13, 74 7, 82 3 C 76 9, 71 15, 67 22 Z"/>
+    <path d="M62 19 C 66 11, 71 6, 78 1 C 72 7, 68 13, 65 21 Z"/>
+    <path d="M66 21 C 71 15, 78 10, 86 7 C 79 13, 73 18, 69 23 Z"/>
+    <path d="M60 20 C 62 13, 66 7, 71 2 C 68 8, 65 14, 63 21 Z"/>
+  </g>
   <!-- Tail. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
     <path d="M36 50 C 24 54, 14 60, 6 68 C 18 68, 30 62, 40 56 Z" fill="#3d4050"/>
