@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 104">
+  <!-- Pulyka: bronz tollazat, legyezős farok, piros fejdísz. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 60%">
+    <path d="M46 40 C 34 30, 20 22, 6 18 C 16 28, 30 38, 42 46 Z" fill="#5c3a24"/>
+    <path d="M44 46 C 30 40, 16 36, 2 36 C 14 44, 30 50, 42 52 Z" fill="#6b4e35"/>
+    <path d="M44 52 C 32 50, 18 50, 4 54 C 16 58, 32 58, 44 56 Z" fill="#5c3a24"/>
+    <!-- A legyező világosabb szalagjai. -->
+    <g fill="#d8c9a0" opacity="0.75">
+      <path d="M40 42 C 30 34, 18 28, 8 24 C 16 32, 28 40, 38 46 Z"/>
+      <path d="M40 50 C 28 46, 16 44, 6 44 C 16 50, 30 52, 40 54 Z"/>
+    </g>
+  </g>
+
+  <!-- Két láb. -->
+  <g stroke="#e9a93c" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M54 78 L 54 96"/>
+    <path d="M70 78 L 70 96"/>
+  </g>
+  <g stroke="#d98f2a" stroke-width="3.2" stroke-linecap="round" fill="none">
+    <path d="M48 97 L 60 97"/>
+    <path d="M64 97 L 76 97"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="66" cy="62" rx="28" ry="20" fill="#6b4e35"/>
+  <ellipse cx="68" cy="68" rx="20" ry="10" fill="#5c3a24" opacity="0.8"/>
+
+  <!-- Szárny. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <ellipse cx="62" cy="60" rx="18" ry="13" fill="#5c3a24"/>
+    <path d="M50 58 C 58 54, 70 54, 76 58" fill="none" stroke="#8a6a4f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Nyak és fej: csupasz, vörös. -->
+  <path d="M88 52 C 92 42, 94 34, 98 30 L 106 38 C 100 42, 96 50, 94 58 Z" fill="#8a3a2e"/>
+  <ellipse cx="102" cy="28" rx="10" ry="9" fill="#a8463a"/>
+  <path d="M108 24 L 116 26 L 108 30 Z" fill="#e9a93c"/>
+  <path d="M104 36 C 104 42, 102 46, 100 48 C 103 44, 104 40, 105 36 Z" fill="#c9483a"/>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="105" cy="25" r="2.6" fill="#2b2b3a"/>
+  <circle cx="104.2" cy="24.2" r="0.75" fill="#ffffff"/>
+</svg>

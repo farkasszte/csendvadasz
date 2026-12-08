@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 126">
+  <!-- Ló: pej színű, fekete sörénnyel és farokkal, hosszú lábakkal. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 0%">
+    <path d="M64 50 C 54 58, 48 70, 48 84 C 54 78, 60 68, 68 60 Z" fill="#2f2620"/>
+  </g>
+
+  <!-- Négy hosszú láb. -->
+  <g fill="#7d4f2e">
+    <rect x="66" y="74" width="11" height="48" rx="5"/>
+    <rect x="82" y="76" width="11" height="46" rx="5" fill="#6b4226"/>
+    <rect x="112" y="74" width="11" height="48" rx="5"/>
+    <rect x="126" y="76" width="11" height="46" rx="5" fill="#6b4226"/>
+  </g>
+  <g fill="#26221f">
+    <path d="M66 118 L 77 118 L 77 124 L 66 124 Z"/>
+    <path d="M82 118 L 93 118 L 93 124 L 82 124 Z"/>
+    <path d="M112 118 L 123 118 L 123 124 L 112 124 Z"/>
+    <path d="M126 118 L 137 118 L 137 124 L 126 124 Z"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="102" cy="60" rx="46" ry="24" fill="#7d4f2e"/>
+  <ellipse cx="104" cy="68" rx="34" ry="12" fill="#8f5c36" opacity="0.7"/>
+
+  <!-- Nyak: széles, a testből induló, felfelé tartó. -->
+  <path d="M118 46 C 126 34, 136 24, 146 18 L 164 30 C 154 36, 144 48, 140 62 Z" fill="#7d4f2e"/>
+
+  <!-- Fej: hosszúkás, előre néző, a nyak folytatásaként. -->
+  <path d="M148 20 C 158 12, 172 12, 177 21 C 181 30, 174 38, 164 37 C 155 36, 146 28, 148 20 Z" fill="#7d4f2e"/>
+  <ellipse cx="177" cy="27" rx="4" ry="5" fill="#6b4226"/>
+
+  <!-- Sörény: a nyak felső élén végig. -->
+  <path d="M116 46 C 124 32, 134 22, 144 15 C 150 19, 154 24, 156 29 C 146 34, 138 44, 134 58 Z" fill="#2f2620"/>
+  <path d="M150 15 C 156 19, 160 25, 161 30" fill="none" stroke="#2f2620" stroke-width="7" stroke-linecap="round"/>
+  <!-- Fül. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <path d="M152 14 C 150 8, 153 4, 157 6 C 158 10, 156 13, 154 16 Z" fill="#7d4f2e"/>
+  </g>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="166" cy="24" r="3.2" fill="#2b2b3a"/>
+  <circle cx="165" cy="23" r="0.9" fill="#ffffff"/>
+</svg>

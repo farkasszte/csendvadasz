@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 114">
+  <!-- Tehén: magyar tarka, fehér alapon barna foltokkal, rózsaszín tőggyel. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 0%">
+    <path d="M60 48 C 52 54, 46 64, 44 74" fill="none" stroke="#8a5a3a" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M44 72 C 40 78, 41 84, 45 87 C 49 83, 49 77, 47 73 Z" fill="#5c3a24"/>
+  </g>
+
+  <!-- Négy láb, hasított patával. -->
+  <g fill="#f4f1e6">
+    <rect x="54" y="70" width="13" height="40" rx="5"/>
+    <rect x="71" y="72" width="13" height="38" rx="5" fill="#e8e2d2"/>
+    <rect x="108" y="70" width="13" height="40" rx="5"/>
+    <rect x="125" y="72" width="13" height="38" rx="5" fill="#e8e2d2"/>
+  </g>
+  <g fill="#5c4334">
+    <path d="M54 106 L 67 106 L 67 111 L 54 111 Z"/>
+    <path d="M71 106 L 84 106 L 84 111 L 71 111 Z"/>
+    <path d="M108 106 L 121 106 L 121 111 L 108 111 Z"/>
+    <path d="M125 106 L 138 106 L 138 111 L 125 111 Z"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="96" cy="56" rx="46" ry="26" fill="#f4f1e6"/>
+  <!-- Tarka foltok. -->
+  <path d="M62 40 C 74 32, 92 34, 96 44 C 86 52, 68 50, 62 40 Z" fill="#8a5a3a"/>
+  <path d="M112 46 C 126 42, 138 50, 136 62 C 124 66, 112 58, 112 46 Z" fill="#8a5a3a"/>
+  <path d="M74 66 C 84 62, 96 64, 98 72 C 88 78, 76 74, 74 66 Z" fill="#8a5a3a" opacity="0.9"/>
+  <!-- Tőgy. -->
+  <ellipse cx="96" cy="80" rx="12" ry="6" fill="#e8a8a0"/>
+
+  <!-- Nyak és fej. -->
+  <path d="M132 46 C 140 38, 146 32, 152 30 L 158 44 C 150 46, 144 52, 140 62 Z" fill="#f4f1e6"/>
+  <ellipse cx="148" cy="32" rx="14" ry="12" fill="#f4f1e6"/>
+  <ellipse cx="158" cy="38" rx="9" ry="7" fill="#e8a8a0"/>
+  <ellipse cx="162" cy="36" rx="2.2" ry="2.6" fill="#5c4334"/>
+  <ellipse cx="162" cy="41" rx="2.2" ry="2.6" fill="#5c4334"/>
+
+  <!-- Fül és szarv. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <path d="M136 26 C 130 22, 124 24, 123 30 C 128 32, 133 30, 137 28 Z" fill="#e8e2d2"/>
+    <path d="M150 20 C 149 15, 152 12, 155 14 C 156 18, 154 21, 152 23 Z" fill="#d8cbb0"/>
+  </g>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="151" cy="28" r="3.4" fill="#2b2b3a"/>
+  <circle cx="149.9" cy="26.9" r="0.95" fill="#ffffff"/>
+</svg>

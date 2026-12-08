@@ -59,6 +59,34 @@ export const TANYA_ROSTER: CreatureDef[] = [
     motion: "flit",
     parts: ["part-tail", "part-wings"],
   },
+  {
+    slug: "turkey",
+    tier: "uncommon",
+    width: 112,
+    motion: "trot",
+    parts: ["part-tail", "part-wings"],
+  },
+  {
+    slug: "pig",
+    tier: "uncommon",
+    width: 118,
+    motion: "scuttle",
+    parts: ["part-ears", "part-tail"],
+  },
+  {
+    slug: "cow",
+    tier: "uncommon",
+    width: 156,
+    motion: "graze",
+    parts: ["part-ears", "part-tail"],
+  },
+  {
+    slug: "horse",
+    tier: "uncommon",
+    width: 166,
+    motion: "trot",
+    parts: ["part-ears", "part-tail"],
+  },
   // Ritka: amiért várnak.
   {
     slug: "sheep",
