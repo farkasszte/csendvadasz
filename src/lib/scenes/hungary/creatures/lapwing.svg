@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 86">
-  <!-- Konty: vékony, hegyes, a fejtető hátsó harmadából meredeken fel,
-       majd finom S-ívben hátra — a fejnél hosszabb. -->
-  <path d="M67 26 C 66 15, 59 6, 46 3 C 54 9, 60 17, 63 27 Z" fill="#20212b"/>
+  <!-- Konty: a korona hátsó feléről szinte függőlegesen, alig hátradőlve
+       emelkedő, hegyes toll — a felhasználó berajzolása szerint. -->
+  <path d="M66 24 C 66 15, 64 7, 58 1 C 62 8, 62 15, 62 25 Z" fill="#20212b"/>
   <!-- Tail. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
     <path d="M36 50 C 24 54, 14 60, 6 68 C 18 68, 30 62, 40 56 Z" fill="#3d4050"/>
