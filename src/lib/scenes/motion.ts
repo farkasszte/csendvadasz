@@ -140,6 +140,12 @@ export interface MotionProfile {
    */
   hangs?: boolean;
   /**
+   * Moves in hops rather than gliding: the height as a fraction of Scene
+   * height, and how many radians per second the arc runs at. A frog crosses
+   * the grass in little leaps; nothing else in the set does.
+   */
+  hops?: { height: number; cadence: number };
+  /**
    * The depths it may arrive at, if not anywhere from far to near. A giant
    * keeps near the front of its lane, so it never shrinks below the animals
    * walking in front of it.
@@ -232,7 +238,7 @@ export const MOTION_PROFILES: Record<MotionStyle, MotionProfile> = {
     restChance: 0.7,
     rest: [1.5, 5],
     pulse: 0,
-    flips: false,
+    flips: true,
     tilts: false,
     ground: true,
   },
@@ -298,9 +304,11 @@ export const MOTION_PROFILES: Record<MotionStyle, MotionProfile> = {
     restChance: 0.55,
     rest: [0.8, 2.2],
     pulse: 0,
-    flips: false,
+    flips: true,
     tilts: false,
     ground: true,
+    // Ugrik, nem csúszik: a haladás ütemére emelkedik a levegőbe.
+    hops: { height: 0.04, cadence: 9 },
   },
   jet: {
     region: { xMin: 0.06, xMax: 0.94, yMin: 0.1, yMax: 0.8 },

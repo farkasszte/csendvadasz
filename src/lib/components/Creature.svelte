@@ -259,8 +259,20 @@
         stepMotion(state, style, creature.depth, footprint(), dt, Math.random);
       }
 
+      // How hard it is travelling, 0 while resting: the gait and any hop ride
+      // on this, so a resting Creature never bounces on the spot.
+      const pace = Math.min(1, Math.abs(state.vx) / profile.speed);
+
       const left = state.x * sceneW - selfW / 2;
-      const top = state.y * sceneH - selfH / 2;
+      const top =
+        state.y * sceneH -
+        selfH / 2 -
+        (profile.hops
+          ? Math.abs(Math.sin(state.age * profile.hops.cadence)) *
+            profile.hops.height *
+            sceneH *
+            pace
+          : 0);
       swimmer.style.transform = `translate3d(${left}px, ${top}px, 0)`;
 
       let angle = bankAngle(state, style);
@@ -268,7 +280,6 @@
         // A walking gait: a little rock from side to side while moving. Crabs
         // skitter; the savanna animals (the ones with a `band`) only sway
         // slightly, so a plain full of walkers never reads as a stampede.
-        const pace = Math.min(1, Math.abs(state.vx) / profile.speed);
         angle = fleeingTo
           ? Math.sin(state.age * 24) * 4
           : profile.band
