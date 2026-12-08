@@ -36,6 +36,12 @@ export type MotionStyle =
   | "trot"
   /** Savanna: wheels slowly through the sky above the plain. */
   | "soar"
+  /** A small bird over open meadow: quick darts, well clear of the ground. */
+  | "flit"
+  /** An amphibian on a shore: short hops along the water's edge. */
+  | "shore"
+  /** A medium bird over open meadow: slow, wide, unhurried passes. */
+  | "waft"
   /** Space: steady passes across the sky, like a spacecraft in orbit. */
   | "orbit"
   /** Space: long, fast, straight runs with no rests, like a meteor. */
@@ -255,6 +261,46 @@ export const MOTION_PROFILES: Record<MotionStyle, MotionProfile> = {
     flips: true,
     tilts: false,
     ground: false,
+  },
+  flit: {
+    region: { xMin: 0.05, xMax: 0.95, yMin: 0.3, yMax: 0.58 },
+    speed: 0.06,
+    agility: 5,
+    reachX: 0.55,
+    reachY: 0.5,
+    restChance: 0.35,
+    rest: [0.8, 2.4],
+    pulse: 0,
+    flips: true,
+    tilts: false,
+    ground: false,
+  },
+  waft: {
+    region: { xMin: 0.05, xMax: 0.95, yMin: 0.22, yMax: 0.5 },
+    speed: 0.03,
+    agility: 1.6,
+    reachX: 0.7,
+    reachY: 0.4,
+    restChance: 0.45,
+    rest: [2, 5],
+    pulse: 0,
+    flips: true,
+    tilts: false,
+    ground: false,
+  },
+  shore: {
+    band: { top: 0.745, bottom: 0.79 },
+    region: { xMin: 0.6, xMax: 0.9, yMin: 0, yMax: 1 },
+    speed: 0.012,
+    agility: 3,
+    reachX: 0.3,
+    reachY: 0,
+    restChance: 0.55,
+    rest: [0.8, 2.2],
+    pulse: 0,
+    flips: false,
+    tilts: false,
+    ground: true,
   },
   jet: {
     region: { xMin: 0.06, xMax: 0.94, yMin: 0.1, yMax: 0.8 },
@@ -584,8 +630,22 @@ export interface Footprint {
 export function groundLine(
   depth: number,
   band = { top: SAND_TOP, bottom: SAND_BOTTOM },
+  keepOut?: Region,
 ): number {
-  return band.top + depth * (band.bottom - band.top);
+  const span = band.bottom - band.top;
+  if (!keepOut || keepOut.yMax <= band.top || keepOut.yMin >= band.bottom) {
+    return band.top + depth * span;
+  }
+  // A Scene can say that a strip of its ground is not walkable — the pond in
+  // the Hungarian meadow. Nothing stands in that strip, so its depths are
+  // squeezed out and the order of the rest is kept: what would have been at
+  // the far edge of the water reads as the far shore, and the near edge as
+  // the near shore.
+  const from = Math.min(1, Math.max(0, (keepOut.yMin - band.top) / span));
+  const to = Math.min(1, Math.max(from, (keepOut.yMax - band.top) / span));
+  const kept =
+    depth < from ? depth : to + (depth - from) * ((1 - to) / (1 - from || 1));
+  return band.top + Math.min(1, kept) * span;
 }
 
 /**
@@ -604,8 +664,12 @@ export function groundLayer(y: number): number {
  * A Creature's layer. Ground Creatures by their feet; swimmers and fliers by
  * where their depth would put them on the ground below.
  */
-export function creatureLayer(profile: MotionProfile, depth: number): number {
-  return groundLayer(groundLine(depth, profile.band));
+export function creatureLayer(
+  profile: MotionProfile,
+  depth: number,
+  keepOut?: Region,
+): number {
+  return groundLayer(groundLine(depth, profile.band, keepOut));
 }
 
 /** The box a Creature's centre is allowed in, so no part of it is cut off. */
@@ -613,6 +677,7 @@ function bounds(
   profile: MotionProfile,
   footprint: Footprint,
   depth: number,
+  keepOut?: Region,
 ): Region {
   const halfW = footprint.width / 2;
   const halfH = footprint.height / 2;
@@ -625,7 +690,7 @@ function bounds(
   const x = xMin <= xMax ? { xMin, xMax } : { xMin: 0.5, xMax: 0.5 };
 
   if (profile.ground) {
-    const line = groundLine(depth, profile.band);
+    const line = groundLine(depth, profile.band, keepOut);
     const y = profile.hangs ? line + halfH : line - halfH;
     return { ...x, yMin: y, yMax: y };
   }
@@ -670,9 +735,10 @@ export function createMotion(
   footprint: Footprint,
   random: () => number,
   flips = MOTION_PROFILES[style].flips,
+  keepOut?: Region,
 ): MotionState {
   const profile = MOTION_PROFILES[style];
-  const box = bounds(profile, footprint, depth);
+  const box = bounds(profile, footprint, depth, keepOut);
   const state: MotionState = {
     x: clamp(box.xMin + spawnX * (box.xMax - box.xMin), box.xMin, box.xMax),
     y: clamp(box.yMin + spawnY * (box.yMax - box.yMin), box.yMin, box.yMax),

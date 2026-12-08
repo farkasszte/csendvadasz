@@ -124,7 +124,11 @@ describe("stepFlee", () => {
         seconds += 1 / 30;
         expect(seconds).toBeLessThan(6);
       }
-      expect(state.x).toBeLessThan(0);
+      // A profile may keep its Creature off-centre (an amphibian never leaves
+      // its shore), so the near side is the one `fleeDirection` chose, not
+      // always the left.
+      if (direction === -1) expect(state.x).toBeLessThan(0);
+      else expect(state.x).toBeGreaterThan(1);
     });
   }
 

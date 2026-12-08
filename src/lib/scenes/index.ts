@@ -118,6 +118,12 @@ export interface SceneDef {
    * teacher has opened one with this Scene in it (`newScenes.svelte.ts`).
    */
   isNew?: boolean;
+  /**
+   * A box of the backdrop no ground Creature may stand in, in Scene fractions
+   * — the pond in the Hungarian meadow. Its depths are squeezed out of the
+   * ground band, so animals keep to the shores instead of wading through.
+   */
+  keepOut?: { xMin: number; xMax: number; yMin: number; yMax: number };
   /** Who may arrive and how they are chosen, if not a roll of the Roster. */
   arrivals?: Arrivals;
   /**
@@ -240,6 +246,8 @@ export const SCENES: Record<SceneId, SceneDef> = {
     departure: "run",
     whilePaused: "listen",
     note: HUNGARY_NOTE,
+    // A tó a háttérben: a rét mélységeit kihagyja, hogy senki ne álljon a vízbe.
+    keepOut: { xMin: 0.62, xMax: 0.86, yMin: 0.657, yMax: 0.754 },
     isNew: true,
   },
   halloween: {

@@ -95,6 +95,7 @@
       art={art.creatureArt[creature.def.slug]}
       listeningArt={art.listeningArt[creature.def.slug]}
       depthFade={scene.depthFade}
+      keepOut={scene.keepOut}
       departure={creature.def.departure ?? scene.departure}
       whilePaused={scene.whilePaused}
       isNewest={creature.id === newestId}

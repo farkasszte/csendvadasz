@@ -48,6 +48,7 @@
     art,
     listeningArt,
     depthFade,
+    keepOut,
     departure,
     whilePaused,
     isNewest,
@@ -61,6 +62,8 @@
     /** The same Creature facing out of the screen, if it has been drawn. */
     listeningArt: string | undefined;
     depthFade: boolean;
+    /** A háttér egy sávja, ahol senki nem állhat meg (tó). */
+    keepOut?: { xMin: number; xMax: number; yMin: number; yMax: number };
     /** How it leaves once scared off: see `fleeing`. */
     departure: DepartureStyle;
     /** Paused: turn to listen, or just hold still (see `SceneDef`). */
@@ -177,6 +180,7 @@
         footprint(),
         Math.random,
         creature.def.flips,
+        keepOut,
       );
     motions.set(creature, state);
 
@@ -298,7 +302,7 @@
   data-holding={listening && whilePaused === "hold" && !fleeing}
   style="
     width:calc({width} * var(--wu));
-    z-index:{creatureLayer(profile, creature.depth)};
+    z-index:{creatureLayer(profile, creature.depth, keepOut)};
     opacity:{depthFade ? 0.62 + creature.depth * 0.38 : 1};
   "
 >

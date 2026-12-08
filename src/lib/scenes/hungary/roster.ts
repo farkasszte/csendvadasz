@@ -42,7 +42,7 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     slug: "frog",
     tier: "common",
     width: 44,
-    motion: "hop",
+    motion: "shore",
     parts: [],
   },
   {
@@ -56,7 +56,7 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     slug: "sparrow",
     tier: "common",
     width: 42,
-    motion: "dart",
+    motion: "flit",
     parts: ["part-tail", "part-wings"],
   },
   {
@@ -78,7 +78,7 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     slug: "magpie",
     tier: "uncommon",
     width: 62,
-    motion: "hover",
+    motion: "waft",
     parts: ["part-tail", "part-wings"],
   },
   {
