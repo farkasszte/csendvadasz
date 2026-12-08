@@ -6,12 +6,27 @@
     <path d="M12 14 C 9 10, 11 6, 15 5 C 17 9, 15 12, 13 15 Z" fill="#22222a"/>
   </g>
 
-  <!-- Mancsok: a zsinórok alól kilátszó négy kis láb. -->
+  <!-- Lábak: a zsinórok alól kilátszó négy rövid lábszár, a végén mancs.
+       A zsinórok 74–76-ig érnek, ezért a lábszár onnan indul, és a mancsig ér:
+       korábban csak a mancs volt itt, a szőr és a mancs között hézaggal. -->
+  <g fill="#2a2a33">
+    <path d="M39 58 L 49 58 L 50 82 L 38 82 Z"/>
+    <path d="M55 60 L 65 60 L 66 83 L 54 83 Z"/>
+    <path d="M79 60 L 89 60 L 90 83 L 78 83 Z"/>
+    <path d="M95 58 L 105 58 L 106 82 L 94 82 Z"/>
+  </g>
+  <g fill="#22222a" opacity="0.9">
+    <path d="M44 58 L 49 58 L 50 82 L 44 82 Z"/>
+    <path d="M60 60 L 65 60 L 66 83 L 60 83 Z"/>
+    <path d="M84 60 L 89 60 L 90 83 L 84 83 Z"/>
+    <path d="M100 58 L 105 58 L 106 82 L 100 82 Z"/>
+  </g>
+  <!-- Mancsok: a lábszár végén, a földön. -->
   <g fill="#22222a">
-    <ellipse cx="44" cy="84" rx="8" ry="4"/>
-    <ellipse cx="60" cy="85" rx="8" ry="4"/>
-    <ellipse cx="84" cy="84" rx="8" ry="4"/>
-    <ellipse cx="100" cy="85" rx="8" ry="4"/>
+    <ellipse cx="44" cy="86" rx="8.5" ry="4.5"/>
+    <ellipse cx="60" cy="87" rx="8.5" ry="4.5"/>
+    <ellipse cx="84" cy="87" rx="8.5" ry="4.5"/>
+    <ellipse cx="100" cy="86" rx="8.5" ry="4.5"/>
   </g>
 
   <!-- Alapsziluett: cafatos alsó éllel, hogy a szőr ne sima hordó legyen. -->
