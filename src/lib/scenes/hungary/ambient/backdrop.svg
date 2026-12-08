@@ -26,43 +26,62 @@
 
   <!-- The wood at the far edge of the village. -->
   <path d="M0 636 C 60 618, 120 632, 176 620 C 232 608, 268 628, 322 622 C 380 616, 420 634, 470 628 L 470 700 L 0 700 Z" fill="#8ba576"/>
-  <path d="M1180 640 C 1240 620, 1300 636, 1360 624 C 1420 612, 1470 630, 1530 622 C 1600 612, 1660 632, 1720 624 C 1790 614, 1850 632, 1920 626 L 1920 700 L 1180 700 Z" fill="#8ba576"/>
+  <path d="M1128 700 C 1150 688, 1168 670, 1186 650 C 1232 620, 1300 636, 1360 624 C 1420 612, 1470 630, 1530 622 C 1600 612, 1660 632, 1720 624 C 1790 614, 1850 632, 1920 626 L 1920 700 Z" fill="#8ba576"/>
 
   <!-- The village: two cottages, the nearer one with a chimney. -->
   <g>
     <!-- The far cottage. -->
-    <rect x="700" y="640" width="150" height="60" fill="#f4ead3"/>
-    <rect x="700" y="640" width="150" height="60" fill="#2b2b3a" opacity="0.06"/>
+    <rect x="700" y="640" width="150" height="64" fill="#f4ead3"/>
+    <rect x="700" y="640" width="150" height="64" fill="#2b2b3a" opacity="0.06"/>
     <path d="M688 642 L 775 600 L 862 642 Z" fill="#b07f3f"/>
     <path d="M688 642 L 775 600 L 862 642 Z" fill="#2b2b3a" opacity="0.12"/>
-    <rect x="742" y="664" width="24" height="36" fill="#7a5a3d"/>
-    <rect x="792" y="656" width="22" height="18" fill="#9fc0da"/>
+    <!-- Door: framed, with a threshold. -->
+    <rect x="734" y="666" width="28" height="38" fill="#7a5a3d"/>
+    <rect x="731" y="663" width="34" height="41" fill="none" stroke="#5c4334" stroke-width="2.5"/>
+    <rect x="728" y="703" width="40" height="4" fill="#d8c9a8"/>
+    <!-- Window: frame, glass, mullions, sill. -->
+    <rect x="784" y="656" width="38" height="28" fill="#f4ead3" stroke="#7a5a3d" stroke-width="2.5"/>
+    <rect x="787" y="659" width="32" height="22" fill="#9fc0da"/>
+    <path d="M803 659 L 803 681 M 787 670 L 819 670" stroke="#7a5a3d" stroke-width="2"/>
+    <rect x="781" y="684" width="44" height="4" fill="#d8c9a8"/>
 
     <!-- The near cottage with the swept roof. -->
-    <rect x="300" y="656" width="230" height="86" fill="#f4ead3"/>
-    <rect x="300" y="712" width="230" height="30" fill="#2b2b3a" opacity="0.08"/>
-    <path d="M282 660 L 415 592 L 548 660 Z" fill="#b07f3f"/>
-    <path d="M282 660 L 415 592 L 548 660 Z" fill="#2b2b3a" opacity="0.1"/>
-    <path d="M300 660 L 415 600 L 530 660" fill="none" stroke="#8c6230" stroke-width="6" opacity="0.5"/>
-    <rect x="360" y="686" width="30" height="56" rx="3" fill="#7a5a3d"/>
-    <rect x="424" y="676" width="34" height="28" fill="#9fc0da"/>
-    <rect x="424" y="676" width="34" height="28" fill="none" stroke="#7a5a3d" stroke-width="4"/>
-    <rect x="486" y="686" width="28" height="24" fill="#9fc0da"/>
-    <rect x="486" y="686" width="28" height="24" fill="none" stroke="#7a5a3d" stroke-width="4"/>
-    <!-- Chimney. -->
-    <rect x="470" y="600" width="26" height="44" fill="#8c6230"/>
-    <rect x="466" y="596" width="34" height="10" rx="3" fill="#7a5a3d"/>
-    <!-- A stork's nest on the chimney: twigs heaped round the cap. -->
-    <ellipse cx="483" cy="586" rx="26" ry="10" fill="#8a6a4f"/>
-    <ellipse cx="483" cy="583" rx="22" ry="8" fill="#c9a27a"/>
-    <g stroke="#5c4334" stroke-width="2.4" stroke-linecap="round">
-      <path d="M462 584 L 504 582"/>
-      <path d="M464 589 L 502 587"/>
-      <path d="M468 579 L 498 583"/>
-      <path d="M470 592 L 496 581"/>
-      <path d="M474 578 L 492 590"/>
+    <rect x="300" y="614" width="230" height="90" fill="#f4ead3"/>
+    <rect x="300" y="672" width="230" height="32" fill="#2b2b3a" opacity="0.08"/>
+    <path d="M282 620 L 415 552 L 548 620 Z" fill="#b07f3f"/>
+    <path d="M282 620 L 415 552 L 548 620 Z" fill="#2b2b3a" opacity="0.1"/>
+    <path d="M300 620 L 415 560 L 530 620" fill="none" stroke="#8c6230" stroke-width="6" opacity="0.5"/>
+    <!-- Door: framed, handle, threshold. -->
+    <rect x="352" y="646" width="42" height="58" fill="#7a5a3d"/>
+    <rect x="348" y="642" width="50" height="62" fill="none" stroke="#5c4334" stroke-width="3"/>
+    <circle cx="386" cy="676" r="2.4" fill="#d8b98c"/>
+    <rect x="344" y="703" width="58" height="5" fill="#d8c9a8"/>
+    <!-- Two matching windows on one line. -->
+    <g>
+      <rect x="414" y="640" width="46" height="36" fill="#f4ead3" stroke="#7a5a3d" stroke-width="3"/>
+      <rect x="418" y="644" width="38" height="28" fill="#9fc0da"/>
+      <path d="M437 644 L 437 672 M 418 658 L 456 658" stroke="#7a5a3d" stroke-width="2"/>
+      <rect x="411" y="676" width="52" height="5" fill="#d8c9a8"/>
     </g>
-
+    <g>
+      <rect x="472" y="640" width="46" height="36" fill="#f4ead3" stroke="#7a5a3d" stroke-width="3"/>
+      <rect x="476" y="644" width="38" height="28" fill="#9fc0da"/>
+      <path d="M495 644 L 495 672 M 476 658 L 514 658" stroke="#7a5a3d" stroke-width="2"/>
+      <rect x="469" y="676" width="52" height="5" fill="#d8c9a8"/>
+    </g>
+    <!-- Chimney. -->
+    <rect x="470" y="558" width="26" height="46" fill="#8c6230"/>
+    <rect x="466" y="552" width="34" height="10" rx="3" fill="#7a5a3d"/>
+    <!-- A stork's nest on the chimney: twigs heaped round the cap. -->
+    <ellipse cx="483" cy="542" rx="26" ry="10" fill="#8a6a4f"/>
+    <ellipse cx="483" cy="539" rx="22" ry="8" fill="#c9a27a"/>
+    <g stroke="#5c4334" stroke-width="2.4" stroke-linecap="round">
+      <path d="M462 540 L 504 538"/>
+      <path d="M464 545 L 502 543"/>
+      <path d="M468 535 L 498 539"/>
+      <path d="M470 548 L 496 537"/>
+      <path d="M474 534 L 492 546"/>
+    </g>
   </g>
 
   <!-- The sweep well at the edge of the road. -->
