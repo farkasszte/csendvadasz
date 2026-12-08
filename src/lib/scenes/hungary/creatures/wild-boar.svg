@@ -1,36 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 130">
-  <!-- Little curly tail. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 140">
+  <!-- Rövid, bodor farok. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
-    <path d="M52 74 C 42 70, 34 74, 36 82 C 38 88, 46 86, 46 80" fill="none" stroke="#4a3728" stroke-width="4" stroke-linecap="round"/>
+    <path d="M54 78 C 44 74, 36 78, 38 86 C 40 92, 48 90, 48 84" fill="none" stroke="#4a3728" stroke-width="4.5" stroke-linecap="round"/>
   </g>
-  <!-- Short, sturdy legs, feet on the bottom edge. -->
-  <rect x="70" y="100" width="14" height="28" rx="6" fill="#4a3728"/>
-  <rect x="92" y="100" width="14" height="28" rx="6" fill="#3a2a1e"/>
-  <rect x="132" y="100" width="14" height="28" rx="6" fill="#4a3728"/>
-  <rect x="152" y="100" width="14" height="28" rx="6" fill="#3a2a1e"/>
-  <ellipse cx="77" cy="126" rx="11" ry="4.5" fill="#2b2b3a"/>
-  <ellipse cx="99" cy="126" rx="11" ry="4.5" fill="#2b2b3a"/>
-  <ellipse cx="139" cy="126" rx="11" ry="4.5" fill="#2b2b3a"/>
-  <ellipse cx="159" cy="126" rx="11" ry="4.5" fill="#2b2b3a"/>
-  <!-- Heavy body, high at the shoulder. -->
-  <ellipse cx="112" cy="88" rx="58" ry="32" fill="#5c4334"/>
-  <path d="M54 88 A 58 32 0 0 0 170 88 A 58 32 0 0 0 54 88 Z" fill="#2b2b3a" opacity="0.1"/>
-  <ellipse cx="116" cy="102" rx="42" ry="13" fill="#7a5a44"/>
-  <!-- The bristly ridge along the back. -->
-  <path d="M76 62 C 92 52, 118 50, 140 56 C 124 58, 100 62, 84 70 Z" fill="#2b2b3a" opacity="0.55"/>
-  <!-- Head and snout. -->
+  <!-- Rövid, erős lábak: a test alá húzódnak. -->
+  <g fill="#4a3728">
+    <rect x="74" y="104" width="16" height="30" rx="7"/>
+    <rect x="98" y="106" width="16" height="28" rx="7" fill="#3a2a1e"/>
+    <rect x="140" y="104" width="16" height="30" rx="7"/>
+    <rect x="162" y="106" width="16" height="28" rx="7" fill="#3a2a1e"/>
+  </g>
+  <g fill="#2b2b3a">
+    <ellipse cx="82" cy="133" rx="12" ry="5"/>
+    <ellipse cx="106" cy="133" rx="12" ry="5"/>
+    <ellipse cx="148" cy="133" rx="12" ry="5"/>
+    <ellipse cx="170" cy="133" rx="12" ry="5"/>
+  </g>
+  <!-- Súlyos test: hátrafelé lejtő hát, magas mar. -->
+  <path d="M64 96 C 66 74, 84 60, 112 58 C 136 56, 156 62, 170 72 C 182 80, 186 92, 184 102 C 182 112, 168 116, 148 116 L 96 116 C 76 116, 64 108, 64 96 Z" fill="#5c4334"/>
+  <path d="M64 96 C 66 74, 84 60, 112 58 C 136 56, 156 62, 170 72 C 182 80, 186 92, 184 102 C 182 112, 168 116, 148 116 L 96 116 C 76 116, 64 108, 64 96 Z" fill="#2b2b3a" opacity="0.06"/>
+  <!-- Világosabb has. -->
+  <path d="M88 112 C 106 106, 140 106, 168 110 C 156 116, 120 118, 92 116 Z" fill="#8a6a4f"/>
+  <!-- Sörte a hátgerincen: szaggatott csík. -->
+  <path d="M70 84 C 80 66, 104 58, 128 58 C 148 58, 166 64, 178 74 C 166 68, 148 64, 128 64 C 104 64, 84 72, 74 88 Z" fill="#2b2b3a" opacity="0.55"/>
+  <!-- Fej: ék alakú, rövid. -->
   <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
-    <path d="M150 60 L 148 44 L 160 52 Z" fill="#4a3728"/>
-    <path d="M164 54 L 168 40 L 176 52 Z" fill="#4a3728"/>
+    <path d="M164 66 L 160 48 L 174 58 Z" fill="#4a3728"/>
+    <path d="M180 60 L 184 44 L 192 58 Z" fill="#4a3728"/>
   </g>
-  <ellipse cx="164" cy="82" rx="24" ry="22" fill="#5c4334"/>
-  <ellipse cx="184" cy="88" rx="12" ry="10" fill="#8a6a4f"/>
-  <ellipse cx="189" cy="85" rx="3" ry="2.4" fill="#3a2a1e"/>
-  <ellipse cx="189" cy="91" rx="3" ry="2.4" fill="#3a2a1e"/>
-  <!-- The tusks. -->
-  <path d="M186 96 C 190 100, 190 106, 186 106 C 188 102, 187 98, 184 96 Z" fill="#f4f1de"/>
-  <!-- Signature eye. -->
-  <circle cx="172" cy="70" r="3.8" fill="#2b2b3a"/>
-  <circle cx="170.8" cy="68.8" r="1.05" fill="#ffffff"/>
-  <ellipse cx="162" cy="82" rx="4.2" ry="2.6" fill="#ff7a8a" opacity="0.35"/>
+  <path d="M164 74 C 172 62, 190 60, 200 68 C 208 74, 208 90, 198 98 C 188 104, 172 100, 166 90 Z" fill="#5c4334"/>
+  <!-- Orrkorong. -->
+  <ellipse cx="198" cy="92" rx="12" ry="9" fill="#8a6a4f"/>
+  <ellipse cx="201" cy="89" rx="2.8" ry="2.2" fill="#3a2a1e"/>
+  <ellipse cx="201" cy="96" rx="2.8" ry="2.2" fill="#3a2a1e"/>
+  <!-- Agyarak: felfelé ívelő, rövid agyarak. -->
+  <path d="M196 100 C 202 104, 204 112, 198 112 C 200 107, 199 103, 194 101 Z" fill="#f4f1de"/>
+  <path d="M188 101 C 192 106, 192 112, 187 112 C 189 107, 189 103, 185 101 Z" fill="#f4f1de" opacity="0.9"/>
+  <!-- Szignatúra-szem. -->
+  <circle cx="180" cy="78" r="3.8" fill="#2b2b3a"/>
+  <circle cx="178.8" cy="76.8" r="1.05" fill="#ffffff"/>
+  <ellipse cx="172" cy="92" rx="4.2" ry="2.6" fill="#ff7a8a" opacity="0.35"/>
 </svg>

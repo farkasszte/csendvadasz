@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 84">
+  <!-- Rövid farok. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M30 58 C 24 58, 20 62, 20 66 C 24 66, 28 64, 32 61 Z" fill="#c9a27a"/>
+  </g>
+  <!-- Mancsok a földön. -->
+  <ellipse cx="38" cy="78" rx="8" ry="4.5" fill="#f0cfa6"/>
+  <ellipse cx="58" cy="78" rx="8" ry="4.5" fill="#e2cda6"/>
+  <!-- Zömök, gömbölyű test. -->
+  <ellipse cx="50" cy="54" rx="28" ry="22" fill="#c9a27a"/>
+  <path d="M22 54 A 28 22 0 0 0 78 54 A 28 22 0 0 0 22 54 Z" fill="#2b2b3a" opacity="0.08"/>
+  <!-- A hörcsög fekete hasa. -->
+  <ellipse cx="50" cy="66" rx="18" ry="9" fill="#2b2b3a"/>
+  <!-- Pofazacskók: két telt ív az arcon. -->
+  <ellipse cx="66" cy="52" rx="13" ry="11" fill="#e2cda6"/>
+  <ellipse cx="66" cy="52" rx="13" ry="11" fill="#2b2b3a" opacity="0.05"/>
+  <!-- Fej. -->
+  <circle cx="62" cy="34" r="16" fill="#c9a27a"/>
+  <!-- Kicsi, kerek fülek. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <circle cx="54" cy="20" r="6" fill="#b08a60"/>
+    <circle cx="54" cy="20" r="3" fill="#ffb0b8" opacity="0.7"/>
+    <circle cx="72" cy="22" r="6" fill="#b08a60"/>
+    <circle cx="72" cy="22" r="3" fill="#ffb0b8" opacity="0.7"/>
+  </g>
+  <!-- Orr és száj. -->
+  <circle cx="76" cy="34" r="2.4" fill="#7a5a44"/>
+  <path d="M72 39 Q 75 42, 78 38" fill="none" stroke="#7a5a44" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Szignatúra-szem. -->
+  <circle cx="68" cy="30" r="3.2" fill="#2b2b3a"/>
+  <circle cx="67.1" cy="29.1" r="0.9" fill="#ffffff"/>
+  <ellipse cx="60" cy="40" rx="3.4" ry="2.2" fill="#ff7a8a" opacity="0.45"/>
+</svg>

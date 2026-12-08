@@ -110,10 +110,10 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     parts: ["part-ears", "part-tail"],
   },
   {
-    slug: "beaver",
+    slug: "hamster",
     tier: "uncommon",
-    width: 110,
-    motion: "trot",
+    width: 58,
+    motion: "scuttle",
     parts: ["part-ears", "part-tail"],
   },
   {
