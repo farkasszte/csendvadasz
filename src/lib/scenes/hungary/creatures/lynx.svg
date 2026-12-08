@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 128">
   <!-- The stub tail, as short as a lynx's. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 40%">
-    <path d="M62 76 C 54 72, 46 76, 44 84 C 50 88, 58 86, 64 82 Z" fill="#c9a27a"/>
-    <path d="M44 84 C 50 88, 58 86, 64 82 C 58 84, 50 84, 46 82 Z" fill="#2b2b3a"/>
+    <path d="M80 78 C 70 73, 57 75, 48 84 C 57 91, 70 89, 80 84 Z" fill="#c9a27a"/>
+    <path d="M48 84 C 57 91, 70 89, 80 84 C 69 87, 57 87, 50 84 Z" fill="#2b2b3a"/>
   </g>
   <!-- Legs, long and quiet, feet on the bottom edge. -->
   <rect x="76" y="94" width="13" height="32" rx="6" fill="#c9a27a"/>
