@@ -72,7 +72,7 @@ logója és a teacher.dev, illetve az EdTech-a-thon márkajelei nem kerültek á
 11. **Magyar táj jelenet.** Új, saját jelenet (`src/lib/scenes/hungary/`):
     magyar faluszél a mesevilág helyett a valós magyar élővilággal —
     fogoly, nyúl, béka, egér, veréb, ürge, róka, szarka, gólya, őz, túzok,
-    vidra, hód, bíbic, valamint a három ragadozó: hiúz, rétisas, vaddisznó.
+    vidra, hód, bíbic, valamint a három ragadozó: hiúz, rétisas, farkas.
     Saját ambient élet (nád, szentjánosbogarak, darvak), gólyafészek a
     kéményen és cégéres jegyzet-tábla. A stílus és a szabályok a
     `docs/svg-art-brief.md` 15. pontjában.

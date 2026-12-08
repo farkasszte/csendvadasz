@@ -139,9 +139,9 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     parts: ["part-tail", "part-wings"],
   },
   {
-    slug: "wild-boar",
+    slug: "wolf",
     tier: "rare",
-    width: 175,
+    width: 150,
     motion: "trot",
     parts: ["part-ears", "part-tail"],
   },

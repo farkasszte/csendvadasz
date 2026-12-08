@@ -698,7 +698,7 @@ an open meadow running to the bottom of the screen. It is the animals a class
 would meet on a walk out of the village, not folk tale characters: the
 partridge, the suslik and the bustard of the puszta, the hare and the mouse of
 the fields, the stork on the roof, the roe deer at the wood, and the three
-hunters the class waits for (`hungary/roster.ts` has all seventeen).
+hunters the class waits for: the lynx, the white-tailed eagle and the wolf (`hungary/roster.ts` has all seventeen).
 
 It is drawn in the savanna's cartoon style, so §1 and §2 apply as they do
 there: flat fills, the signature eye (`#2b2b3a` circle, white upper-left dot),
