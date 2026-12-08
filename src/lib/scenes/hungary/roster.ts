@@ -56,7 +56,7 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     slug: "sparrow",
     tier: "common",
     width: 42,
-    motion: "hop",
+    motion: "dart",
     parts: ["part-tail", "part-wings"],
   },
   {
@@ -78,7 +78,7 @@ export const HUNGARY_ROSTER: CreatureDef[] = [
     slug: "magpie",
     tier: "uncommon",
     width: 62,
-    motion: "hop",
+    motion: "hover",
     parts: ["part-tail", "part-wings"],
   },
   {
