@@ -12,7 +12,7 @@
   import { availableScenes, type SceneId } from "#lib/scenes/index.ts";
   import { ensureSceneArt } from "#lib/scenes/art.svelte.ts";
   import { newScenes } from "#lib/scenes/newScenes.svelte.ts";
-  import { isLimited, sceneHint } from "#lib/scenes/halloween/wording.ts";
+  import { sceneHint } from "#lib/scenes/halloween/wording.ts";
   import { today } from "#lib/today.svelte.ts";
 
   let {
@@ -66,13 +66,7 @@
               <span class:font-semibold={current}>
                 {t(`scene.${scene.id}.name` as UiKey)}
               </span>
-              {#if isLimited(scene.id)}
-                <span
-                  class="inline-flex h-[1.125rem] shrink-0 items-center rounded-full bg-orange-100 px-2 pt-px text-[0.625rem] leading-none font-semibold tracking-wide whitespace-nowrap text-orange-800 uppercase"
-                >
-                  {t("hollow.limited")}
-                </span>
-              {:else if fresh.includes(scene.id)}
+              {#if fresh.includes(scene.id)}
                 <span
                   class="inline-flex h-[1.125rem] shrink-0 items-center rounded-full bg-sky-100 px-2 pt-px text-[0.625rem] leading-none font-semibold tracking-wide whitespace-nowrap text-sky-800 uppercase"
                 >
@@ -81,7 +75,7 @@
               {/if}
             </span>
             <span class="block text-xs text-slate-500">
-              {sceneHint(scene.id, today.day)}
+              {sceneHint(scene.id)}
             </span>
           </span>
           {#if current}

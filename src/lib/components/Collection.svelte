@@ -32,12 +32,6 @@
   import type { App } from "#lib/app.svelte.ts";
   import { isAvailable, SCENES } from "#lib/scenes/index.ts";
   import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
-  import {
-    todaysNewcomer,
-    unlockDay,
-    unlockedSlugs,
-  } from "#lib/scenes/halloween/calendar.ts";
-  import { unlocksIn } from "#lib/scenes/halloween/wording.ts";
   import { today } from "#lib/today.svelte.ts";
   import type { RarityTier, SceneId } from "#lib/scenes/types.ts";
   import { TIER_WEIGHTS } from "#lib/session/roll.ts";
@@ -81,38 +75,21 @@
   );
 
   /**
-   * In Pumpkin Hollow, Creatures the calendar has yet to unlock (or whose
-   * artwork has yet to land) show as a card saying which day they come,
-   * with nothing of them shown, not even a silhouette.
+   * Kártya, amelynek a rajza még nem érkezett meg: kérdőjel, „hamarosan".
+   * A felhozatal nem naptárfüggő, ezért ez csak hiányzó rajzot jelenthet.
    */
   const locked = $derived.by(() => {
-    if (sceneId !== "halloween") return new Set<string>();
-    const unlocked = unlockedSlugs(today.day);
+    if (!art) return new Set<string>();
     return new Set(
       scene.roster
-        .filter(
-          (def) =>
-            !unlocked.includes(def.slug) ||
-            !art ||
-            !(def.slug in art.creatureArt),
-        )
+        .filter((def) => !(def.slug in art.creatureArt))
         .map((def) => def.slug),
     );
   });
 
-  const newToday = $derived(
-    sceneId === "halloween" ? todaysNewcomer(today.day) : null,
-  );
-
-  /**
-   * "Unlocks in 3 days", counting down by the second on the day before, or,
-   * for one already due whose artwork is not in yet, "Coming soon".
-   */
-  function comesOn(slug: string) {
-    const day = unlockDay(slug);
-    return day && today.day !== null && today.now !== null && day > today.day
-      ? unlocksIn(day, today.day, today.now)
-      : t("collection.comingSoon");
+  /** A kártyához, amelynek a rajza még nem érkezett meg. */
+  function comesOn() {
+    return t("collection.comingSoon");
   }
 
   const seen = $derived(
@@ -246,7 +223,7 @@
                     <span
                       class="mt-1 text-sm font-medium text-slate-500 tabular-nums"
                     >
-                      {comesOn(def.slug)}
+                      {comesOn()}
                     </span>
                   </li>
                 {:else}
@@ -283,13 +260,6 @@
                         ? tIn(sceneId, "collection.notSeen")
                         : tIn(sceneId, "collection.seen", { count })}
                     </span>
-                    {#if def.slug === newToday}
-                      <span
-                        class="mt-1 rounded-full bg-orange-100 px-2 py-px text-[0.7rem] font-semibold text-orange-800"
-                      >
-                        {t("collection.newToday")}
-                      </span>
-                    {/if}
                   </li>
                 {/if}
               {/each}

@@ -15,7 +15,7 @@ import type { CreatureDef } from "#lib/scenes/types.ts";
 import { drawArrival, type NewcomerState } from "#lib/session/newcomer.ts";
 import { sightings } from "#lib/session/sightings.svelte.ts";
 import { today } from "#lib/today.svelte.ts";
-import { newcomersSoFar, unlockedSlugs } from "./calendar";
+import { unlockedSlugs } from "./calendar";
 
 function storageKey() {
   return classes.storageKey("halloween-newcomer");
@@ -47,7 +47,7 @@ function save(state: NewcomerState) {
  * Scenes' SVG into the first load (`scenes/art.svelte.ts`).
  */
 export function availableToday(roster: CreatureDef[]): CreatureDef[] {
-  const unlocked = unlockedSlugs(today.day);
+  const unlocked = unlockedSlugs();
   return roster.filter((def) => unlocked.includes(def.slug));
 }
 
@@ -61,7 +61,7 @@ export function drawToday(
   const draw = drawArrival({
     available,
     present,
-    newcomers: newcomersSoFar(day),
+    newcomers: [],
     spotted: (slug) => sightings.count("halloween", slug) > 0,
     state: load(),
     day,

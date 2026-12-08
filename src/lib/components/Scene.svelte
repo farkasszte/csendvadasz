@@ -16,7 +16,6 @@
   import type { CreatureInstance } from "#lib/session/session.svelte.ts";
   import { welcomeFor } from "#lib/scenes/welcome.ts";
   import Creature from "./Creature.svelte";
-  import HollowSign from "./HollowSign.svelte";
 
   let {
     scene,
@@ -107,10 +106,6 @@
       ongone={() => ondepart(creature.id)}
     />
   {/each}
-
-  {#if scene.id === "halloween"}
-    <HollowSign />
-  {/if}
 
   <!-- One veil over the whole Scene, never a per-Creature effect. -->
   <div class="too-loud-veil pointer-events-none absolute inset-0"></div>

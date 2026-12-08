@@ -81,7 +81,7 @@
           {t(`scene.${app.scene.id}.name` as UiKey)}
         </span>
         <span class="block truncate text-xs text-slate-500">
-          {sceneHint(app.scene.id, today.day)}
+          {sceneHint(app.scene.id)}
         </span>
       </span>
     </span>
