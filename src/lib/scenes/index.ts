@@ -286,8 +286,13 @@ export const SCENES: Record<SceneId, SceneDef> = {
 };
 
 /** Whether a Scene is on offer on a given day (null: not known yet). */
-export function isAvailable(id: SceneId, day: string | null): boolean {
-  return SCENES[id].openOn?.(day) ?? true;
+export function isAvailable(
+  id: SceneId,
+  day: string | null,
+  allYear = false,
+): boolean {
+  // Egész évben: a tanár beállítása felülírja a szezont (Halloween).
+  return allYear || (SCENES[id].openOn?.(day) ?? true);
 }
 
 /**
@@ -295,9 +300,12 @@ export function isAvailable(id: SceneId, day: string | null): boolean {
  * only on offer for a while come first, so they are not missed while they
  * last.
  */
-export function availableScenes(day: string | null): SceneDef[] {
+export function availableScenes(
+  day: string | null,
+  allYear = false,
+): SceneDef[] {
   const scenes = Object.values(SCENES).filter((scene) =>
-    isAvailable(scene.id, day),
+    isAvailable(scene.id, day, allYear),
   );
   return [
     ...scenes.filter((scene) => scene.openOn),

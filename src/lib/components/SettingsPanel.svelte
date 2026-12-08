@@ -352,6 +352,17 @@
       >
         {tIn(app.scene.id, "settings.summon")}
       </button>
+      <!-- A szezonális jelenet a maga idején érkezik; ez a kapcsoló egész évben nyitva tartja. -->
+      <label class="flex items-start gap-2 text-xs text-slate-600">
+        <input
+          type="checkbox"
+          class="mt-0.5 size-4 accent-slate-700"
+          checked={settings.seasonal}
+          onchange={(event) =>
+            (settings.seasonal = event.currentTarget.checked)}
+        />
+        <span>{t("settings.seasonal")}</span>
+      </label>
       {#if app.scene.id === "halloween"}
         <details class="group">
           <summary

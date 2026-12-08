@@ -93,6 +93,12 @@ interface StoredSettings {
   counterMode: CounterMode;
   /** A munkajelleg-kártyákra mentett cél és ritmus. */
   workTypes: Record<WorkType, WorkTypeSetting>;
+  /**
+   * A szezonális jelenet (Halloween) egész évben elérhető. Alapból kikapcsolva:
+   * a jelenet a maga idejében érkezik és tűnik el, de a tanár kipróbálhatja,
+   * vagy egy témahetet a szezonon kívül is megtarthat.
+   */
+  seasonal: boolean;
 }
 
 const DEFAULTS: StoredSettings = {
@@ -108,6 +114,7 @@ const DEFAULTS: StoredSettings = {
   showCounter: false,
   counterMode: "arrived",
   workTypes: DEFAULT_WORK_TYPES,
+  seasonal: false,
 };
 
 function clampGoal(goal: unknown, fallback: number) {
@@ -173,6 +180,9 @@ function read(): StoredSettings {
     if (stored.counterMode !== "arrived" && stored.counterMode !== "present") {
       delete stored.counterMode;
     }
+    // A szezonális jelenet kapcsolója később került bele: csak a valódi
+    // logikai érték marad meg, minden más a gyári (kikapcsolt) állapotra esik.
+    if (typeof stored.seasonal !== "boolean") delete stored.seasonal;
     // A Scene this version no longer has falls back to the default.
     if (stored.scene && !SCENE_IDS.includes(stored.scene)) delete stored.scene;
     return { ...DEFAULTS, ...stored };
@@ -345,6 +355,15 @@ class Settings {
 
   set counterMode(value: CounterMode) {
     this.#stored = { ...this.#stored, counterMode: value };
+    this.#save();
+  }
+
+  get seasonal() {
+    return this.#stored.seasonal;
+  }
+
+  set seasonal(value: boolean) {
+    this.#stored = { ...this.#stored, seasonal: value };
     this.#save();
   }
 

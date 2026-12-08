@@ -15,6 +15,7 @@ import {
   type SceneDef,
   type SceneId,
 } from "#lib/scenes/index.ts";
+import { settings } from "#lib/settings/settings.svelte.ts";
 
 const STORAGE_KEY = "class-noise-level:seen-scenes";
 
@@ -33,7 +34,7 @@ class NewScenes {
 
   /** The new Scenes on offer on a given day that no menu has shown yet. */
   unseen(day: string | null): SceneDef[] {
-    return availableScenes(day).filter(
+    return availableScenes(day, settings.seasonal).filter(
       (scene) => scene.isNew && !this.#seen.includes(scene.id),
     );
   }
