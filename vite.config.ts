@@ -18,6 +18,12 @@ export default defineConfig({
       // device and there is no server to talk to.
       adapter: adapter({ fallback: "404.html" }),
 
+      // Nincs óránkénti újrapróbálkozás az új verzióra: a tanár egy lapon
+      // dolgozik egész órán, és a Csendvadász nem jelez verziófrissítést. A
+      // fókuszra és hiba esetére épülő ellenőrzés megmarad, mert az a
+      // deploy után beragadt klienscsomagot javítja ki.
+      version: { pollInterval: 0 },
+
       prerender: {
         // #how-it-works opens the info drawer rather than naming an element,
         // so nothing on the page carries that id on purpose.
