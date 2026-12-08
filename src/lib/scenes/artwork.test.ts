@@ -16,6 +16,7 @@ import { PREHISTORIC_ROSTER } from "./prehistoric/roster";
 import { REEF_ROSTER } from "./reef/roster";
 import { SAVANNA_ROSTER } from "./savanna/roster";
 import { HUNGARY_ROSTER } from "./hungary/roster";
+import { TANYA_ROSTER } from "./tanya/roster";
 import { SPACE_ROSTER } from "./space/roster";
 import { ANIMATABLE_PARTS, type CreatureDef, type SceneId } from "./types";
 
@@ -29,6 +30,7 @@ const ROSTERS: Record<SceneId, CreatureDef[]> = {
   arctic: ARCTIC_ROSTER,
   mythical: MYTHICAL_ROSTER,
   hungary: HUNGARY_ROSTER,
+  tanya: TANYA_ROSTER,
   halloween: HALLOWEEN_ROSTER,
 };
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 82">
+  <!-- Puli: fekete, zsinóros szőrű pásztorkutya, a szőr csomókban lóg. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <path d="M26 34 C 14 30, 6 36, 4 46 C 10 44, 16 42, 24 44 Z" fill="#2f2f38"/>
+    <path d="M8 40 C 4 44, 4 50, 8 52 C 12 50, 12 44, 10 40 Z" fill="#26262e"/>
+  </g>
+
+  <!-- Négy rövid láb, a szőr alól kilátszó mancsokkal. -->
+  <g fill="#2f2f38">
+    <rect x="38" y="58" width="11" height="22" rx="5"/>
+    <rect x="54" y="60" width="11" height="20" rx="5" fill="#26262e"/>
+    <rect x="78" y="58" width="11" height="22" rx="5"/>
+    <rect x="90" y="60" width="11" height="20" rx="5" fill="#26262e"/>
+  </g>
+  <g fill="#1f1f26">
+    <ellipse cx="43.5" cy="79" rx="7" ry="3"/>
+    <ellipse cx="59.5" cy="79" rx="7" ry="3"/>
+    <ellipse cx="83.5" cy="79" rx="7" ry="3"/>
+    <ellipse cx="95.5" cy="79" rx="7" ry="3"/>
+  </g>
+
+  <!-- Test: tömör, szőrme-alak. -->
+  <ellipse cx="66" cy="44" rx="34" ry="22" fill="#2f2f38"/>
+  <ellipse cx="66" cy="48" rx="26" ry="12" fill="#26262e" opacity="0.7"/>
+
+  <!-- Zsinórok: lelógó fürtök a has és a far felé. -->
+  <g fill="#26262e">
+    <path d="M40 56 C 38 62, 40 68, 44 70 C 46 64, 45 58, 44 54 Z"/>
+    <path d="M52 58 C 50 66, 52 72, 56 74 C 58 68, 57 60, 56 56 Z"/>
+    <path d="M66 58 C 65 66, 67 72, 71 74 C 73 68, 72 60, 71 56 Z"/>
+    <path d="M80 56 C 79 64, 81 70, 85 72 C 87 66, 86 58, 85 54 Z"/>
+    <path d="M92 52 C 92 58, 94 64, 98 66 C 99 60, 98 54, 97 50 Z"/>
+  </g>
+
+  <!-- Fej: a szőr között alig látszó, előre tartott. -->
+  <ellipse cx="98" cy="34" rx="16" ry="14" fill="#2f2f38"/>
+  <ellipse cx="102" cy="42" rx="9" ry="6" fill="#26262e"/>
+
+  <!-- Fül: két lelógó, zsinóros fül. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 0%">
+    <path d="M92 26 C 86 24, 82 28, 82 34 C 86 34, 90 32, 94 30 Z" fill="#26262e"/>
+    <path d="M106 22 C 112 20, 116 24, 116 30 C 112 30, 108 28, 104 26 Z" fill="#26262e"/>
+  </g>
+
+  <!-- Orr. -->
+  <ellipse cx="110" cy="38" rx="4.5" ry="3.6" fill="#1f1f26"/>
+
+  <!-- Szignatúra-szem: a bozont alól elővillanó fehér. -->
+  <circle cx="100" cy="32" r="3.4" fill="#2b2b3a"/>
+  <circle cx="98.8" cy="30.8" r="0.95" fill="#ffffff"/>
+</svg>

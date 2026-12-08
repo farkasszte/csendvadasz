@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+  <!--
+    Homokháti tanya: a déli homokvidék egy nyári délutánon. A talaj homokos,
+    a ház vályog, a tető nád, az akácok lapos tetejűek. A rét felső éle 670,
+    mert a jelenet állatai 0,62-től lefelé járnak (a rét sávja a színpad
+    magasságának 0,62-0,97-e).
+  -->
+  <defs>
+    <linearGradient id="tanya-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fbcd6"/>
+      <stop offset="0.5" stop-color="#cfe2e6"/>
+      <stop offset="0.85" stop-color="#f3e3c2"/>
+      <stop offset="1" stop-color="#f0dcb4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#tanya-sky)"/>
+
+  <!-- A nap jobbra fent, hogy ne üljön a Note helyére. -->
+  <circle cx="1580" cy="205" r="118" fill="#ffd166" opacity="0.18"/>
+  <circle cx="1580" cy="205" r="66" fill="#ffe6b0" opacity="0.95"/>
+
+  <!-- Két fátyolfelhő balra. -->
+  <ellipse cx="330" cy="180" rx="140" ry="30" fill="#f7f2e2" opacity="0.8"/>
+  <ellipse cx="392" cy="162" rx="80" ry="26" fill="#f7f2e2" opacity="0.8"/>
+  <ellipse cx="520" cy="220" rx="96" ry="22" fill="#f7f2e2" opacity="0.6"/>
+
+  <!-- A homokhát a láthatáron: halvány, messzi sáv. -->
+  <path d="M0 636 C 260 606, 520 632, 800 620 C 1100 608, 1420 638, 1920 622 L 1920 700 L 0 700 Z" fill="#e0cda2"/>
+  <path d="M0 660 C 300 638, 620 660, 920 650 C 1240 640, 1560 664, 1920 652 L 1920 700 L 0 700 Z" fill="#d9c48f"/>
+
+  <!-- Akácos a ház mögött és jobbra, lapos lombkoronával. -->
+  <path d="M0 668 C 60 640, 120 628, 190 634 C 250 640, 300 656, 340 664 L 340 700 L 0 700 Z" fill="#7d9a5e"/>
+  <path d="M1150 668 C 1200 630, 1258 610, 1320 616 C 1370 620, 1410 640, 1450 652 C 1520 618, 1600 606, 1680 616 C 1750 624, 1820 646, 1920 654 L 1920 700 L 1150 700 Z" fill="#7d9a5e"/>
+  <path d="M1200 668 C 1250 638, 1310 622, 1370 628 C 1420 634, 1470 652, 1520 660 L 1920 668 L 1920 700 L 1200 700 Z" fill="#6b8850"/>
+
+  <!-- A tanya: vályogház nádas tetővel, tornáccal. -->
+  <g>
+    <!-- A ház árnyéka a homokon. -->
+    <ellipse cx="530" cy="702" rx="230" ry="18" fill="#c9b183" opacity="0.55"/>
+    <!-- Fal. -->
+    <rect x="340" y="566" width="360" height="134" fill="#f6f2e6"/>
+    <!-- A fal alsó, sötétebb sávja (felvert sár). -->
+    <rect x="340" y="662" width="360" height="38" fill="#e5dcc6"/>
+    <!-- A nádas tető: vastag, lehajló eresz. -->
+    <path d="M320 580 L 520 470 L 720 580 C 720 588, 712 592, 700 592 L 340 592 C 328 592, 320 588, 320 580 Z" fill="#c8a86a"/>
+    <path d="M320 580 L 520 470 L 720 580 L 700 586 L 520 486 L 340 586 Z" fill="#a8894f" opacity="0.55"/>
+    <!-- Kémény. -->
+    <rect x="640" y="486" width="30" height="58" fill="#d8cdb4"/>
+    <rect x="634" y="478" width="42" height="12" rx="3" fill="#c3b494"/>
+    <!-- Ajtó, tok, kilincs, küszöb. -->
+    <rect x="474" y="612" width="54" height="70" fill="#7a5a3d"/>
+    <rect x="469" y="607" width="64" height="75" fill="none" stroke="#5c4334" stroke-width="4"/>
+    <circle cx="518" cy="650" r="3" fill="#e0cb9a"/>
+    <rect x="464" y="698" width="74" height="6" fill="#d8cdb4"/>
+    <!-- Két ablak zöld spalettával (a homokháti házak kedvelt színe). -->
+    <g>
+      <rect x="382" y="612" width="52" height="44" fill="#f6f2e6" stroke="#5c4334" stroke-width="3"/>
+      <rect x="385" y="615" width="46" height="38" fill="#9fc0da"/>
+      <path d="M408 615 L 408 653 M 385 634 L 431 634" stroke="#5c4334" stroke-width="2"/>
+      <rect x="374" y="612" width="8" height="44" fill="#5f7f4a"/>
+      <rect x="434" y="612" width="8" height="44" fill="#5f7f4a"/>
+    </g>
+    <g>
+      <rect x="592" y="612" width="52" height="44" fill="#f6f2e6" stroke="#5c4334" stroke-width="3"/>
+      <rect x="595" y="615" width="46" height="38" fill="#9fc0da"/>
+      <path d="M618 615 L 618 653 M 595 634 L 641 634" stroke="#5c4334" stroke-width="2"/>
+      <rect x="584" y="612" width="8" height="44" fill="#5f7f4a"/>
+      <rect x="644" y="612" width="8" height="44" fill="#5f7f4a"/>
+    </g>
+    <!-- Tornác: faoszlopok és egy keskeny előtető. -->
+    <rect x="352" y="640" width="10" height="60" fill="#8c6a45"/>
+    <rect x="678" y="640" width="10" height="60" fill="#8c6a45"/>
+    <path d="M344 640 L 696 640 L 690 650 L 350 650 Z" fill="#8c6a45" opacity="0.85"/>
+  </g>
+
+  <!-- Gémeskút a ház mellett. -->
+  <g>
+    <ellipse cx="1010" cy="702" rx="90" ry="12" fill="#c9b183" opacity="0.5"/>
+    <rect x="944" y="628" width="16" height="76" rx="4" fill="#8c6a45"/>
+    <rect x="1062" y="644" width="16" height="60" rx="4" fill="#8c6a45"/>
+    <path d="M952 628 L 1030 566 L 1042 578 L 966 640 Z" fill="#a8894f"/>
+    <path d="M1030 566 L 1042 578" stroke="#7a5a3d" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1058 566 L 1058 650" stroke="#5c4334" stroke-width="5" stroke-linecap="round"/>
+    <rect x="1046" y="650" width="22" height="20" rx="3" fill="#a8894f"/>
+    <!-- A kút kávája. -->
+    <ellipse cx="1012" cy="700" rx="46" ry="12" fill="#b89a6a"/>
+    <ellipse cx="1012" cy="696" rx="38" ry="9" fill="#8f7448"/>
+  </g>
+
+  <!-- Karám: karókerítés jobbra. -->
+  <g stroke="#8c6a45" stroke-linecap="round" fill="none">
+    <path d="M1240 690 L 1720 696" stroke-width="7"/>
+    <path d="M1240 660 L 1720 666" stroke-width="7"/>
+    <g stroke-width="9">
+      <path d="M1252 640 L 1252 706"/>
+      <path d="M1368 642 L 1368 708"/>
+      <path d="M1484 643 L 1484 709"/>
+      <path d="M1600 645 L 1600 711"/>
+      <path d="M1716 646 L 1716 712"/>
+    </g>
+  </g>
+
+  <!-- A rét felső éle 670: innentől járnak az állatok. -->
+  <path d="M0 670 C 240 656, 480 676, 720 668 C 980 660, 1240 678, 1500 668 C 1700 660, 1830 674, 1920 668 L 1920 1080 L 0 1080 Z" fill="#a8c07a"/>
+  <path d="M0 690 C 300 674, 620 694, 900 686 C 1200 678, 1520 694, 1920 684 L 1920 730 L 0 730 Z" fill="#2b2b3a" opacity="0.04"/>
+
+  <!-- Homokos udvar a ház előtt. -->
+  <path d="M190 700 C 340 676, 640 676, 800 698 C 860 720, 830 790, 700 812 C 520 838, 300 828, 210 790 C 160 762, 160 720, 190 700 Z" fill="#e3cfa2"/>
+  <path d="M214 712 C 350 694, 610 694, 760 712 C 800 736, 770 780, 660 796 C 500 816, 330 810, 250 782 C 208 762, 200 730, 214 712 Z" fill="#e9d8b0" opacity="0.9"/>
+
+  <!-- Dűlőút a ház elől a kép aljáig. -->
+  <path d="M690 780 C 760 850, 830 960, 880 1080 L 1120 1080 C 1050 950, 950 850, 830 780 Z" fill="#dcc79a"/>
+  <path d="M690 780 C 760 850, 830 960, 880 1080 L 1120 1080 C 1050 950, 950 850, 830 780 Z" fill="#2b2b3a" opacity="0.04"/>
+
+  <!-- Fűcsomók, hogy a rét ne legyen sima. -->
+  <g fill="#8fae64" opacity="0.9">
+    <path d="M120 760 q 7 -20 14 0 q 5 -16 12 0 z"/>
+    <path d="M260 900 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M520 950 q 9 -24 18 0 q 7 -20 16 0 z"/>
+    <path d="M980 860 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M1180 940 q 9 -24 18 0 q 7 -20 16 0 z"/>
+    <path d="M1480 800 q 8 -22 16 0 q 6 -18 14 0 z"/>
+    <path d="M1520 990 q 10 -26 20 0 q 8 -22 18 0 z"/>
+    <path d="M820 1030 q 9 -24 18 0 q 7 -20 16 0 z"/>
+  </g>
+</svg>

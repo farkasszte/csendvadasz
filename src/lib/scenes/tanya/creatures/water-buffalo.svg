@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 158">
+  <!-- Vízibivaly: nehéz, alacsony tartású test, hátul bojtos farok. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <path d="M40 74 C 30 78, 24 88, 24 100" fill="none" stroke="#3f3e46" stroke-width="6" stroke-linecap="round"/>
+    <path d="M24 98 C 20 106, 20 114, 24 120 C 30 116, 32 108, 30 100 Z" fill="#2f2e36"/>
+  </g>
+
+  <!-- Négy rövid, erős láb, hasított patával. -->
+  <g fill="#3f3e46">
+    <rect x="52" y="104" width="20" height="50" rx="9"/>
+    <rect x="80" y="106" width="20" height="48" rx="9" fill="#4b4a52"/>
+    <rect x="152" y="104" width="20" height="50" rx="9"/>
+    <rect x="180" y="106" width="20" height="48" rx="9" fill="#4b4a52"/>
+  </g>
+  <g fill="#2b2b3a">
+    <path d="M53 146 L 63 146 L 63 156 L 53 156 Z"/>
+    <path d="M65 146 L 72 146 L 72 156 L 65 156 Z"/>
+    <path d="M81 146 L 90 146 L 90 156 L 81 156 Z"/>
+    <path d="M92 146 L 100 146 L 100 156 L 92 156 Z"/>
+    <path d="M153 146 L 163 146 L 163 156 L 153 156 Z"/>
+    <path d="M165 146 L 172 146 L 172 156 L 165 156 Z"/>
+    <path d="M181 146 L 190 146 L 190 156 L 181 156 Z"/>
+    <path d="M192 146 L 200 146 L 200 156 L 192 156 Z"/>
+  </g>
+
+  <!-- Test: mély hordó, magas marral. -->
+  <path d="M34 96 C 30 72, 52 52, 80 46 C 106 40, 150 40, 172 52 C 192 62, 200 80, 198 96 C 196 114, 178 124, 148 124 L 74 124 C 48 124, 36 114, 34 96 Z" fill="#4b4a52"/>
+  <path d="M34 96 C 30 72, 52 52, 80 46 C 106 40, 150 40, 172 52 C 192 62, 200 80, 198 96 C 196 114, 178 124, 148 124 L 74 124 C 48 124, 36 114, 34 96 Z" fill="#2b2b3a" opacity="0.06"/>
+  <!-- Has és váll: világosabb réteg. -->
+  <path d="M56 110 C 90 100, 150 100, 190 108 C 182 120, 140 126, 104 126 C 76 126, 60 120, 56 110 Z" fill="#5d5c66" opacity="0.8"/>
+
+  <!-- Fej: alacsonyan tartott, széles koponya. -->
+  <path d="M176 62 C 190 58, 206 64, 214 76 C 220 86, 218 98, 208 104 C 196 110, 180 106, 174 96 C 168 86, 168 70, 176 62 Z" fill="#4b4a52"/>
+  <!-- Orr és pofa. -->
+  <ellipse cx="212" cy="94" rx="9" ry="7" fill="#7c7a84"/>
+  <ellipse cx="216" cy="92" rx="2.2" ry="2.6" fill="#2b2b3a"/>
+  <ellipse cx="216" cy="98" rx="2.2" ry="2.6" fill="#2b2b3a"/>
+
+  <!-- Fül: kicsi, a szarv alatt. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <path d="M186 66 C 182 58, 184 52, 190 54 C 194 56, 194 62, 192 68 Z" fill="#3f3e46"/>
+    <path d="M200 62 C 198 54, 202 50, 206 54 C 208 58, 206 62, 204 66 Z" fill="#3f3e46"/>
+  </g>
+
+  <!-- Szarv: hátrafelé ívelő, vastag, világos. -->
+  <path d="M182 64 C 164 56, 148 46, 140 32 C 148 40, 162 48, 186 56 Z" fill="#d9d0b0"/>
+  <path d="M192 60 C 178 48, 172 34, 174 20 C 182 32, 188 46, 198 56 Z" fill="#e6dfc4"/>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="196" cy="78" r="4" fill="#2b2b3a"/>
+  <circle cx="194.6" cy="76.6" r="1.1" fill="#ffffff"/>
+</svg>

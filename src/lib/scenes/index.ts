@@ -51,6 +51,10 @@ import SavannaNoteArt from "./savanna/NoteArt.svelte";
 import { SAVANNA_ROSTER } from "./savanna/roster";
 import SpaceAmbient from "./space/AmbientLife.svelte";
 import HungaryAmbient from "./hungary/AmbientLife.svelte";
+import TanyaAmbient from "./tanya/AmbientLife.svelte";
+import tanyaIcon from "./tanya/icon.svg";
+import { TANYA_NOTE } from "./tanya/note";
+import { TANYA_ROSTER } from "./tanya/roster";
 import hungaryIcon from "./hungary/icon.svg";
 import { HUNGARY_NOTE } from "./hungary/note";
 import { HUNGARY_ROSTER } from "./hungary/roster";
@@ -250,6 +254,18 @@ export const SCENES: Record<SceneId, SceneDef> = {
     // sáv díszlet: a horizont (0,648) fölött nincs talaj, ezért az ott álló
     // állat a levegőben lógna, a tó tetején pedig a vízen járna.
     keepOut: { xMin: 0, xMax: 1, yMin: 0.62, yMax: 0.762 },
+    isNew: true,
+  },
+  tanya: {
+    id: "tanya",
+    icon: tanyaIcon,
+    roster: TANYA_ROSTER,
+    Ambient: TanyaAmbient,
+    // Száraz, homokos legelő: nincs víz, amibe a mélység belelógna.
+    depthFade: false,
+    departure: "run",
+    whilePaused: "listen",
+    note: TANYA_NOTE,
     isNew: true,
   },
   halloween: {

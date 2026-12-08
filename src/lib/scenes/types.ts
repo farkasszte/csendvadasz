@@ -16,6 +16,7 @@ export type SceneId =
   | "arctic"
   | "mythical"
   | "hungary"
+  | "tanya"
   | "halloween";
 
 export const SCENE_IDS: SceneId[] = [
@@ -28,6 +29,7 @@ export const SCENE_IDS: SceneId[] = [
   "arctic",
   "mythical",
   "hungary",
+  "tanya",
   // Only on offer for a few weeks a year (`scenes/halloween/calendar.ts`).
   "halloween",
 ];

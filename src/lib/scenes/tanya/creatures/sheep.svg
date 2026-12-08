@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 104">
+  <!-- Birka: gömbölyű gyapjú, sötét fej és lábak. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <ellipse cx="26" cy="44" rx="9" ry="11" fill="#f4efe0"/>
+  </g>
+
+  <!-- Négy vékony láb a gyapjú alól. -->
+  <g fill="#4a4340">
+    <rect x="42" y="70" width="7" height="30" rx="3.4"/>
+    <rect x="58" y="72" width="7" height="28" rx="3.4" fill="#3d3835"/>
+    <rect x="96" y="70" width="7" height="30" rx="3.4"/>
+    <rect x="110" y="72" width="7" height="28" rx="3.4" fill="#3d3835"/>
+  </g>
+  <g fill="#2b2b3a">
+    <ellipse cx="45.5" cy="101" rx="5" ry="2.6"/>
+    <ellipse cx="61.5" cy="101" rx="5" ry="2.6"/>
+    <ellipse cx="99.5" cy="101" rx="5" ry="2.6"/>
+    <ellipse cx="113.5" cy="101" rx="5" ry="2.6"/>
+  </g>
+
+  <!-- Gyapjú: fodros felhő, három tónusban. -->
+  <path d="M32 60 C 24 56, 24 44, 32 40 C 32 28, 46 22, 58 26 C 64 16, 82 14, 92 24 C 104 18, 120 26, 120 38 C 130 42, 130 56, 120 60 C 120 72, 104 78, 92 72 C 82 80, 62 80, 54 72 C 42 78, 30 72, 32 60 Z" fill="#f7f3e6"/>
+  <path d="M40 56 C 36 52, 38 44, 46 42 C 50 36, 62 34, 70 38 C 78 32, 92 34, 96 42 C 106 42, 112 50, 108 56 C 104 64, 88 66, 78 62 C 68 66, 50 64, 40 56 Z" fill="#e8e1cd" opacity="0.85"/>
+  <path d="M52 64 C 58 68, 70 68, 76 64 C 82 68, 94 68, 100 62 C 94 70, 70 74, 52 64 Z" fill="#d9d1ba" opacity="0.9"/>
+
+  <!-- Fej: sötét, hosszúkás, jobbra néz. -->
+  <ellipse cx="118" cy="46" rx="15" ry="13" fill="#4a4340"/>
+  <ellipse cx="130" cy="52" rx="8" ry="6" fill="#3d3835"/>
+  <ellipse cx="134" cy="50" rx="3" ry="2.4" fill="#26221f"/>
+
+  <!-- Fül: két oldalt lelógó. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 0%">
+    <path d="M108 38 C 100 36, 96 42, 98 48 C 102 46, 106 42, 110 40 Z" fill="#3d3835"/>
+    <path d="M124 36 C 132 34, 136 40, 134 46 C 130 44, 126 40, 122 38 Z" fill="#3d3835"/>
+  </g>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="122" cy="43" r="3.4" fill="#2b2b3a"/>
+  <circle cx="120.8" cy="41.8" r="0.95" fill="#ffffff"/>
+</svg>
