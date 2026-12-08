@@ -3,7 +3,9 @@
   // Shown as images, as in the collection: nothing here animates.
   const artUrls: Record<string, string> = {};
 
+  // Üres rajzra ne készüljön (és ne tárolódjon) törött blob.
   function artUrl(key: string, svg: string) {
+    if (!svg) return "";
     artUrls[key] ??= URL.createObjectURL(
       new Blob([svg], { type: "image/svg+xml" }),
     );

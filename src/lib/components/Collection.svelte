@@ -5,7 +5,16 @@
   // the image it drew instead of repainting every SVG on each Scene switch.
   const artUrls: Record<string, string> = {};
 
+  /**
+   * A kártya képének címe, állatonként egyszer, az oldal életére.
+   *
+   * Üres rajzra üres címet adunk: korábban ilyenkor egy üres blobot készítettünk
+   * és azt el is tároltuk, így a böngésző törött kép ikonját mutatta, és a
+   * később megérkező rajz már sosem került a helyére. Üres címmel a kártya
+   * egyszerűen üres marad, amíg a jelenet rajza meg nem jön.
+   */
   function artUrl(key: string, svg: string) {
+    if (!svg) return "";
     artUrls[key] ??= URL.createObjectURL(
       new Blob([svg], { type: "image/svg+xml" }),
     );
