@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 86">
-  <!-- Konty: egyetlen, hátrafelé ívelő tollszál. -->
-  <path d="M71 25 C 74 17, 82 10, 92 8 C 85 14, 77 19, 74 26 Z" fill="#2b2b3a"/>
+  <!-- Konty: egyetlen, hátrafelé (a csőrrel ellenkező irányba) ívelő tollszál. -->
+  <path d="M76 26 C 75 16, 69 7, 57 2 C 65 9, 71 16, 71 27 Z" fill="#2b2b3a"/>
   <!-- Tail. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
     <path d="M36 50 C 24 54, 14 60, 6 68 C 18 68, 30 62, 40 56 Z" fill="#3d4050"/>
