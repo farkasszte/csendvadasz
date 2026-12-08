@@ -37,8 +37,9 @@
         <a
           href={resolve("/")}
           class="rounded-lg px-2 py-1 text-sm font-medium text-slate-600 hover:text-slate-900"
-          >{t("common.back")}</a
         >
+          {t("common.back")}
+        </a>
         <LanguagePicker />
       </div>
     </div>
@@ -62,14 +63,14 @@
       <img src={asset("/favicon.svg")} alt="" class="size-6" />
       {t("common.builtBy")}
     </a>
-    <a href={resolve("/#how-it-works")} class="hover:text-slate-900"
-      >{t("common.howItWorks")}</a
-    >
-    <a href={resolve("/about")} class="hover:text-slate-900"
-      >{t("common.about")}</a
-    >
-    <a href={resolve("/privacy")} class="hover:text-slate-900"
-      >{t("common.privacy")}</a
-    >
+    <a href={resolve("/#how-it-works")} class="hover:text-slate-900">
+      {t("common.howItWorks")}
+    </a>
+    <a href={resolve("/about")} class="hover:text-slate-900">
+      {t("common.about")}
+    </a>
+    <a href={resolve("/privacy")} class="hover:text-slate-900">
+      {t("common.privacy")}
+    </a>
   </footer>
 </div>

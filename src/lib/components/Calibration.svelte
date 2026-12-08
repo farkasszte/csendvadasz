@@ -163,8 +163,10 @@
     {#if stage !== "done"}
       <button
         class="rounded-md border border-slate-300 px-3 py-1 text-sm hover:bg-slate-50"
-        onclick={close}>{t("common.cancel")}</button
+        onclick={close}
       >
+        {t("common.cancel")}
+      </button>
     {/if}
   </div>
 

@@ -56,9 +56,9 @@
         role="alertdialog"
         aria-label={t("controls.confirmReset")}
       >
-        <span class="px-1 text-sm text-slate-700"
-          >{t("controls.resetQuestion")}</span
-        >
+        <span class="px-1 text-sm text-slate-700">
+          {t("controls.resetQuestion")}
+        </span>
         <button
           class="rounded-full bg-rose-600 px-4 py-2 text-sm font-medium text-white"
           onclick={reset}
@@ -119,9 +119,9 @@
               <rect x="14" y="5" width="4" height="14" rx="1" />
             {/if}
           </svg>
-          <span class="hidden sm:inline"
-            >{app.paused ? t("controls.resume") : t("controls.pause")}</span
-          >
+          <span class="hidden sm:inline">
+            {app.paused ? t("controls.resume") : t("controls.pause")}
+          </span>
         </button>
       {/if}
 

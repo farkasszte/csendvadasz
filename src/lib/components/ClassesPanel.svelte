@@ -106,8 +106,10 @@
       </h1>
       <button
         class="rounded-md border border-slate-300 px-3 py-1 text-sm hover:bg-slate-50"
-        onclick={onclose}>{t("common.close")}</button
+        onclick={onclose}
       >
+        {t("common.close")}
+      </button>
     </div>
 
     <div class="min-h-0 flex-1 overflow-y-auto px-4 pb-4 sm:px-6 sm:pb-6">
@@ -136,14 +138,16 @@
                 />
                 <button
                   class="rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium text-white"
-                  >{t("classes.save")}</button
                 >
+                  {t("classes.save")}
+                </button>
                 <button
                   type="button"
                   class="rounded-md border border-slate-300 px-3 py-1.5 text-sm hover:bg-slate-50"
                   onclick={() => (renamingId = null)}
-                  >{t("common.cancel")}</button
                 >
+                  {t("common.cancel")}
+                </button>
               </form>
             {:else}
               <div class="flex min-w-0 flex-1 items-center gap-2 px-2 py-1.5">
@@ -151,8 +155,9 @@
                 {#if current}
                   <span
                     class="shrink-0 rounded-full bg-slate-900 px-2 py-0.5 text-xs text-white"
-                    >{t("classes.current")}</span
                   >
+                    {t("classes.current")}
+                  </span>
                 {/if}
               </div>
               <button
@@ -215,8 +220,10 @@
         />
         <button
           class="shrink-0 rounded-md bg-slate-900 px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
-          disabled={!newName.trim()}>{t("classes.add")}</button
+          disabled={!newName.trim()}
         >
+          {t("classes.add")}
+        </button>
       </form>
 
       <p
@@ -253,14 +260,18 @@
           <button
             type="button"
             class="rounded-md border border-slate-300 px-3 py-1.5 text-sm hover:bg-slate-50"
-            onclick={makeCode}>{t("classes.backupExport")}</button
+            onclick={makeCode}
           >
+            {t("classes.backupExport")}
+          </button>
           <button
             type="button"
             class="rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium text-white disabled:opacity-40"
             disabled={!backupCode.trim()}
-            onclick={loadCode}>{t("classes.backupImport")}</button
+            onclick={loadCode}
           >
+            {t("classes.backupImport")}
+          </button>
         </div>
         {#if backupMessage}
           <p

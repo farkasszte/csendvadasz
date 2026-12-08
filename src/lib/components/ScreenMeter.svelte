@@ -45,11 +45,11 @@
           : 'bg-emerald-500'}"
         aria-hidden="true"
       ></span>
-      <span class="truncate"
-        >{tooLoud
+      <span class="truncate">
+        {tooLoud
           ? tIn(sceneId, "meter.paused")
-          : tIn(sceneId, "meter.arriving")}</span
-      >
+          : tIn(sceneId, "meter.arriving")}
+      </span>
     </span>
   </div>
   <MeterBar {level} {goal} {tooLoud} class="h-4 rounded-md" />

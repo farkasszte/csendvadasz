@@ -35,13 +35,17 @@
         href={UPSTREAM}
         target="_blank"
         rel="noopener noreferrer"
-        class={link}>Shy Safari</a
-      >{t("about.origin.afterEvent")}<a
+        class={link}
+      >
+        Shy Safari
+      </a>{t("about.origin.afterEvent")}<a
         href={TEACHER_DEV}
         target="_blank"
         rel="noopener noreferrer"
-        class={link}>teacher.dev</a
-      >{t("about.origin.afterTeacher")}
+        class={link}
+      >
+        teacher.dev
+      </a>{t("about.origin.afterTeacher")}
     </p>
   </section>
 
@@ -59,16 +63,18 @@
     <h2 class="mb-3 text-xl font-semibold">{t("about.licenceTitle")}</h2>
     <p class="leading-relaxed text-slate-700">{t("about.licence")}</p>
     <p class="mt-3">
-      <a href={APACHE} target="_blank" rel="noopener noreferrer" class={link}
-        >{t("about.licenceLink")}</a
-      >
+      <a href={APACHE} target="_blank" rel="noopener noreferrer" class={link}>
+        {t("about.licenceLink")}
+      </a>
     </p>
     <p class="mt-3 text-sm text-slate-600">
       {t("about.feedbackTitle")}:
       <a
         href="mailto:farkas.szte@gmail.com?subject=Csendvad%C3%A1sz%20visszajelz%C3%A9s"
-        class={link}>farkas.szte@gmail.com</a
+        class={link}
       >
+        farkas.szte@gmail.com
+      </a>
     </p>
   </section>
 </DocPage>

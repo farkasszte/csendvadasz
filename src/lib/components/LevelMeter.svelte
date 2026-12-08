@@ -34,17 +34,17 @@
 <div class="space-y-2">
   <div class="flex items-center justify-between gap-3">
     <span class="flex items-baseline gap-2">
-      <span class="text-sm font-medium text-slate-600"
-        >{t("meter.current")}</span
-      >
+      <span class="text-sm font-medium text-slate-600">
+        {t("meter.current")}
+      </span>
       <!--
         A pillanatnyi szint számmal: a tanár ehhez tudja állítani a vonalat,
         ahelyett hogy a vonal és a sáv távolságát saccolná. Nem élő régió:
         másodpercenként tízszer változik, felolvasva használhatatlan lenne.
       -->
-      <span class="text-lg font-semibold text-slate-900 tabular-nums"
-        >{Math.round(level)}%</span
-      >
+      <span class="text-lg font-semibold text-slate-900 tabular-nums">
+        {Math.round(level)}%
+      </span>
     </span>
     <span
       class="rounded-full px-3 py-1 text-sm font-semibold {tooLoud

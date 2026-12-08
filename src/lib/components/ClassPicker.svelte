@@ -85,9 +85,9 @@
                 aria-current={current}
                 onclick={() => choose(info.id)}
               >
-                <span class="min-w-0 flex-1 truncate"
-                  >{className(info.name)}</span
-                >
+                <span class="min-w-0 flex-1 truncate">
+                  {className(info.name)}
+                </span>
                 {#if current}
                   <svg
                     viewBox="0 0 24 24"

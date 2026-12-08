@@ -77,12 +77,12 @@
     >
       <img src={app.scene.icon} alt="" class="size-9 shrink-0" />
       <span class="min-w-0 flex-1">
-        <span class="block font-medium text-slate-900"
-          >{t(`scene.${app.scene.id}.name` as UiKey)}</span
-        >
-        <span class="block truncate text-xs text-slate-500"
-          >{sceneHint(app.scene.id, today.day)}</span
-        >
+        <span class="block font-medium text-slate-900">
+          {t(`scene.${app.scene.id}.name` as UiKey)}
+        </span>
+        <span class="block truncate text-xs text-slate-500">
+          {sceneHint(app.scene.id, today.day)}
+        </span>
       </span>
     </span>
     <svg
@@ -103,8 +103,10 @@
     {#if flagged && !open}
       <span
         class="pointer-events-none absolute -top-2 -right-2 rounded-full bg-orange-500 px-1.5 py-px text-[0.65rem] font-semibold tracking-wide text-white uppercase shadow ring-2 ring-white"
-        aria-hidden="true">{t("scene.new")}</span
+        aria-hidden="true"
       >
+        {t("scene.new")}
+      </span>
     {/if}
   </button>
 

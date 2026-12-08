@@ -355,9 +355,9 @@
             onfocus={selectAll}
             onblur={tidy}
           />
-          <span class="text-xs font-medium tracking-normal text-slate-500"
-            >{t("timer.minutes")}</span
-          >
+          <span class="text-xs font-medium tracking-normal text-slate-500">
+            {t("timer.minutes")}
+          </span>
         </label>
         <span aria-hidden="true">:</span>
         <label class="flex flex-col items-center">
@@ -370,9 +370,9 @@
             onfocus={selectAll}
             onblur={tidy}
           />
-          <span class="text-xs font-medium tracking-normal text-slate-500"
-            >{t("timer.seconds")}</span
-          >
+          <span class="text-xs font-medium tracking-normal text-slate-500">
+            {t("timer.seconds")}
+          </span>
         </label>
       </div>
       <!-- A press in a gap between the buttons, or just outside a rounded
@@ -404,8 +404,10 @@
             {#if style === "digits"}
               <span
                 class="grid h-7 place-items-center text-base font-bold tabular-nums"
-                aria-hidden="true">1:23</span
+                aria-hidden="true"
               >
+                1:23
+              </span>
             {:else if style === "circle"}
               <svg viewBox="0 0 24 24" class="size-7" aria-hidden="true">
                 <circle
@@ -486,13 +488,13 @@
       inert={!controlsVisible}
     >
       {#if timer.status === "running"}
-        <button class={buttonClass} onclick={() => timer.pause()}
-          >{t("timer.pause")}</button
-        >
+        <button class={buttonClass} onclick={() => timer.pause()}>
+          {t("timer.pause")}
+        </button>
       {:else if timer.status === "paused"}
-        <button class={buttonClass} onclick={() => timer.resume()}
-          >{t("timer.resume")}</button
-        >
+        <button class={buttonClass} onclick={() => timer.resume()}>
+          {t("timer.resume")}
+        </button>
       {/if}
       <button
         class={timer.status === "done"

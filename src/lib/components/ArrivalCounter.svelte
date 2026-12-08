@@ -49,7 +49,9 @@
   {#key count}
     <span
       class="text-xl font-semibold tabular-nums"
-      in:scale={{ start: 0.6, duration: 300 }}>{count}</span
+      in:scale={{ start: 0.6, duration: 300 }}
     >
+      {count}
+    </span>
   {/key}
 </div>

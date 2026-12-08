@@ -68,17 +68,23 @@
         target="_blank"
         rel="noopener noreferrer"
         class="text-sm font-semibold text-slate-900 hover:underline"
-        >{t("common.builtBy")}</a
       >
+        {t("common.builtBy")}
+      </a>
       <p class="flex items-center gap-2 text-xs font-medium text-slate-600">
-        <a href={resolve("/about")} class="hover:text-slate-900 hover:underline"
-          >{t("common.about")}</a
+        <a
+          href={resolve("/about")}
+          class="hover:text-slate-900 hover:underline"
         >
+          {t("common.about")}
+        </a>
         <span aria-hidden="true" class="text-slate-300">·</span>
         <a
           href={resolve("/privacy")}
-          class="hover:text-slate-900 hover:underline">{t("common.privacy")}</a
+          class="hover:text-slate-900 hover:underline"
         >
+          {t("common.privacy")}
+        </a>
       </p>
     </div>
   </div>

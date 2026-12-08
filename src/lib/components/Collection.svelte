@@ -161,8 +161,9 @@
               : 'border-slate-300 text-slate-700 hover:bg-slate-100'}"
             aria-pressed={sceneId === option.id}
             onclick={() => (sceneId = option.id)}
-            >{t(`scene.${option.id}.name`)}</button
           >
+            {t(`scene.${option.id}.name`)}
+          </button>
         {/each}
       </div>
       <button
@@ -235,8 +236,9 @@
                     </div>
                     <span
                       class="mt-1 text-sm font-medium text-slate-500 tabular-nums"
-                      >{comesOn(def.slug)}</span
                     >
+                      {comesOn(def.slug)}
+                    </span>
                   </li>
                 {:else}
                   <!-- A Creature with a fact to tell shows it on hover. -->
@@ -264,8 +266,9 @@
                     <!-- Long names break at their soft hyphens (see i18n) to fit the card. -->
                     <span
                       class="mt-1 max-w-full text-sm font-medium break-words hyphens-auto text-slate-800"
-                      >{creatureName(def.slug)}</span
                     >
+                      {creatureName(def.slug)}
+                    </span>
                     <span class="text-xs text-slate-500">
                       {count === 0
                         ? tIn(sceneId, "collection.notSeen")
@@ -274,8 +277,9 @@
                     {#if def.slug === newToday}
                       <span
                         class="mt-1 rounded-full bg-orange-100 px-2 py-px text-[0.7rem] font-semibold text-orange-800"
-                        >{t("collection.newToday")}</span
                       >
+                        {t("collection.newToday")}
+                      </span>
                     {/if}
                   </li>
                 {/if}

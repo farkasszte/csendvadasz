@@ -23,14 +23,18 @@
         href="https://www.apache.org/licenses/LICENSE-2.0"
         target="_blank"
         rel="noopener noreferrer"
-        class={link}>{t("privacy.analytics.link")}</a
-      >{t("privacy.analytics.afterLink")}
+        class={link}
+      >
+        {t("privacy.analytics.link")}
+      </a>{t("privacy.analytics.afterLink")}
     </p>
     <p>
       {t("privacy.contact")}<a
         href="mailto:farkas.szte@gmail.com?subject=Csendvad%C3%A1sz%20adatv%C3%A9delem"
-        class={link}>farkas.szte@gmail.com</a
-      >.
+        class={link}
+      >
+        farkas.szte@gmail.com
+      </a>.
     </p>
   </section>
 </DocPage>

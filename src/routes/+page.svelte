@@ -319,9 +319,9 @@
             <p
               class="mt-3 rounded-lg bg-amber-50 px-4 py-3 text-balance text-slate-800 short:mt-2 short:py-2 short:text-sm"
             >
-              <span class="block font-medium"
-                >{tIn(app.scene.id, "start.shy")}</span
-              >
+              <span class="block font-medium">
+                {tIn(app.scene.id, "start.shy")}
+              </span>
               <!-- Checked after mount: the page is prerendered with the default. -->
               {#if app.restored && settings.loudResponse === "pause"}
                 {tIn(app.scene.id, "start.explain")}

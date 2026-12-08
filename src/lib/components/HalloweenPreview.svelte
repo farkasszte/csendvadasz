@@ -111,8 +111,9 @@
           />
           <span
             class="mt-2 max-w-full text-sm font-medium break-words hyphens-auto text-slate-800"
-            >{creatureName(slug)}</span
           >
+            {creatureName(slug)}
+          </span>
           <span class="text-xs text-slate-500">{unlocks(day)}</span>
         </li>
       {/each}

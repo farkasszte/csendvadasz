@@ -105,8 +105,10 @@
       </h2>
       <button
         class="shrink-0 rounded-md border border-slate-300 px-3 py-1 text-sm hover:bg-slate-50"
-        onclick={close}>{t("common.close")}</button
+        onclick={close}
       >
+        {t("common.close")}
+      </button>
     </div>
     <p class="mt-1 text-slate-600">{t("guide.lede")}</p>
 

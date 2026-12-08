@@ -78,8 +78,10 @@
       </h1>
       <button
         class="rounded-md border border-slate-300 px-3 py-1 text-sm hover:bg-slate-50"
-        onclick={onclose}>{t("common.close")}</button
+        onclick={onclose}
       >
+        {t("common.close")}
+      </button>
     </div>
 
     <section class="mt-6 space-y-3">
@@ -168,15 +170,15 @@
               aria-pressed={active}
               onclick={() => chooseWorkType(key)}
             >
-              <span class="block font-semibold"
-                >{t(`goal.${key}.label` as UiKey)}</span
-              >
-              <span class="block text-xs opacity-80"
-                >{t(`goal.${key}.hint` as UiKey)}</span
-              >
-              <span class="mt-1 block text-xs font-medium tabular-nums"
-                >{workTypeSummary(key)}</span
-              >
+              <span class="block font-semibold">
+                {t(`goal.${key}.label` as UiKey)}
+              </span>
+              <span class="block text-xs opacity-80">
+                {t(`goal.${key}.hint` as UiKey)}
+              </span>
+              <span class="mt-1 block text-xs font-medium tabular-nums">
+                {workTypeSummary(key)}
+              </span>
             </button>
             {#if active}
               <button
@@ -244,12 +246,12 @@
               : 'border-slate-300 hover:bg-slate-50'}"
             onclick={() => (settings.loudResponse = key)}
           >
-            <span class="block font-semibold"
-              >{tIn(app.scene.id, `loud.${key}.label`)}</span
-            >
-            <span class="block text-xs opacity-80"
-              >{tIn(app.scene.id, `loud.${key}.hint`)}</span
-            >
+            <span class="block font-semibold">
+              {tIn(app.scene.id, `loud.${key}.label`)}
+            </span>
+            <span class="block text-xs opacity-80">
+              {tIn(app.scene.id, `loud.${key}.hint`)}
+            </span>
           </button>
         {/each}
       </div>
@@ -269,11 +271,11 @@
             onclick={() => settings.useArrivalRatePreset(key)}
           >
             <span class="block font-semibold">{t(`rate.${key}`)}</span>
-            <span class="block text-xs opacity-80"
-              >{tIn(app.scene.id, "rate.hint", {
+            <span class="block text-xs opacity-80">
+              {tIn(app.scene.id, "rate.hint", {
                 minutes: preset.minutes,
-              })}</span
-            >
+              })}
+            </span>
           </button>
         {/each}
       </div>
@@ -328,12 +330,12 @@
               aria-pressed={settings.counterMode === key}
               onclick={() => (settings.counterMode = key)}
             >
-              <span class="block font-semibold"
-                >{tIn(app.scene.id, `counter.${key}.label`)}</span
-              >
-              <span class="block text-xs opacity-80"
-                >{tIn(app.scene.id, `counter.${key}.hint`)}</span
-              >
+              <span class="block font-semibold">
+                {tIn(app.scene.id, `counter.${key}.label`)}
+              </span>
+              <span class="block text-xs opacity-80">
+                {tIn(app.scene.id, `counter.${key}.hint`)}
+              </span>
             </button>
           {/each}
         </div>
