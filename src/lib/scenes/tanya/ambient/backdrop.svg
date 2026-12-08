@@ -79,36 +79,40 @@
 
   <!-- Kerekes kút: kává, két oszlop, kötéllel tekert kerék, hajtókar, vödör. -->
   <g>
-    <ellipse cx="1032" cy="704" rx="86" ry="14" fill="#c9b183" opacity="0.5"/>
+    <ellipse cx="1032" cy="704" rx="62" ry="10" fill="#c9b183" opacity="0.5"/>
 
-    <!-- A kút kávája: kőperem, benne a víz. -->
-    <ellipse cx="1032" cy="700" rx="52" ry="16" fill="#b89a6a"/>
-    <ellipse cx="1032" cy="696" rx="42" ry="12" fill="#8f7448"/>
-    <ellipse cx="1032" cy="698" rx="34" ry="9" fill="#6f8a7a"/>
+    <!-- A kút gyűrűje: betongyűrűk, amelyek a földből kiemelkednek. -->
+    <path d="M998 648 L 998 702 L 1066 702 L 1066 648 A 34 10 0 0 1 998 648 Z" fill="#c9c3b4"/>
+    <path d="M1050 648 L 1050 702 L 1066 702 L 1066 648 A 34 10 0 0 1 1050 648 Z" fill="#a8a294"/>
+    <path d="M996 664 L 1068 664" stroke="#b5af9f" stroke-width="2.4"/>
+    <path d="M996 682 L 1068 682" stroke="#b5af9f" stroke-width="2.4"/>
+    <!-- A gyűrű pereme és a kút szája. -->
+    <ellipse cx="1032" cy="648" rx="34" ry="10" fill="#d8d2c2"/>
+    <ellipse cx="1032" cy="650" rx="25" ry="7" fill="#6f8a7a"/>
 
-    <!-- Két oszlop és a rájuk fekvő gerenda. -->
-    <rect x="988" y="606" width="12" height="96" fill="#8c6a45"/>
-    <rect x="1064" y="606" width="12" height="96" fill="#8c6a45"/>
-    <rect x="980" y="600" width="104" height="10" rx="4" fill="#7a5a3d"/>
+    <!-- Két oszlop a gyűrűn kívül, és a rájuk fekvő gerenda. -->
+    <rect x="984" y="622" width="10" height="80" fill="#8c6a45"/>
+    <rect x="1070" y="622" width="10" height="80" fill="#8c6a45"/>
+    <rect x="978" y="616" width="108" height="9" rx="3" fill="#7a5a3d"/>
 
     <!-- A kerék: agy, abroncs, hat küllő. -->
-    <circle cx="1032" cy="600" r="26" fill="none" stroke="#7a5a3d" stroke-width="6"/>
-    <g stroke="#7a5a3d" stroke-width="4" stroke-linecap="round">
-      <path d="M1032 576 L 1032 624"/>
-      <path d="M1010 588 L 1054 612"/>
-      <path d="M1010 612 L 1054 588"/>
+    <circle cx="1032" cy="616" r="18" fill="none" stroke="#7a5a3d" stroke-width="5"/>
+    <g stroke="#7a5a3d" stroke-width="3.2" stroke-linecap="round">
+      <path d="M1032 598 L 1032 634"/>
+      <path d="M1016 607 L 1048 625"/>
+      <path d="M1016 625 L 1048 607"/>
     </g>
-    <circle cx="1032" cy="600" r="7" fill="#5c4334"/>
+    <circle cx="1032" cy="616" r="5" fill="#5c4334"/>
 
     <!-- Hajtókar a kerék agyán. -->
-    <path d="M1032 600 L 1066 620" stroke="#7a5a3d" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="1068" cy="621" r="5" fill="#5c4334"/>
+    <path d="M1032 616 L 1056 630" stroke="#7a5a3d" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="1058" cy="631" r="4" fill="#5c4334"/>
 
     <!-- Kötél a kerekről a vödörig. -->
-    <path d="M1024 624 L 1024 646" stroke="#5c4334" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M1014 646 L 1034 646 L 1030 672 L 1018 672 Z" fill="#a8894f"/>
-    <path d="M1014 646 L 1034 646" stroke="#7a5a3d" stroke-width="3"/>
-    <path d="M1016 646 C 1018 640, 1030 640, 1032 646" fill="none" stroke="#7a5a3d" stroke-width="2.6"/>
+    <path d="M1026 634 L 1026 648" stroke="#5c4334" stroke-width="3" stroke-linecap="round"/>
+    <path d="M1018 648 L 1034 648 L 1031 668 L 1021 668 Z" fill="#a8894f"/>
+    <path d="M1018 648 L 1034 648" stroke="#7a5a3d" stroke-width="2.6"/>
+    <path d="M1020 648 C 1021 643, 1031 643, 1032 648" fill="none" stroke="#7a5a3d" stroke-width="2.2"/>
   </g>
 
   <!-- Karám: karókerítés jobbra. -->
@@ -129,8 +133,8 @@
   <path d="M0 690 C 300 674, 620 694, 900 686 C 1200 678, 1520 694, 1920 684 L 1920 730 L 0 730 Z" fill="#2b2b3a" opacity="0.04"/>
 
   <!-- Dűlőút: ugyanabból a homokból, mint az udvar, hogy a találkozás ne varrás legyen. -->
-  <path d="M700 772 C 770 840, 838 952, 886 1080 L 1122 1080 C 1058 946, 958 846, 826 772 Z" fill="#e3cfa2"/>
-  <path d="M712 786 C 780 848, 848 956, 894 1080 L 908 1080 C 866 950, 800 842, 736 780 Z" fill="#e9d8b0" opacity="0.75"/>
+  <path d="M676 742 C 756 828, 834 950, 884 1080 L 1126 1080 C 1062 942, 950 838, 810 742 Z" fill="#e3cfa2"/>
+  <path d="M692 756 C 768 836, 846 952, 892 1080 L 908 1080 C 862 946, 786 838, 716 756 Z" fill="#e9d8b0" opacity="0.75"/>
   <!-- Homokos udvar a ház előtt. -->
   <path d="M190 700 C 340 676, 640 676, 800 698 C 860 720, 830 790, 700 812 C 520 838, 300 828, 210 790 C 160 762, 160 720, 190 700 Z" fill="#e3cfa2"/>
   <path d="M214 712 C 350 694, 610 694, 760 712 C 800 736, 770 780, 660 796 C 500 816, 330 810, 250 782 C 208 762, 200 730, 214 712 Z" fill="#e9d8b0" opacity="0.9"/>
