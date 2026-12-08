@@ -14,7 +14,6 @@
   import { newScenes } from "#lib/scenes/newScenes.svelte.ts";
   import { isLimited, sceneHint } from "#lib/scenes/halloween/wording.ts";
   import { today } from "#lib/today.svelte.ts";
-  import { settings } from "#lib/settings/settings.svelte.ts";
 
   let {
     id,
@@ -48,7 +47,7 @@
     class="max-h-[50dvh] overflow-y-auto"
     style:max-height={maxHeight ? `${maxHeight}px` : undefined}
   >
-    {#each availableScenes(today.day, settings.seasonal) as scene (scene.id)}
+    {#each availableScenes(today.day) as scene (scene.id)}
       {@const current = scene.id === chosen}
       <li>
         <button

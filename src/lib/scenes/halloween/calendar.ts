@@ -86,9 +86,15 @@ export function isOpen(day: string | null): boolean {
   return phase === "unlocking" || phase === "countdown";
 }
 
-/** Every slug unlocked by this day: the opening seven, then the Newcomers so far. */
+/**
+ * Every slug unlocked by this day: the opening seven, then the Newcomers so far.
+ *
+ * The scene is open all year, so before the season starts the seven are still
+ * out: the calendar only says which Newcomer may arrive yet, not whether the
+ * Hollow is on offer at all.
+ */
 export function unlockedSlugs(day: string | null): string[] {
-  if (hollowPhase(day) === "hidden") return [];
+  if (hollowPhase(day) === "hidden") return [...OPENING_SEVEN];
   return [
     ...OPENING_SEVEN,
     ...NEWCOMERS.filter((newcomer) => newcomer.day <= day!).map(

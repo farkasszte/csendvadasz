@@ -58,7 +58,8 @@ describe("the Hollow's calendar", () => {
     for (const day of days("2026-10-17", "2026-11-08")) {
       const count = unlockedSlugs(day).length;
       const phase = hollowPhase(day);
-      if (phase === "hidden") expect(count).toBe(0);
+      // A jelenet egész évben nyitva van: a szezon előtt a hét nyitó állat.
+      if (phase === "hidden") expect(count).toBe(7);
       else if (day === "2026-10-18") expect(count).toBe(7);
       else if (day > "2026-10-30") expect(count).toBe(17);
       else {

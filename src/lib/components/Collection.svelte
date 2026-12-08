@@ -43,7 +43,6 @@
   import { TIER_WEIGHTS } from "#lib/session/roll.ts";
   import { sightings } from "#lib/session/sightings.svelte.ts";
   import { classes } from "#lib/classes/classes.svelte.ts";
-  import { settings } from "#lib/settings/settings.svelte.ts";
   import {
     className,
     creatureFact,
@@ -67,9 +66,6 @@
 
   const TIERS: RarityTier[] = ["common", "uncommon", "rare"];
 
-  /** A szezonális jelenet a beállítás szerint egész évben elérhető. */
-  const seasonal = $derived(settings.seasonal);
-
   const totalWeight = Object.values(TIER_WEIGHTS).reduce((a, b) => a + b, 0);
 
   function chance(tier: RarityTier) {
@@ -80,8 +76,7 @@
   const tabs = $derived(
     Object.values(SCENES).filter(
       (option) =>
-        isAvailable(option.id, today.day, seasonal) ||
-        option.id === app.scene.id,
+        isAvailable(option.id, today.day) || option.id === app.scene.id,
     ),
   );
 

@@ -188,9 +188,7 @@ export class App {
     // gives way to the default once it has gone.
     untrack(() =>
       this.useScene(
-        isAvailable(settings.scene, today.day, settings.seasonal)
-          ? settings.scene
-          : DEFAULT_SCENE,
+        isAvailable(settings.scene, today.day) ? settings.scene : DEFAULT_SCENE,
       ),
     );
     const stopTimer = untrack(() => this.timer.run());

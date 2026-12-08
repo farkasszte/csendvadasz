@@ -21,7 +21,6 @@ import { ARCTIC_ROSTER } from "./arctic/roster";
 import ForestAmbient from "./forest/AmbientLife.svelte";
 import { availableToday, drawToday } from "./halloween/arrivals";
 import HalloweenAmbient from "./halloween/AmbientLife.svelte";
-import { isOpen } from "./halloween/calendar";
 import halloweenIcon from "./halloween/icon.svg";
 import { HALLOWEEN_NOTE } from "./halloween/note";
 import { HALLOWEEN_ROSTER } from "./halloween/roster";
@@ -276,8 +275,8 @@ export const SCENES: Record<SceneId, SceneDef> = {
     departure: "run",
     whilePaused: "listen",
     note: HALLOWEEN_NOTE,
-    openOn: isOpen,
-    isNew: true,
+    // Egész évben elérhető: a naptár csak azt szabja meg, melyik jövevény
+    // érkezhet meg, nem azt, hogy a jelenet látszik-e.
     arrivals: { available: availableToday, draw: drawToday },
     // The finale: every jack-o'-lantern flares and the moon brightens as he
     // comes, and the patch stays lit warmer while he's here (entrance.css).
@@ -286,13 +285,8 @@ export const SCENES: Record<SceneId, SceneDef> = {
 };
 
 /** Whether a Scene is on offer on a given day (null: not known yet). */
-export function isAvailable(
-  id: SceneId,
-  day: string | null,
-  allYear = false,
-): boolean {
-  // Egész évben: a tanár beállítása felülírja a szezont (Halloween).
-  return allYear || (SCENES[id].openOn?.(day) ?? true);
+export function isAvailable(id: SceneId, day: string | null): boolean {
+  return SCENES[id].openOn?.(day) ?? true;
 }
 
 /**
@@ -300,12 +294,9 @@ export function isAvailable(
  * only on offer for a while come first, so they are not missed while they
  * last.
  */
-export function availableScenes(
-  day: string | null,
-  allYear = false,
-): SceneDef[] {
+export function availableScenes(day: string | null): SceneDef[] {
   const scenes = Object.values(SCENES).filter((scene) =>
-    isAvailable(scene.id, day, allYear),
+    isAvailable(scene.id, day),
   );
   return [
     ...scenes.filter((scene) => scene.openOn),
