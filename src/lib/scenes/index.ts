@@ -51,7 +51,6 @@ import SavannaNoteArt from "./savanna/NoteArt.svelte";
 import { SAVANNA_ROSTER } from "./savanna/roster";
 import SpaceAmbient from "./space/AmbientLife.svelte";
 import HungaryAmbient from "./hungary/AmbientLife.svelte";
-import TanyaAmbient from "./tanya/AmbientLife.svelte";
 import tanyaIcon from "./tanya/icon.svg";
 import { TANYA_NOTE } from "./tanya/note";
 import { TANYA_ROSTER } from "./tanya/roster";
@@ -93,7 +92,7 @@ export interface SceneDef {
    * és a mozgás leírása itt marad, mert azok aprók, és a menük is kellenek
    * hozzájuk, a rajz nélkül is.
    */
-  Ambient: Component<{ ambientArt: Record<string, string> }>;
+  Ambient?: Component<{ ambientArt: Record<string, string> }>;
   /**
    * Far Creatures fade into the water. Right underwater; on open land it
    * just makes a giraffe show through the elephant in front of it.
@@ -260,7 +259,6 @@ export const SCENES: Record<SceneId, SceneDef> = {
     id: "tanya",
     icon: tanyaIcon,
     roster: TANYA_ROSTER,
-    Ambient: TanyaAmbient,
     // Száraz, homokos legelő: nincs víz, amibe a mélység belelógna.
     depthFade: false,
     departure: "run",

@@ -77,7 +77,7 @@
     <rect x="440" y="710" width="132" height="8" fill="#c8a86a"/>
   </g>
 
-  <!-- Gémeskút: kútágas, billenő gém, kötél vödörrel, másik végén ellensúly. -->
+  <!-- Kerekes kút: kává, két oszlop, kötéllel tekert kerék, hajtókar, vödör. -->
   <g>
     <ellipse cx="1032" cy="704" rx="86" ry="14" fill="#c9b183" opacity="0.5"/>
 
@@ -86,28 +86,29 @@
     <ellipse cx="1032" cy="696" rx="42" ry="12" fill="#8f7448"/>
     <ellipse cx="1032" cy="698" rx="34" ry="9" fill="#6f8a7a"/>
 
-    <!-- A kútágas: két villa, tetejükön a tengely. -->
-    <path d="M986 702 L 986 596 L 996 596 L 996 702 Z" fill="#8c6a45"/>
-    <path d="M1068 702 L 1068 596 L 1078 596 L 1078 702 Z" fill="#8c6a45"/>
-    <path d="M982 598 L 990 580 L 996 598 Z" fill="#7a5a3d"/>
-    <path d="M1068 598 L 1074 580 L 1082 598 Z" fill="#7a5a3d"/>
-    <rect x="976" y="592" width="112" height="10" rx="4" fill="#7a5a3d"/>
+    <!-- Két oszlop és a rájuk fekvő gerenda. -->
+    <rect x="988" y="606" width="12" height="96" fill="#8c6a45"/>
+    <rect x="1064" y="606" width="12" height="96" fill="#8c6a45"/>
+    <rect x="980" y="600" width="104" height="10" rx="4" fill="#7a5a3d"/>
 
-    <!-- A gém: a tengelyen átbillenő hosszú kar, a kút fölé nyúlva. -->
-    <path d="M1118 652 L 998 536 L 990 546 L 1110 660 Z" fill="#a8894f"/>
-    <path d="M1118 652 L 998 536 L 994 541 L 1114 657 Z" fill="#c8a86a" opacity="0.6"/>
-    <circle cx="1032" cy="596" r="7" fill="#5c4334"/>
+    <!-- A kerék: agy, abroncs, hat küllő. -->
+    <circle cx="1032" cy="600" r="26" fill="none" stroke="#7a5a3d" stroke-width="6"/>
+    <g stroke="#7a5a3d" stroke-width="4" stroke-linecap="round">
+      <path d="M1032 576 L 1032 624"/>
+      <path d="M1010 588 L 1054 612"/>
+      <path d="M1010 612 L 1054 588"/>
+    </g>
+    <circle cx="1032" cy="600" r="7" fill="#5c4334"/>
 
-    <!-- Ellensúly a rövidebb végen. -->
-    <path d="M1108 654 L 1122 654" stroke="#5c4334" stroke-width="3" stroke-linecap="round"/>
-    <rect x="1098" y="656" width="30" height="24" rx="4" fill="#9a9384"/>
-    <rect x="1098" y="656" width="30" height="8" rx="4" fill="#b5ae9d" opacity="0.8"/>
+    <!-- Hajtókar a kerék agyán. -->
+    <path d="M1032 600 L 1066 620" stroke="#7a5a3d" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1068" cy="621" r="5" fill="#5c4334"/>
 
-    <!-- Kötél a kút fölé érő végen, alatta a vödör. -->
-    <path d="M996 540 L 996 636" stroke="#5c4334" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M986 636 L 1006 636 L 1002 662 L 990 662 Z" fill="#a8894f"/>
-    <path d="M986 636 L 1006 636" stroke="#7a5a3d" stroke-width="3"/>
-    <path d="M988 636 C 990 630, 1002 630, 1004 636" fill="none" stroke="#7a5a3d" stroke-width="2.6"/>
+    <!-- Kötél a kerekről a vödörig. -->
+    <path d="M1024 624 L 1024 646" stroke="#5c4334" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M1014 646 L 1034 646 L 1030 672 L 1018 672 Z" fill="#a8894f"/>
+    <path d="M1014 646 L 1034 646" stroke="#7a5a3d" stroke-width="3"/>
+    <path d="M1016 646 C 1018 640, 1030 640, 1032 646" fill="none" stroke="#7a5a3d" stroke-width="2.6"/>
   </g>
 
   <!-- Karám: karókerítés jobbra. -->

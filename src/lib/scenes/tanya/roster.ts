@@ -25,11 +25,11 @@ export const TANYA_ROSTER: CreatureDef[] = [
     parts: ["part-tail", "part-wings"],
   },
   {
-    slug: "duck",
+    slug: "goat",
     tier: "common",
-    width: 74,
-    motion: "scuttle",
-    parts: ["part-tail", "part-wings"],
+    width: 104,
+    motion: "trot",
+    parts: ["part-ears", "part-tail"],
   },
   {
     slug: "goose",

@@ -82,7 +82,9 @@
     {@html art.ambientArt.backdrop}
   </div>
 
-  <scene.Ambient ambientArt={art.ambientArt} />
+  {#if scene.Ambient}
+    <scene.Ambient ambientArt={art.ambientArt} />
+  {/if}
 
   <!--
     Keyed by Scene as well: each Scene numbers its animals from 1, so an id
