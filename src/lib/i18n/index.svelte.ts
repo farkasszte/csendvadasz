@@ -2147,7 +2147,7 @@ const hu = {
     "scene.mythical.name": "Mitikus lények",
     "scene.mythical.hint": "Egyszarvúak, sárkányok és sellők",
     "scene.hungary.name": "Magyar táj",
-    "scene.hungary.hint": "Puszta, gólya és túzok",
+    "scene.hungary.hint": "Róka, gólya és túzok",
     "scene.tanya.name": "Homokháti tanya",
     "scene.tanya.hint": "Bivaly, birka és puli",
     "scene.halloween.name": "Halloween",

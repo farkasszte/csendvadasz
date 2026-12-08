@@ -8,7 +8,7 @@
    */
 
   import { onMount, untrack } from "svelte";
-  import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import { language, t, type UiKey } from "#lib/i18n/index.svelte.ts";
   import { availableScenes, type SceneId } from "#lib/scenes/index.ts";
   import { ensureSceneArt } from "#lib/scenes/art.svelte.ts";
   import { newScenes } from "#lib/scenes/newScenes.svelte.ts";
@@ -32,6 +32,22 @@
     maxHeight?: number;
   } = $props();
 
+  /**
+   * A menü ABC-sorrendben: a megjelenített név szerint, nyelvhelyes
+   * összehasonlítással (a magyar „Dzsungel" a D-nél, az „Őskor" az Ő-nél áll).
+   */
+  const collator = $derived(
+    new Intl.Collator(language.code, { sensitivity: "base" }),
+  );
+  const scenes = $derived(
+    [...availableScenes(today.day)].sort((a, b) =>
+      collator.compare(
+        t(`scene.${a.id}.name` as UiKey),
+        t(`scene.${b.id}.name` as UiKey),
+      ),
+    ),
+  );
+
   // Still badged while this list is open, though seen from now on.
   const fresh = untrack(() =>
     newScenes.unseen(today.day).map((scene) => scene.id),
@@ -47,7 +63,7 @@
     class="max-h-[50dvh] overflow-y-auto"
     style:max-height={maxHeight ? `${maxHeight}px` : undefined}
   >
-    {#each availableScenes(today.day) as scene (scene.id)}
+    {#each scenes as scene (scene.id)}
       {@const current = scene.id === chosen}
       <li>
         <button
