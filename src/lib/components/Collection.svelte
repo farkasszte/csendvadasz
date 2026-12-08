@@ -303,13 +303,12 @@
 
 <style>
   /*
-   * A még nem látott állat sziluettje: körvonal nélküli, fekete lap. 20%-on
-   * fehér kártyán gyakorlatilag láthatatlan volt — üres helynek tűnt, mintha
-   * a rajz nem töltődött volna be. 40%-on a forma olvasható, a faj még nem
-   * ismerhető fel.
+   * A még nem látott állat halvány sziluettje: 20% fehér kártyán is elég, hogy
+   * látszódjon, hol van még hely — a fajnevet a kártya úgyis kiírja. (A korábbi
+   * „üres kártya" nem ezen múlott, hanem a hibás blob-URL-en.)
    */
   .unseen {
     filter: brightness(0);
-    opacity: 0.4;
+    opacity: 0.2;
   }
 </style>
