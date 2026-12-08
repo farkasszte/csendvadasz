@@ -24,6 +24,7 @@ import {
   type ScareClock,
 } from "./scareClock";
 import { loadArrived, loadReef, saveArrived, saveReef } from "./savedReef";
+import { speciesToSummon } from "./summon";
 import { sightings } from "./sightings.svelte";
 
 /** One Creature actually in the water, and where it first appears. */
@@ -186,13 +187,15 @@ export class Session {
 
   /**
    * One of every species in the Scene at once, for trying the app out.
-   * Rares already here are skipped so they still appear at most once.
+   *
+   * Idempotent: only the species that are not here yet are added, so pressing
+   * the button twice (or ten times) never doubles the Scene — a teacher who
+   * taps it again while the animals are still arriving gets nothing new
+   * rather than a second herd on top of the first.
    */
   summonAll() {
     const present = this.creatures.map((creature) => creature.def.slug);
-    const defs = this.#available().filter(
-      (def) => def.tier !== "rare" || !present.includes(def.slug),
-    );
+    const defs = speciesToSummon(this.#available(), present);
     const added = defs.map((def) => this.#place(def));
     this.creatures = [...this.creatures, ...added];
     this.newestId = null;

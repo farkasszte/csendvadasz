@@ -128,13 +128,13 @@
   <path d="M0 670 C 240 656, 480 676, 720 668 C 980 660, 1240 678, 1500 668 C 1700 660, 1830 674, 1920 668 L 1920 1080 L 0 1080 Z" fill="#a8c07a"/>
   <path d="M0 690 C 300 674, 620 694, 900 686 C 1200 678, 1520 694, 1920 684 L 1920 730 L 0 730 Z" fill="#2b2b3a" opacity="0.04"/>
 
+  <!-- Dűlőút: ugyanabból a homokból, mint az udvar, hogy a találkozás ne varrás legyen. -->
+  <path d="M700 772 C 770 840, 838 952, 886 1080 L 1122 1080 C 1058 946, 958 846, 826 772 Z" fill="#e3cfa2"/>
+  <path d="M712 786 C 780 848, 848 956, 894 1080 L 908 1080 C 866 950, 800 842, 736 780 Z" fill="#e9d8b0" opacity="0.75"/>
   <!-- Homokos udvar a ház előtt. -->
   <path d="M190 700 C 340 676, 640 676, 800 698 C 860 720, 830 790, 700 812 C 520 838, 300 828, 210 790 C 160 762, 160 720, 190 700 Z" fill="#e3cfa2"/>
   <path d="M214 712 C 350 694, 610 694, 760 712 C 800 736, 770 780, 660 796 C 500 816, 330 810, 250 782 C 208 762, 200 730, 214 712 Z" fill="#e9d8b0" opacity="0.9"/>
 
-  <!-- Dűlőút: ugyanabból a homokból, mint az udvar, hogy a találkozás ne varrás legyen. -->
-  <path d="M700 772 C 770 840, 838 952, 886 1080 L 1122 1080 C 1058 946, 958 846, 826 772 Z" fill="#e3cfa2"/>
-  <path d="M712 786 C 780 848, 848 956, 894 1080 L 908 1080 C 866 950, 800 842, 736 780 Z" fill="#e9d8b0" opacity="0.75"/>
 
   <!-- Fűcsomók, hogy a rét ne legyen sima. -->
   <g fill="#8fae64" opacity="0.9">
