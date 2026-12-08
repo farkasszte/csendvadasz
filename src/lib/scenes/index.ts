@@ -33,6 +33,10 @@ import jungleIcon from "./jungle/icon.svg";
 import { JUNGLE_NOTE } from "./jungle/note";
 import { JUNGLE_ROSTER } from "./jungle/roster";
 import type { DepartureStyle } from "./motion";
+import MythicalAmbient from "./mythical/AmbientLife.svelte";
+import mythicalIcon from "./mythical/icon.svg";
+import { MYTHICAL_NOTE } from "./mythical/note";
+import { MYTHICAL_ROSTER } from "./mythical/roster";
 import PrehistoricAmbient from "./prehistoric/AmbientLife.svelte";
 import prehistoricIcon from "./prehistoric/icon.svg";
 import { PREHISTORIC_NOTE } from "./prehistoric/note";
@@ -209,6 +213,18 @@ export const SCENES: Record<SceneId, SceneDef> = {
     departure: "run",
     whilePaused: "listen",
     note: ARCTIC_NOTE,
+  },
+  mythical: {
+    id: "mythical",
+    icon: mythicalIcon,
+    roster: MYTHICAL_ROSTER,
+    Ambient: MythicalAmbient,
+    // Nyílt ég a rét fölött, mint a szavannán.
+    depthFade: false,
+    departure: "run",
+    whilePaused: "listen",
+    note: MYTHICAL_NOTE,
+    isNew: true,
   },
   halloween: {
     id: "halloween",

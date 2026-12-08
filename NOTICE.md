@@ -60,7 +60,16 @@ logója és a teacher.dev, illetve az EdTech-a-thon márkajelei nem kerültek á
 9. **Aktuális zajszint kijelzése.** A mérő a pillanatnyi szintet számmal is
    mutatja (`LevelMeter.svelte`), hogy a tanár ahhoz tudja állítani a vonalat.
    dB-átalakítás nincs: a szint relatív, a vonal a referencia.
-10. **Kódbontás jelenetenként.** A jelenetek rajza külön darabban töltődik
+10. **Frissítések az eredeti projektből (2026-11-21).** Az upstream `main` ágából
+    átvettük a **mitikus völgy** jelenetet (17 lény, saját háttér és ambient
+    élet, `src/lib/scenes/mythical/`, új `swim`/`doze`/`flutter`/`wheel`
+    mozgások a `scenes/motion.ts`-ben, magyar nevek a nyelvi fájlban), a
+    **számláló két módját** (összes megérkezett / most itt lévő állat,
+    `settings.svelte.ts`, `ArrivalCounter.svelte`, `SettingsPanel.svelte`), a
+    sün megfordulásának javítását (`scenes/forest/roster.ts`) és a Vercel
+    gyorsítótár-fejléceket (`vercel.json`). A Cloudflare-es hosztingot nem
+    vettük át: a projekt továbbra is Vercelre deployol.
+11. **Kódbontás jelenetenként.** A jelenetek rajza külön darabban töltődik
     (`scenes/art.svelte.ts`), így a belépő kliens csomag ~2 MB helyett
     ~240 kB. Ehhez a `SceneDef` már nem tartalmazza a rajzokat, az
     `AmbientLife` komponensek propként kapják (`scenes/*/AmbientLife.svelte`),
@@ -83,6 +92,21 @@ src/lib/audio/measurement.test.ts (új)
 src/lib/i18n/index.svelte.ts
 src/lib/settings/settings.svelte.ts
 src/lib/site.ts
+src/lib/scenes/art.svelte.ts
+src/lib/scenes/index.ts
+src/lib/scenes/motion.ts
+src/lib/scenes/types.ts
+src/lib/scenes/artwork.test.ts
+src/lib/scenes/forest/roster.ts
+src/lib/scenes/mythical/* (új)
+src/lib/session/session.svelte.ts
+src/lib/components/ArrivalCounter.svelte
+src/lib/components/Creature.svelte
+src/lib/components/FloatingScene.svelte
+src/lib/components/SettingsPanel.svelte
+src/routes/layout.css
+vercel.json
+NOTICE.md
 src/routes/+layout.svelte
 src/routes/+page.svelte
 src/routes/about/+page.svelte

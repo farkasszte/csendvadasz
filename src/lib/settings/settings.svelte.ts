@@ -34,6 +34,14 @@ export type ArrivalRatePreset = "relaxed" | "normal" | "lively" | "custom";
  * settles, or start running away. See docs/adr/0003-animals-can-run-away.md.
  */
 export type LoudResponse = "flee" | "pause";
+/**
+ * Mit számol a számláló: minden állatot, amelyik ebben az órában megérkezett,
+ * vagy csak azokat, amelyek most a képen vannak (így csökken, ha valamelyik
+ * elszökik).
+ */
+export type CounterMode = "arrived" | "present";
+
+export const COUNTER_MODES: CounterMode[] = ["arrived", "present"];
 
 export interface WorkTypeSetting {
   /** Hangerő-cél, 1–99, ugyanazon a skálán, mint a mérő vonala. */
@@ -81,6 +89,8 @@ interface StoredSettings {
   showMeter: boolean;
   /** Keep a count of the Creatures that have arrived up over the Scene. */
   showCounter: boolean;
+  /** A számláló mit számol: a megérkezetteket vagy a most itt lévőket. */
+  counterMode: CounterMode;
   /** A munkajelleg-kártyákra mentett cél és ritmus. */
   workTypes: Record<WorkType, WorkTypeSetting>;
 }
@@ -96,6 +106,7 @@ const DEFAULTS: StoredSettings = {
   loudResponse: "pause",
   showMeter: false,
   showCounter: false,
+  counterMode: "arrived",
   workTypes: DEFAULT_WORK_TYPES,
 };
 
@@ -158,6 +169,10 @@ function read(): StoredSettings {
     // A kártyák később kerültek bele: a régi mentésből hiányzó kulcsok a
     // gyári értéket kapják, a meglévők pedig érvényes tartományba kerülnek.
     stored.workTypes = readWorkTypes(stored.workTypes);
+    // A számláló módja később került bele; ismeretlen érték a gyárira esik.
+    if (stored.counterMode !== "arrived" && stored.counterMode !== "present") {
+      delete stored.counterMode;
+    }
     // A Scene this version no longer has falls back to the default.
     if (stored.scene && !SCENE_IDS.includes(stored.scene)) delete stored.scene;
     return { ...DEFAULTS, ...stored };
@@ -321,6 +336,15 @@ class Settings {
 
   set showCounter(value: boolean) {
     this.#stored = { ...this.#stored, showCounter: value };
+    this.#save();
+  }
+
+  get counterMode() {
+    return this.#stored.counterMode;
+  }
+
+  set counterMode(value: CounterMode) {
+    this.#stored = { ...this.#stored, counterMode: value };
     this.#save();
   }
 

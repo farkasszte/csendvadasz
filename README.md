@@ -1,8 +1,9 @@
 # Csendvadász
 
 Nyugodt jelenet a tanterem kivetítőjén: szavanna, korallzátony, mélyűr,
-dinoszauruszok kora, erdei tisztás, dzsungel vagy jeges tenger — ahol félénk
-állatok jönnek elő, minél tovább marad csendes a terem. Ha túl hangos a terem,
+dinoszauruszok kora, erdei tisztás, dzsungel, jeges tenger vagy mitikus völgy
+(tündér, sárkány, egyszarvú, sellő) — ahol félénk állatok jönnek elő, minél
+tovább marad csendes a terem. Ha túl hangos a terem,
 rejtve maradnak, míg újra csend nem lesz.
 
 A **Shy Safari** (teacher.dev) magyar fordítása és továbbfejlesztése, önálló,

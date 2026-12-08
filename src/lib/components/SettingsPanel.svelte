@@ -13,6 +13,7 @@
   import type { App } from "$lib/app.svelte";
   import {
     ARRIVAL_RATE_PRESETS,
+    COUNTER_MODES,
     MAX_ARRIVAL_MINUTES,
     MIN_ARRIVAL_MINUTES,
     WORK_TYPES,
@@ -315,6 +316,28 @@
         />
         {tIn(app.scene.id, "settings.showCounter")}
       </label>
+      {#if settings.showCounter}
+        <!-- Mit számoljon: az összes megérkezettet, vagy a most itt lévőket. -->
+        <div class="grid grid-cols-2 gap-2">
+          {#each COUNTER_MODES as key (key)}
+            <button
+              class="rounded-md border px-2 py-2 text-left text-sm {settings.counterMode ===
+              key
+                ? 'border-slate-900 bg-slate-900 text-white'
+                : 'border-slate-300 hover:bg-slate-50'}"
+              aria-pressed={settings.counterMode === key}
+              onclick={() => (settings.counterMode = key)}
+            >
+              <span class="block font-semibold"
+                >{tIn(app.scene.id, `counter.${key}.label`)}</span
+              >
+              <span class="block text-xs opacity-80"
+                >{tIn(app.scene.id, `counter.${key}.hint`)}</span
+              >
+            </button>
+          {/each}
+        </div>
+      {/if}
     </section>
 
     <section class="mt-6 space-y-3">
