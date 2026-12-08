@@ -12,7 +12,7 @@
  * round and never thinner than a fingertip can find.
  */
 
-import type { Box, Rect } from "$lib/scenes/noteArt";
+import type { Box, Rect } from "#lib/scenes/noteArt.ts";
 
 export interface Ellipse {
   cx: number;

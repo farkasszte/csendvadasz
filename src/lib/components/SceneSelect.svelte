@@ -8,13 +8,13 @@
    * not seen yet (`newScenes.svelte.ts`).
    */
 
-  import type { App } from "$lib/app.svelte";
-  import { t, type UiKey } from "$lib/i18n/index.svelte";
-  import type { SceneId } from "$lib/scenes";
-  import { newScenes } from "$lib/scenes/newScenes.svelte";
+  import type { App } from "#lib/app.svelte.ts";
+  import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import type { SceneId } from "#lib/scenes/index.ts";
+  import { newScenes } from "#lib/scenes/newScenes.svelte.ts";
   import SceneMenu from "./SceneMenu.svelte";
-  import { sceneHint } from "$lib/scenes/halloween/wording";
-  import { today } from "$lib/today.svelte";
+  import { sceneHint } from "#lib/scenes/halloween/wording.ts";
+  import { today } from "#lib/today.svelte.ts";
 
   let { app }: { app: App } = $props();
 

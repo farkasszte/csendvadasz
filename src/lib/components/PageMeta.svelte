@@ -6,8 +6,8 @@
    * address, and optionally structured data about what the page is.
    */
 
-  import { PREVIEW_IMAGE, absoluteUrl, type PagePath } from "$lib/site";
-  import { current, t } from "$lib/i18n/index.svelte";
+  import { PREVIEW_IMAGE, absoluteUrl, type PagePath } from "#lib/site.ts";
+  import { current, t } from "#lib/i18n/index.svelte.ts";
 
   let {
     path,

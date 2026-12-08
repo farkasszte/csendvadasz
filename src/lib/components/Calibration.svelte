@@ -13,13 +13,13 @@
    * wired to cancel.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
   import {
     makeCalibration,
     sampleLevel,
     type Calibration,
-  } from "$lib/audio/calibration";
-  import type { Microphone } from "$lib/audio/microphone.svelte";
+  } from "#lib/audio/calibration.ts";
+  import type { Microphone } from "#lib/audio/microphone.svelte.ts";
 
   let {
     microphone,

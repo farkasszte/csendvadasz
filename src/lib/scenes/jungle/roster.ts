@@ -18,7 +18,7 @@
  * (`hang`, claws on the top edge of its viewBox). The fliers have the air.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const JUNGLE_ROSTER: CreatureDef[] = [
   // Common

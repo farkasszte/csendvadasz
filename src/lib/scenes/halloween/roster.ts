@@ -14,7 +14,7 @@
  * pumpkins, as in the forest, and the bat and the owl fly over the patch.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const HALLOWEEN_ROSTER: CreatureDef[] = [
   // Common: the opening seven.

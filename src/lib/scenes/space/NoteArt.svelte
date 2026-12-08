@@ -15,7 +15,7 @@
     panelShape,
     SHADOW,
     type PanelBox,
-  } from "$lib/scenes/space/noteShape";
+  } from "#lib/scenes/space/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

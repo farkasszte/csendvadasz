@@ -18,7 +18,7 @@
  * their box is the waterline.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const ARCTIC_ROSTER: CreatureDef[] = [
   // Common

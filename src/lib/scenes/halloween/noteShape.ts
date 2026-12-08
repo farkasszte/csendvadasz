@@ -16,7 +16,7 @@
  * branch, and the frame's shadow falls on the board's top and right edges.
  */
 
-import type { Box, Circle, Rect } from "$lib/scenes/noteArt";
+import type { Box, Circle, Rect } from "#lib/scenes/noteArt.ts";
 
 export interface Point {
   x: number;

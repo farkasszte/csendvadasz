@@ -8,9 +8,9 @@
  * until Reset.
  */
 
-import { browser } from "$app/environment";
-import type { Calibration } from "$lib/audio/calibration";
-import { DEFAULT_SCENE, SCENE_IDS, type SceneId } from "$lib/scenes/types";
+import { browser } from "$app/env";
+import type { Calibration } from "#lib/audio/calibration.ts";
+import { DEFAULT_SCENE, SCENE_IDS, type SceneId } from "#lib/scenes/types.ts";
 
 /**
  * A munkajelleg-kártyák. Mindegyik a saját hangerő-célját és érkezési

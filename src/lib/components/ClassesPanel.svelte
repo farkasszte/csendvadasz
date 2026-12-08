@@ -9,10 +9,10 @@
    * first.
    */
 
-  import type { App } from "$lib/app.svelte";
-  import { MAX_NAME_LENGTH, type ClassInfo } from "$lib/classes/classList";
-  import { classes } from "$lib/classes/classes.svelte";
-  import { className, t } from "$lib/i18n/index.svelte";
+  import type { App } from "#lib/app.svelte.ts";
+  import { MAX_NAME_LENGTH, type ClassInfo } from "#lib/classes/classList.ts";
+  import { classes } from "#lib/classes/classes.svelte.ts";
+  import { className, t } from "#lib/i18n/index.svelte.ts";
 
   let { app, onclose }: { app: App; onclose: () => void } = $props();
 

@@ -26,8 +26,8 @@
    * never makes the browser scroll the Scene to find it.
    */
 
-  import { t, type UiKey } from "$lib/i18n/index.svelte";
-  import { replaceState } from "$app/navigation";
+  import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import { goto } from "$app/navigation";
   import { resolve } from "$app/paths";
   import { page } from "$app/state";
   import { onMount, tick } from "svelte";
@@ -62,7 +62,7 @@
     if (location.hash === INFO_HASH) {
       // Drop the hash so a reload doesn't reopen it, without a new history
       // entry and without SvelteKit treating it as a navigation.
-      replaceState(resolve("/"), page.state);
+      goto(resolve("/"), { shallow: true, replace: true, state: page.state });
     }
     returnFocus?.focus();
     returnFocus = null;

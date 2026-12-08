@@ -10,8 +10,8 @@
    * Pause stops the room being judged while the teacher talks to the class.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
-  import type { App } from "$lib/app.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
+  import type { App } from "#lib/app.svelte.ts";
 
   let {
     app,

@@ -10,7 +10,7 @@
  * Pure: the caller supplies the random source, so the distribution is testable.
  */
 
-import type { CreatureDef, RarityTier } from "$lib/scenes/types";
+import type { CreatureDef, RarityTier } from "#lib/scenes/types.ts";
 
 export const TIER_WEIGHTS: Record<RarityTier, number> = {
   common: 60,

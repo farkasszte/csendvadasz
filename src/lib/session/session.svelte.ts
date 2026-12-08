@@ -9,8 +9,8 @@
  * again never empties the reef — only Reset does (`savedReef.ts`).
  */
 
-import { MOTION_PROFILES } from "$lib/scenes/motion";
-import type { Arrivals, CreatureDef } from "$lib/scenes/types";
+import { MOTION_PROFILES } from "#lib/scenes/motion.ts";
+import type { Arrivals, CreatureDef } from "#lib/scenes/types.ts";
 import {
   advanceArrivalClock,
   createArrivalClock,

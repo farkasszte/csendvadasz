@@ -10,14 +10,14 @@
    * fade, since it is up on a projector all day.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
   import {
     daysLeft,
     hollowPhase,
     todaysNewcomer,
-  } from "$lib/scenes/halloween/calendar";
-  import { sightings } from "$lib/session/sightings.svelte";
-  import { today } from "$lib/today.svelte";
+  } from "#lib/scenes/halloween/calendar.ts";
+  import { sightings } from "#lib/session/sightings.svelte.ts";
+  import { today } from "#lib/today.svelte.ts";
   import { fade } from "svelte/transition";
 
   const message = $derived.by(() => {

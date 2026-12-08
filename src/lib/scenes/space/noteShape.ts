@@ -11,7 +11,7 @@
  * brackets, rather than growing a thick rim.
  */
 
-import type { Rect } from "$lib/scenes/noteArt";
+import type { Rect } from "#lib/scenes/noteArt.ts";
 
 /**
  * The glass, as the words see it: a dark navy, lighter where the sun (upper

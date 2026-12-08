@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import type { Box, Rect } from "$lib/scenes/noteArt";
+import type { Box, Rect } from "#lib/scenes/noteArt.ts";
 import { AMMONITE, slabShape, type Point } from "./noteShape";
 
 /** Wide, square and tall Notes, at sizes from a phone to a projector. */

@@ -9,7 +9,7 @@
  * the same thickness however it is stretched.
  */
 
-import type { Box, Circle, Rect } from "$lib/scenes/noteArt";
+import type { Box, Circle, Rect } from "#lib/scenes/noteArt.ts";
 
 export interface Point {
   x: number;

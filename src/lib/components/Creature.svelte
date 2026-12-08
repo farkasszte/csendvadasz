@@ -1,6 +1,6 @@
 <script lang="ts" module>
-  import type { MotionState } from "$lib/scenes/motion";
-  import type { CreatureInstance } from "$lib/session/session.svelte";
+  import type { MotionState } from "#lib/scenes/motion.ts";
+  import type { CreatureInstance } from "#lib/session/session.svelte.ts";
 
   /**
    * Where each Creature had got to, so one that is drawn afresh — when the
@@ -40,8 +40,8 @@
     stepSettle,
     type DepartureStyle,
     type Footprint,
-  } from "$lib/scenes/motion";
-  import { cancelFrame, requestFrame } from "$lib/frames";
+  } from "#lib/scenes/motion.ts";
+  import { cancelFrame, requestFrame } from "#lib/frames.ts";
 
   let {
     creature,

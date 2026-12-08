@@ -15,7 +15,7 @@
  * arrived facing, whichever way it drifts.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const SPACE_ROSTER: CreatureDef[] = [
   // Common

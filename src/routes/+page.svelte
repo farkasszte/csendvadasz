@@ -1,37 +1,37 @@
 <script lang="ts">
   // Csendvadász: a magyar változat módosítása (lásd NOTICE.md)
-  import { App } from "$lib/app.svelte";
-  import { classes } from "$lib/classes/classes.svelte";
-  import { ensureSceneArt, sceneArt } from "$lib/scenes/art.svelte";
-  import ClassesPanel from "$lib/components/ClassesPanel.svelte";
-  import ClassPicker from "$lib/components/ClassPicker.svelte";
-  import ScenePicker from "$lib/components/ScenePicker.svelte";
-  import SceneSelect from "$lib/components/SceneSelect.svelte";
-  import Collection from "$lib/components/Collection.svelte";
-  import ControlBar from "$lib/components/ControlBar.svelte";
-  import MicBlocked from "$lib/components/MicBlocked.svelte";
-  import NotesLayer from "$lib/components/notes/NotesLayer.svelte";
-  import Scene from "$lib/components/Scene.svelte";
-  import ScreenMeter from "$lib/components/ScreenMeter.svelte";
-  import ArrivalCounter from "$lib/components/ArrivalCounter.svelte";
-  import SettingsPanel from "$lib/components/SettingsPanel.svelte";
-  import Timer from "$lib/components/Timer.svelte";
-  import BrandChip from "$lib/components/BrandChip.svelte";
-  import LanguagePicker from "$lib/components/LanguagePicker.svelte";
-  import PageMeta from "$lib/components/PageMeta.svelte";
-  import InfoDrawer, { FAQ_IDS } from "$lib/components/InfoDrawer.svelte";
-  import FloatingScene from "$lib/components/FloatingScene.svelte";
-  import PausedPill from "$lib/components/PausedPill.svelte";
-  import { drawFramesFrom } from "$lib/frames";
-  import { current, t, tIn } from "$lib/i18n/index.svelte";
+  import { App } from "#lib/app.svelte.ts";
+  import { classes } from "#lib/classes/classes.svelte.ts";
+  import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
+  import ClassesPanel from "#lib/components/ClassesPanel.svelte";
+  import ClassPicker from "#lib/components/ClassPicker.svelte";
+  import ScenePicker from "#lib/components/ScenePicker.svelte";
+  import SceneSelect from "#lib/components/SceneSelect.svelte";
+  import Collection from "#lib/components/Collection.svelte";
+  import ControlBar from "#lib/components/ControlBar.svelte";
+  import MicBlocked from "#lib/components/MicBlocked.svelte";
+  import NotesLayer from "#lib/components/notes/NotesLayer.svelte";
+  import Scene from "#lib/components/Scene.svelte";
+  import ScreenMeter from "#lib/components/ScreenMeter.svelte";
+  import ArrivalCounter from "#lib/components/ArrivalCounter.svelte";
+  import SettingsPanel from "#lib/components/SettingsPanel.svelte";
+  import Timer from "#lib/components/Timer.svelte";
+  import BrandChip from "#lib/components/BrandChip.svelte";
+  import LanguagePicker from "#lib/components/LanguagePicker.svelte";
+  import PageMeta from "#lib/components/PageMeta.svelte";
+  import InfoDrawer, { FAQ_IDS } from "#lib/components/InfoDrawer.svelte";
+  import FloatingScene from "#lib/components/FloatingScene.svelte";
+  import PausedPill from "#lib/components/PausedPill.svelte";
+  import { drawFramesFrom } from "#lib/frames.ts";
+  import { current, t, tIn } from "#lib/i18n/index.svelte.ts";
   import {
     copyStyles,
     documentPictureInPicture,
-  } from "$lib/ui/documentPictureInPicture";
+  } from "#lib/ui/documentPictureInPicture.ts";
   import { mount, onMount, tick, unmount } from "svelte";
-  import { settings } from "$lib/settings/settings.svelte";
-  import logoUrl from "$lib/brand/logo.svg";
-  import { PREVIEW_IMAGE, SITE_URL, absoluteUrl } from "$lib/site";
+  import { settings } from "#lib/settings/settings.svelte.ts";
+  import logoUrl from "#lib/brand/logo.svg";
+  import { PREVIEW_IMAGE, SITE_URL, absoluteUrl } from "#lib/site.ts";
 
   const app = new App();
 

@@ -3,7 +3,7 @@
  * sky (`NoteArt.svelte`, `noteShape.ts`).
  */
 
-import type { NoteLook } from "$lib/scenes";
+import type { NoteLook } from "#lib/scenes/index.ts";
 import NoteArt from "./NoteArt.svelte";
 import { panelShape, SPACE_INKS } from "./noteShape";
 

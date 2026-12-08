@@ -11,10 +11,10 @@
    * See docs/adr/0001-nothing-is-taken-away.md.
    */
 
-  import type { SceneDef } from "$lib/scenes";
-  import type { SceneArt } from "$lib/scenes/art.svelte";
-  import type { CreatureInstance } from "$lib/session/session.svelte";
-  import { welcomeFor } from "$lib/scenes/welcome";
+  import type { SceneDef } from "#lib/scenes/index.ts";
+  import type { SceneArt } from "#lib/scenes/art.svelte.ts";
+  import type { CreatureInstance } from "#lib/session/session.svelte.ts";
+  import { welcomeFor } from "#lib/scenes/welcome.ts";
   import Creature from "./Creature.svelte";
   import HollowSign from "./HollowSign.svelte";
 

@@ -4,7 +4,7 @@
    * teacher can see the room isn't being judged, and resume from right here.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
 
   let { onresume }: { onresume: () => void } = $props();
 </script>

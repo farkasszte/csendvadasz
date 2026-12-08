@@ -10,7 +10,7 @@
    */
 
   import { asset, resolve } from "$app/paths";
-  import { t } from "$lib/i18n/index.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
 
   /** Pointing at it is enough on a desktop; nothing has to be clicked. */
   let hovering = $state(false);
@@ -48,7 +48,7 @@
     title={t("brand.title")}
     onclick={() => (pinned = !pinned)}
   >
-    <img src={asset("/favicon.svg")} alt="" class="size-7" />
+    <img src={asset("favicon.svg")} alt="" class="size-7" />
   </button>
 
   <!-- Always in the document, so the button keeps something to point its
@@ -71,16 +71,14 @@
       >
         {t("common.builtBy")}
       </a>
+
       <p class="flex items-center gap-2 text-xs font-medium text-slate-600">
-        <a
-          href={resolve("/about")}
-          class="hover:text-slate-900 hover:underline"
-        >
+        <a href={resolve("about")} class="hover:text-slate-900 hover:underline">
           {t("common.about")}
         </a>
         <span aria-hidden="true" class="text-slate-300">·</span>
         <a
-          href={resolve("/privacy")}
+          href={resolve("privacy")}
           class="hover:text-slate-900 hover:underline"
         >
           {t("common.privacy")}

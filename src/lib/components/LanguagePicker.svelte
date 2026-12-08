@@ -10,7 +10,7 @@
     languageOptions,
     setLanguage,
     t,
-  } from "$lib/i18n/index.svelte";
+  } from "#lib/i18n/index.svelte.ts";
 </script>
 
 <label

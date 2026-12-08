@@ -9,8 +9,8 @@
    * to it.
    */
 
-  import { t, tIn, type UiKey } from "$lib/i18n/index.svelte";
-  import type { App } from "$lib/app.svelte";
+  import { t, tIn, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import type { App } from "#lib/app.svelte.ts";
   import {
     ARRIVAL_RATE_PRESETS,
     COUNTER_MODES,
@@ -21,7 +21,7 @@
     type ArrivalRatePreset,
     type LoudResponse,
     type WorkType,
-  } from "$lib/settings/settings.svelte";
+  } from "#lib/settings/settings.svelte.ts";
   import Calibration from "./Calibration.svelte";
   import HalloweenPreview from "./HalloweenPreview.svelte";
   import LevelMeter from "./LevelMeter.svelte";

@@ -7,8 +7,8 @@
  * The choice is remembered on this computer, like the rest of the settings.
  */
 
-import { browser } from "$app/environment";
-import type { SceneId } from "$lib/scenes/types";
+import { browser } from "$app/env";
+import type { SceneId } from "#lib/scenes/types.ts";
 
 export type LanguageCode = "en" | "es" | "fr" | "hu";
 

@@ -9,8 +9,12 @@
  * nothing more.
  */
 
-import { browser } from "$app/environment";
-import { availableScenes, type SceneDef, type SceneId } from "$lib/scenes";
+import { browser } from "$app/env";
+import {
+  availableScenes,
+  type SceneDef,
+  type SceneId,
+} from "#lib/scenes/index.ts";
 
 const STORAGE_KEY = "class-noise-level:seen-scenes";
 

@@ -7,9 +7,9 @@
    */
 
   import { asset, resolve } from "$app/paths";
-  import LanguagePicker from "$lib/components/LanguagePicker.svelte";
-  import { t } from "$lib/i18n/index.svelte";
-  import logoUrl from "$lib/brand/logo.svg";
+  import LanguagePicker from "#lib/components/LanguagePicker.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
+  import logoUrl from "#lib/brand/logo.svg";
   import type { Snippet } from "svelte";
 
   let {
@@ -60,16 +60,19 @@
       rel="noopener noreferrer"
       class="flex items-center gap-2 hover:text-slate-900"
     >
-      <img src={asset("/favicon.svg")} alt="" class="size-6" />
+      <img src={asset("favicon.svg")} alt="" class="size-6" />
       {t("common.builtBy")}
     </a>
-    <a href={resolve("/#how-it-works")} class="hover:text-slate-900">
+
+    <a href={resolve("#how-it-works")} class="hover:text-slate-900">
       {t("common.howItWorks")}
     </a>
-    <a href={resolve("/about")} class="hover:text-slate-900">
+
+    <a href={resolve("about")} class="hover:text-slate-900">
       {t("common.about")}
     </a>
-    <a href={resolve("/privacy")} class="hover:text-slate-900">
+
+    <a href={resolve("privacy")} class="hover:text-slate-900">
       {t("common.privacy")}
     </a>
   </footer>

@@ -1,8 +1,8 @@
 <script lang="ts">
   // Csendvadász: a magyar változat módosítása (lásd NOTICE.md)
-  import DocPage from "$lib/components/DocPage.svelte";
-  import PageMeta from "$lib/components/PageMeta.svelte";
-  import { t } from "$lib/i18n/index.svelte";
+  import DocPage from "#lib/components/DocPage.svelte";
+  import PageMeta from "#lib/components/PageMeta.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
 
   const card = "mb-6 rounded-2xl bg-white/90 p-6 shadow-lg shadow-amber-900/5";
   const link = "font-semibold text-teal-700 underline-offset-4 hover:underline";

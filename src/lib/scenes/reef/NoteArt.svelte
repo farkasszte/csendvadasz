@@ -6,7 +6,7 @@
    * it never thickens the frame.
    */
 
-  import { signShape } from "$lib/scenes/noteArt";
+  import { signShape } from "#lib/scenes/noteArt.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

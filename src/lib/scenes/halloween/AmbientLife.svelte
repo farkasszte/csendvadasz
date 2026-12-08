@@ -26,7 +26,7 @@
    * looks the same each time a teacher opens it.
    */
 
-  import { groundLayer } from "$lib/scenes/motion";
+  import { groundLayer } from "#lib/scenes/motion.ts";
 
   /**
    * Everything sitting in the patch. `x` is the piece's centre across the

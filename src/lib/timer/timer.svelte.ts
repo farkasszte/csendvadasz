@@ -10,8 +10,8 @@
  * alone. Its arithmetic lives in ./countdown.
  */
 
-import { browser } from "$app/environment";
-import { classes } from "$lib/classes/classes.svelte";
+import { browser } from "$app/env";
+import { classes } from "#lib/classes/classes.svelte.ts";
 import {
   advance,
   elapsedFraction,
@@ -82,10 +82,12 @@ function read(): StoredTimer {
   try {
     const raw = localStorage.getItem(storageKey());
     if (!raw) return structuredClone(DEFAULTS);
+
     const stored = {
       ...DEFAULTS,
       ...(JSON.parse(raw) as Partial<StoredTimer>),
     };
+
     if (typeof stored.countdown?.durationMs !== "number") {
       stored.countdown = DEFAULTS.countdown;
     }

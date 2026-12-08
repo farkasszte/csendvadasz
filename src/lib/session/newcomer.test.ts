@@ -1,5 +1,5 @@
 import { describe, expect, it } from "bun:test";
-import type { CreatureDef, RarityTier } from "$lib/scenes/types";
+import type { CreatureDef, RarityTier } from "#lib/scenes/types.ts";
 import { drawArrival, type NewcomerState } from "./newcomer";
 
 function def(slug: string, tier: RarityTier = "common"): CreatureDef {

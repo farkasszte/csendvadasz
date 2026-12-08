@@ -5,7 +5,7 @@
    * round however the teacher stretches it.
    */
 
-  import { cloudShape } from "$lib/scenes/noteArt";
+  import { cloudShape } from "#lib/scenes/noteArt.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

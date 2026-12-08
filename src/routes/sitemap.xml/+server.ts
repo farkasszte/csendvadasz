@@ -1,4 +1,4 @@
-import { PAGES, absoluteUrl } from "$lib/site";
+import { PAGES, absoluteUrl } from "#lib/site.ts";
 
 // Written out once at build time, like every other page.
 export const prerender = true;

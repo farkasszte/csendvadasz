@@ -6,7 +6,7 @@
  */
 
 import type { Component } from "svelte";
-import type { Ink, NoteBox } from "$lib/notes/notes.svelte";
+import type { Ink, NoteBox } from "#lib/notes/notes.svelte.ts";
 import {
   cloudShape,
   PEN_COLOURS,

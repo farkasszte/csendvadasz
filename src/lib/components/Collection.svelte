@@ -20,27 +20,27 @@
    * the class knows what there is to earn without it being spoiled.
    */
 
-  import type { App } from "$lib/app.svelte";
-  import { isAvailable, SCENES } from "$lib/scenes";
-  import { ensureSceneArt, sceneArt } from "$lib/scenes/art.svelte";
+  import type { App } from "#lib/app.svelte.ts";
+  import { isAvailable, SCENES } from "#lib/scenes/index.ts";
+  import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
   import {
     todaysNewcomer,
     unlockDay,
     unlockedSlugs,
-  } from "$lib/scenes/halloween/calendar";
-  import { unlocksIn } from "$lib/scenes/halloween/wording";
-  import { today } from "$lib/today.svelte";
-  import type { RarityTier, SceneId } from "$lib/scenes/types";
-  import { TIER_WEIGHTS } from "$lib/session/roll";
-  import { sightings } from "$lib/session/sightings.svelte";
-  import { classes } from "$lib/classes/classes.svelte";
+  } from "#lib/scenes/halloween/calendar.ts";
+  import { unlocksIn } from "#lib/scenes/halloween/wording.ts";
+  import { today } from "#lib/today.svelte.ts";
+  import type { RarityTier, SceneId } from "#lib/scenes/types.ts";
+  import { TIER_WEIGHTS } from "#lib/session/roll.ts";
+  import { sightings } from "#lib/session/sightings.svelte.ts";
+  import { classes } from "#lib/classes/classes.svelte.ts";
   import {
     className,
     creatureFact,
     creatureName,
     t,
     tIn,
-  } from "$lib/i18n/index.svelte";
+  } from "#lib/i18n/index.svelte.ts";
 
   let { app, onclose }: { app: App; onclose: () => void } = $props();
 

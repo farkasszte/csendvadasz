@@ -9,15 +9,15 @@
    * Note, it is moved by its edge and resized by any corner.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
-  import { primeChime } from "$lib/audio/chime";
-  import { durationFrom, MAX_TIMER_MINUTES } from "$lib/timer/countdown";
+  import { t } from "#lib/i18n/index.svelte.ts";
+  import { primeChime } from "#lib/audio/chime.ts";
+  import { durationFrom, MAX_TIMER_MINUTES } from "#lib/timer/countdown.ts";
   import {
     clampScale,
     TIMER_STYLES,
     type ClassTimer,
     type TimerPosition,
-  } from "$lib/timer/timer.svelte";
+  } from "#lib/timer/timer.svelte.ts";
   import { untrack } from "svelte";
   import EdgeGrips, { type Corner } from "./EdgeGrips.svelte";
   import TimerCircle from "./TimerCircle.svelte";

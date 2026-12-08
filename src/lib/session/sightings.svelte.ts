@@ -8,8 +8,8 @@
  * the collection in one click.
  */
 
-import { browser } from "$app/environment";
-import { classes } from "$lib/classes/classes.svelte";
+import { browser } from "$app/env";
+import { classes } from "#lib/classes/classes.svelte.ts";
 
 function storageKey() {
   return classes.storageKey("sightings");

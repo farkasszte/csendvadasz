@@ -9,12 +9,12 @@
  * window counts the day's arrivals, not the Session's.
  */
 
-import { browser } from "$app/environment";
-import { classes } from "$lib/classes/classes.svelte";
-import type { CreatureDef } from "$lib/scenes/types";
-import { drawArrival, type NewcomerState } from "$lib/session/newcomer";
-import { sightings } from "$lib/session/sightings.svelte";
-import { today } from "$lib/today.svelte";
+import { browser } from "$app/env";
+import { classes } from "#lib/classes/classes.svelte.ts";
+import type { CreatureDef } from "#lib/scenes/types.ts";
+import { drawArrival, type NewcomerState } from "#lib/session/newcomer.ts";
+import { sightings } from "#lib/session/sightings.svelte.ts";
+import { today } from "#lib/today.svelte.ts";
 import { newcomersSoFar, unlockedSlugs } from "./calendar";
 
 function storageKey() {

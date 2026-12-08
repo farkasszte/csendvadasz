@@ -24,7 +24,7 @@
  * drawn in front of everything.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const MYTHICAL_ROSTER: CreatureDef[] = [
   // Common

@@ -9,7 +9,7 @@
  * teacher's trust in the tool.
  */
 
-import { cancelFrame, requestFrame } from "$lib/frames";
+import { cancelFrame, requestFrame } from "#lib/frames.ts";
 import { applyCalibration, type Calibration } from "./calibration";
 import { measurementConstraints } from "./measurement";
 

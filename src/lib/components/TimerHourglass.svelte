@@ -8,7 +8,7 @@
    * rather than in the Timer's quarter-second steps.
    */
 
-  import type { ClassTimer } from "$lib/timer/timer.svelte";
+  import type { ClassTimer } from "#lib/timer/timer.svelte.ts";
   import { untrack } from "svelte";
 
   let { timer }: { timer: ClassTimer } = $props();

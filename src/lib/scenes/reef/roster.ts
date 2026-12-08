@@ -8,7 +8,7 @@
  * animation layer reads it to decide what to sway.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const REEF_ROSTER: CreatureDef[] = [
   // Common

@@ -14,9 +14,9 @@
  * to another Class never shows them someone else's (`classes.svelte.ts`).
  */
 
-import { browser } from "$app/environment";
-import { classes } from "$lib/classes/classes.svelte";
-import type { CreatureDef } from "$lib/scenes/types";
+import { browser } from "$app/env";
+import { classes } from "#lib/classes/classes.svelte.ts";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 import type { CreatureInstance } from "./session.svelte";
 
 function storageKey(sceneId: string) {

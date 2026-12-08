@@ -7,7 +7,7 @@
    * the frame or stretches the icicles.
    */
 
-  import { ICE, iceShape, iciclePath } from "$lib/scenes/arctic/noteShape";
+  import { ICE, iceShape, iciclePath } from "#lib/scenes/arctic/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

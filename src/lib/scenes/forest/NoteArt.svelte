@@ -7,7 +7,7 @@
    * logs or stretches the toadstools.
    */
 
-  import { LEAF, trailSignShape } from "$lib/scenes/forest/noteShape";
+  import { LEAF, trailSignShape } from "#lib/scenes/forest/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

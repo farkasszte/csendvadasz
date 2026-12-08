@@ -13,8 +13,8 @@
  * resized or the Note is stretched.
  */
 
-import { browser } from "$app/environment";
-import { classes } from "$lib/classes/classes.svelte";
+import { browser } from "$app/env";
+import { classes } from "#lib/classes/classes.svelte.ts";
 
 /** The pens on offer. `dark` is each Scene's own ink. */
 export const INKS = ["dark", "red", "blue", "green"] as const;
@@ -75,6 +75,7 @@ export function fitBox(box: NoteBox): NoteBox {
 
 function isNote(value: unknown): value is Note {
   const note = value as Note;
+
   return (
     typeof note === "object" &&
     note !== null &&

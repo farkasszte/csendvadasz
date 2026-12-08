@@ -12,7 +12,12 @@
  * stretched.
  */
 
-import { rectOf, type Box, type Circle, type Rect } from "$lib/scenes/noteArt";
+import {
+  rectOf,
+  type Box,
+  type Circle,
+  type Rect,
+} from "#lib/scenes/noteArt.ts";
 
 /** One icicle: a narrow point hanging from the frame's foot. */
 export interface Icicle {

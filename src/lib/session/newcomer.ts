@@ -14,7 +14,7 @@
  * Newcomers the class has spotted and supplies the random source.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 import { rollCreature } from "./roll";
 
 /** The guaranteed arrival lands this many arrivals in, at most. */

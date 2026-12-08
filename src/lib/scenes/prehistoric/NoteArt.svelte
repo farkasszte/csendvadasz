@@ -7,7 +7,7 @@
    * the border or stretches the fossil.
    */
 
-  import { AMMONITE, slabShape } from "$lib/scenes/prehistoric/noteShape";
+  import { AMMONITE, slabShape } from "#lib/scenes/prehistoric/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

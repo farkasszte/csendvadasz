@@ -6,7 +6,7 @@
    * (`jungle/noteShape.ts`), so stretching it never thickens the poles.
    */
 
-  import { bambooShape, leafPath } from "$lib/scenes/jungle/noteShape";
+  import { bambooShape, leafPath } from "#lib/scenes/jungle/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

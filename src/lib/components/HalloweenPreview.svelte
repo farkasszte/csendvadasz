@@ -19,10 +19,10 @@
    * coming.
    */
 
-  import { SCENES } from "$lib/scenes";
-  import { ensureSceneArt, sceneArt } from "$lib/scenes/art.svelte";
-  import { NEWCOMERS } from "$lib/scenes/halloween/calendar";
-  import { creatureName, current, t } from "$lib/i18n/index.svelte";
+  import { SCENES } from "#lib/scenes/index.ts";
+  import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
+  import { NEWCOMERS } from "#lib/scenes/halloween/calendar.ts";
+  import { creatureName, current, t } from "#lib/i18n/index.svelte.ts";
 
   let { onclose }: { onclose: () => void } = $props();
 

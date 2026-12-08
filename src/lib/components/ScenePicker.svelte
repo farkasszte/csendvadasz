@@ -7,9 +7,9 @@
    * its own animals, so switching loses nothing.
    */
 
-  import type { App } from "$lib/app.svelte";
-  import { t, type UiKey } from "$lib/i18n/index.svelte";
-  import type { SceneId } from "$lib/scenes";
+  import type { App } from "#lib/app.svelte.ts";
+  import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import type { SceneId } from "#lib/scenes/index.ts";
   import SceneMenu from "./SceneMenu.svelte";
 
   let { app, open = $bindable(false) }: { app: App; open?: boolean } = $props();

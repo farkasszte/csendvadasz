@@ -3,8 +3,8 @@
  * day: that something new comes every school day, or how long is left.
  */
 
-import { t, type UiKey } from "$lib/i18n/index.svelte";
-import type { SceneId } from "$lib/scenes/types";
+import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+import type { SceneId } from "#lib/scenes/types.ts";
 import { daysLeft, hollowPhase, untilUnlock } from "./calendar";
 
 /** A Scene's hint in a menu, under its name. */

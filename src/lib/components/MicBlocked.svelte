@@ -6,9 +6,9 @@
    * confidence in it.
    */
 
-  import { t, tIn } from "$lib/i18n/index.svelte";
-  import type { App } from "$lib/app.svelte";
-  import { settings } from "$lib/settings/settings.svelte";
+  import { t, tIn } from "#lib/i18n/index.svelte.ts";
+  import type { App } from "#lib/app.svelte.ts";
+  import { settings } from "#lib/settings/settings.svelte.ts";
 
   let { app }: { app: App } = $props();
 

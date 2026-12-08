@@ -5,19 +5,19 @@
  * pill shows and the progress the arrival clock banks can never disagree.
  */
 
-import { CHIME_MS, playChime } from "$lib/audio/chime";
-import { Microphone, SMOOTHING_MS } from "$lib/audio/microphone.svelte";
-import { classes } from "$lib/classes/classes.svelte";
-import { cancelFrame, requestFrame } from "$lib/frames";
-import { notes } from "$lib/notes/notes.svelte";
-import { RoomMonitor } from "$lib/noise/roomMonitor.svelte";
-import { isAvailable, SCENES } from "$lib/scenes";
-import { DEFAULT_SCENE, type SceneId } from "$lib/scenes/types";
-import { Session } from "$lib/session/session.svelte";
-import { sightings } from "$lib/session/sightings.svelte";
-import { settings } from "$lib/settings/settings.svelte";
-import { ClassTimer } from "$lib/timer/timer.svelte";
-import { today } from "$lib/today.svelte";
+import { CHIME_MS, playChime } from "#lib/audio/chime.ts";
+import { Microphone, SMOOTHING_MS } from "#lib/audio/microphone.svelte.ts";
+import { classes } from "#lib/classes/classes.svelte.ts";
+import { cancelFrame, requestFrame } from "#lib/frames.ts";
+import { notes } from "#lib/notes/notes.svelte.ts";
+import { RoomMonitor } from "#lib/noise/roomMonitor.svelte.ts";
+import { isAvailable, SCENES } from "#lib/scenes/index.ts";
+import { DEFAULT_SCENE, type SceneId } from "#lib/scenes/types.ts";
+import { Session } from "#lib/session/session.svelte.ts";
+import { sightings } from "#lib/session/sightings.svelte.ts";
+import { settings } from "#lib/settings/settings.svelte.ts";
+import { ClassTimer } from "#lib/timer/timer.svelte.ts";
+import { today } from "#lib/today.svelte.ts";
 import { untrack } from "svelte";
 
 /**

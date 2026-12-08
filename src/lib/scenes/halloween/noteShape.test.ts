@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { PEN_COLOURS, type Rect } from "$lib/scenes/noteArt";
+import { PEN_COLOURS, type Rect } from "#lib/scenes/noteArt.ts";
 import { HALLOWEEN_NOTE } from "./note";
 import {
   HOLLOW_DARK_INK,

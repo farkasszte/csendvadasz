@@ -9,14 +9,14 @@
    * the rest of the teacher's controls so the class sees only the Note.
    */
 
-  import { t, tIn, type UiKey } from "$lib/i18n/index.svelte";
+  import { t, tIn, type UiKey } from "#lib/i18n/index.svelte.ts";
   import {
     INKS,
     notes,
     type NoteBox,
     type NoteMode,
-  } from "$lib/notes/notes.svelte";
-  import type { SceneDef } from "$lib/scenes";
+  } from "#lib/notes/notes.svelte.ts";
+  import type { SceneDef } from "#lib/scenes/index.ts";
   import NoteView from "./NoteView.svelte";
 
   let {

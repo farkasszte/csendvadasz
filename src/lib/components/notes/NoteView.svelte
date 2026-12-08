@@ -11,15 +11,15 @@
    * pen. Any corner resizes it.
    */
 
-  import { t } from "$lib/i18n/index.svelte";
+  import { t } from "#lib/i18n/index.svelte.ts";
   import {
     MIN_HEIGHT,
     MIN_WIDTH,
     type Note,
     type NoteBox,
     type NoteMode,
-  } from "$lib/notes/notes.svelte";
-  import type { NoteLook } from "$lib/scenes";
+  } from "#lib/notes/notes.svelte.ts";
+  import type { NoteLook } from "#lib/scenes/index.ts";
   import { onMount } from "svelte";
   import EdgeGrips, { type Corner } from "../EdgeGrips.svelte";
 

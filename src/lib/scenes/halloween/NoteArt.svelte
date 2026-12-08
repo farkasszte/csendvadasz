@@ -15,7 +15,7 @@
     shiftPath,
     SIGNBOARD,
     signboardShape,
-  } from "$lib/scenes/halloween/noteShape";
+  } from "#lib/scenes/halloween/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

@@ -19,7 +19,7 @@
  * because the ground motions put the bottom of the box on the ground line.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const PREHISTORIC_ROSTER: CreatureDef[] = [
   // Common

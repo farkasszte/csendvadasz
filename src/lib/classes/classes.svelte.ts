@@ -12,14 +12,15 @@
  * a matter of removing every key that starts with it.
  */
 
-import { browser } from "$app/environment";
-import { SCENE_IDS } from "$lib/scenes/types";
+import { browser } from "$app/env";
+import { SCENE_IDS } from "#lib/scenes/types.ts";
 import {
   countSeenAnimals,
   decodeBackup,
   encodeBackup,
   makeBackup,
 } from "./backup";
+
 import {
   addClass,
   firstClassList,

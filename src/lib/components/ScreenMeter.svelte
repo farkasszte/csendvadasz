@@ -8,8 +8,8 @@
    * it only shows: the goal is still set in Settings.
    */
 
-  import { t, tIn } from "$lib/i18n/index.svelte";
-  import type { SceneId } from "$lib/scenes/types";
+  import { t, tIn } from "#lib/i18n/index.svelte.ts";
+  import type { SceneId } from "#lib/scenes/types.ts";
   import MeterBar from "./MeterBar.svelte";
 
   let {

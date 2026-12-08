@@ -17,7 +17,7 @@
    * same each time a teacher opens it.
    */
 
-  import { groundLayer } from "$lib/scenes/motion";
+  import { groundLayer } from "#lib/scenes/motion.ts";
 
   /**
    * Everything rooted in the ground, spread through its whole depth rather

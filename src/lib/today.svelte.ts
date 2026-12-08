@@ -13,8 +13,8 @@
  * the calendar without waiting for it.
  */
 
-import { browser, dev } from "$app/environment";
-import { isDay, localDay } from "$lib/scenes/halloween/calendar";
+import { browser, dev } from "$app/env";
+import { isDay, localDay } from "#lib/scenes/halloween/calendar.ts";
 
 function override(): string | null {
   if (!dev) return null;

@@ -19,7 +19,7 @@
  * with the savanna's motions, on the same stretch of the screen.
  */
 
-import type { CreatureDef } from "$lib/scenes/types";
+import type { CreatureDef } from "#lib/scenes/types.ts";
 
 export const FOREST_ROSTER: CreatureDef[] = [
   // Common

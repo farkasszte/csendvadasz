@@ -8,12 +8,12 @@
    */
 
   import { onMount, untrack } from "svelte";
-  import { t, type UiKey } from "$lib/i18n/index.svelte";
-  import { availableScenes, type SceneId } from "$lib/scenes";
-  import { ensureSceneArt } from "$lib/scenes/art.svelte";
-  import { newScenes } from "$lib/scenes/newScenes.svelte";
-  import { isLimited, sceneHint } from "$lib/scenes/halloween/wording";
-  import { today } from "$lib/today.svelte";
+  import { t, type UiKey } from "#lib/i18n/index.svelte.ts";
+  import { availableScenes, type SceneId } from "#lib/scenes/index.ts";
+  import { ensureSceneArt } from "#lib/scenes/art.svelte.ts";
+  import { newScenes } from "#lib/scenes/newScenes.svelte.ts";
+  import { isLimited, sceneHint } from "#lib/scenes/halloween/wording.ts";
+  import { today } from "#lib/today.svelte.ts";
 
   let {
     id,

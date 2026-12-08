@@ -19,7 +19,7 @@
    * looks the same each time a teacher opens it.
    */
 
-  import { groundLayer } from "$lib/scenes/motion";
+  import { groundLayer } from "#lib/scenes/motion.ts";
 
   /**
    * Everything rooted in the snow, spread through its whole depth. `base` is

@@ -8,10 +8,10 @@
    * the point.
    */
 
-  import { tIn } from "$lib/i18n/index.svelte";
-  import type { SceneId } from "$lib/scenes/types";
-  import type { Session } from "$lib/session/session.svelte";
-  import { settings } from "$lib/settings/settings.svelte";
+  import { tIn } from "#lib/i18n/index.svelte.ts";
+  import type { SceneId } from "#lib/scenes/types.ts";
+  import type { Session } from "#lib/session/session.svelte.ts";
+  import { settings } from "#lib/settings/settings.svelte.ts";
   import { scale } from "svelte/transition";
 
   let { sceneId, session }: { sceneId: SceneId; session: Session } = $props();

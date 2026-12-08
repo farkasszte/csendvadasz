@@ -12,7 +12,7 @@
  * plain.
  */
 
-import type { Box, Circle, Rect } from "$lib/scenes/noteArt";
+import type { Box, Circle, Rect } from "#lib/scenes/noteArt.ts";
 
 export interface Pole {
   x: number;

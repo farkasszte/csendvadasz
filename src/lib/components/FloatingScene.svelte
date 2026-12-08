@@ -14,10 +14,10 @@
    * a window here listens to that one rather than to `window`, the tab's.
    */
 
-  import type { App } from "$lib/app.svelte";
-  import { t } from "$lib/i18n/index.svelte";
-  import { ensureSceneArt, sceneArt } from "$lib/scenes/art.svelte";
-  import { settings } from "$lib/settings/settings.svelte";
+  import type { App } from "#lib/app.svelte.ts";
+  import { t } from "#lib/i18n/index.svelte.ts";
+  import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
+  import { settings } from "#lib/settings/settings.svelte.ts";
   import ArrivalCounter from "./ArrivalCounter.svelte";
   import PausedPill from "./PausedPill.svelte";
   import Scene from "./Scene.svelte";
