@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-  <!-- Egyetlen szentjánosbogár: halványzöld pont, szándékosan nem arany —
-       az arany (#ffd166) a ritka állatok fénye, és össze ne keveredjen vele. -->
-  <circle cx="10" cy="10" r="6.4" fill="#d7e9a8" opacity="0.3"/>
-  <circle cx="10" cy="10" r="3.4" fill="#e6f3bc" opacity="0.55"/>
-  <circle cx="10" cy="10" r="1.7" fill="#f2fad4" opacity="0.95"/>
-</svg>
