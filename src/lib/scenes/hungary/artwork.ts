@@ -1,11 +1,11 @@
 /**
- * The tales artwork, as inlineable SVG source. Loaded the same way as the
+ * The Hungarian artwork, as inlineable SVG source. Loaded the same way as the
  * reef's (`scenes/reef/artwork.ts`), for the same reasons.
  *
  * The files are inlined rather than loaded through `<img>` because the
  * animation layer moves part groups by class (`part-tail`, `part-ears`, …),
  * and CSS cannot reach inside an `<img>`. Inlining is also why the art has no
- * ids but the backdrop's own `tales-`-prefixed sky: every Creature on screen
+ * ids but the backdrop's own `hungary-`-prefixed sky: every Creature on screen
  * shares one document. See `docs/svg-art-brief.md`.
  *
  * Eager, so a lazy fetch never lands at the moment an arrival has to be

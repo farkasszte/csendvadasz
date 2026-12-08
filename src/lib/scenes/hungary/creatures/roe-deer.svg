@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 138">
+  <!-- The white rump patch. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <ellipse cx="46" cy="82" rx="12" ry="14" fill="#f4f1de"/>
+  </g>
+  <!-- Legs, slim, feet on the bottom edge. -->
+  <rect x="58" y="98" width="8" height="38" rx="4" fill="#b08a60"/>
+  <rect x="76" y="100" width="8" height="36" rx="4" fill="#a87a54"/>
+  <rect x="112" y="98" width="8" height="38" rx="4" fill="#b08a60"/>
+  <rect x="128" y="100" width="8" height="36" rx="4" fill="#a87a54"/>
+  <ellipse cx="62" cy="134" rx="7" ry="3.4" fill="#5c4334"/>
+  <ellipse cx="116" cy="134" rx="7" ry="3.4" fill="#5c4334"/>
+  <!-- Body. -->
+  <ellipse cx="90" cy="88" rx="44" ry="24" fill="#c98f5c"/>
+  <path d="M46 88 A 44 24 0 0 0 134 88 A 44 24 0 0 0 46 88 Z" fill="#2b2b3a" opacity="0.07"/>
+  <ellipse cx="92" cy="98" rx="34" ry="10" fill="#f4e3c4"/>
+  <!-- Neck and head. -->
+  <path d="M120 82 C 126 62, 134 52, 142 48 L 150 66 C 142 70, 136 80, 134 92 Z" fill="#c98f5c"/>
+  <ellipse cx="146" cy="50" rx="15" ry="11" fill="#c98f5c" transform="rotate(-16 146 50)"/>
+  <ellipse cx="158" cy="56" rx="8" ry="6" fill="#f4e3c4" transform="rotate(-16 158 56)"/>
+  <circle cx="163" cy="55" r="2.4" fill="#2b2b3a"/>
+  <!-- Ears: long and wide, the roe deer's own look. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <ellipse cx="140" cy="36" rx="5" ry="11" fill="#b08a60" transform="rotate(-26 140 36)"/>
+    <ellipse cx="150" cy="36" rx="5" ry="11" fill="#c98f5c" transform="rotate(6 150 36)"/>
+  </g>
+  <!-- Short antlers. -->
+  <g stroke="#8a6a4f" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M143 40 L 143 24"/>
+    <path d="M143 30 L 136 22"/>
+    <path d="M148 39 L 150 22"/>
+  </g>
+  <!-- Signature eye. -->
+  <circle cx="148" cy="46" r="3.6" fill="#2b2b3a"/>
+  <circle cx="146.9" cy="44.9" r="1" fill="#ffffff"/>
+  <ellipse cx="142" cy="58" rx="4" ry="2.6" fill="#ff7a8a" opacity="0.4"/>
+</svg>

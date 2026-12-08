@@ -1,5 +1,5 @@
 /**
- * A Note in the tales Scene is a village signboard: a planed board in a frame
+ * A Note in the Hungarian Scene is a village signboard: a planed board in a frame
  * of weathered wood, hung on two nails, with the words written on the board.
  * Drawn at the Note's own size, as `scenes/noteArt.ts` explains, so
  * stretching it never thickens the frame.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 128">
+  <!-- The stub tail, as short as a lynx's. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 40%">
+    <path d="M62 76 C 54 72, 46 76, 44 84 C 50 88, 58 86, 64 82 Z" fill="#c9a27a"/>
+    <path d="M44 84 C 50 88, 58 86, 64 82 C 58 84, 50 84, 46 82 Z" fill="#2b2b3a"/>
+  </g>
+  <!-- Legs, long and quiet, feet on the bottom edge. -->
+  <rect x="76" y="94" width="13" height="32" rx="6" fill="#c9a27a"/>
+  <rect x="104" y="94" width="13" height="32" rx="6" fill="#b08a60"/>
+  <rect x="140" y="94" width="13" height="32" rx="6" fill="#c9a27a"/>
+  <rect x="162" y="96" width="13" height="30" rx="6" fill="#b08a60"/>
+  <ellipse cx="82" cy="126" rx="11" ry="4.5" fill="#a8805c"/>
+  <ellipse cx="110" cy="126" rx="11" ry="4.5" fill="#8f6a4a"/>
+  <ellipse cx="146" cy="126" rx="11" ry="4.5" fill="#a8805c"/>
+  <ellipse cx="168" cy="126" rx="11" ry="4.5" fill="#8f6a4a"/>
+  <!-- Body. -->
+  <ellipse cx="120" cy="86" rx="52" ry="26" fill="#d8b485"/>
+  <path d="M68 86 A 52 26 0 0 0 172 86 A 52 26 0 0 0 68 86 Z" fill="#2b2b3a" opacity="0.07"/>
+  <ellipse cx="120" cy="98" rx="40" ry="10" fill="#f4e3c4"/>
+  <!-- Spots, the lynx's own pattern. -->
+  <g fill="#8a6a4f" opacity="0.55">
+    <circle cx="96" cy="80" r="3.4"/>
+    <circle cx="110" cy="74" r="2.8"/>
+    <circle cx="126" cy="78" r="3.2"/>
+    <circle cx="140" cy="72" r="2.6"/>
+    <circle cx="150" cy="84" r="3"/>
+    <circle cx="104" cy="90" r="2.6"/>
+    <circle cx="134" cy="90" r="2.8"/>
+    <circle cx="90" cy="90" r="2.4"/>
+  </g>
+  <!-- Head. -->
+  <circle cx="164" cy="62" r="24" fill="#d8b485"/>
+  <circle cx="164" cy="62" r="24" fill="#2b2b3a" opacity="0.05"/>
+  <!-- The ear tufts: the one thing that says "lynx" at a glance. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <path d="M150 44 C 148 32, 152 24, 158 26 C 156 34, 155 40, 156 46 Z" fill="#c9a27a"/>
+    <path d="M152 30 C 150 22, 152 16, 156 18 C 155 24, 154 28, 155 32 Z" fill="#2b2b3a"/>
+    <path d="M170 42 C 172 30, 178 24, 182 28 C 178 34, 175 40, 174 46 Z" fill="#c9a27a"/>
+    <path d="M178 28 C 180 20, 184 16, 186 20 C 183 24, 181 28, 180 32 Z" fill="#2b2b3a"/>
+  </g>
+  <!-- Ruff and cheeks. -->
+  <path d="M146 58 C 142 66, 144 76, 152 82 C 158 74, 158 64, 156 58 Z" fill="#f4e3c4"/>
+  <!-- Muzzle and nose. -->
+  <ellipse cx="184" cy="68" rx="9" ry="6.5" fill="#f4e3c4"/>
+  <path d="M189 64 L 193 67 L 189 70 Z" fill="#8f6a4a"/>
+  <path d="M182 74 Q 187 77, 190 72" fill="none" stroke="#8f6a4a" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Whiskers. -->
+  <g stroke="#8f6a4a" stroke-width="0.9" stroke-linecap="round" opacity="0.8">
+    <path d="M188 70 L 189 74"/>
+    <path d="M186 71 L 185 76"/>
+  </g>
+  <!-- Signature eye. -->
+  <circle cx="172" cy="58" r="4.2" fill="#2b2b3a"/>
+  <circle cx="170.6" cy="56.6" r="1.15" fill="#ffffff"/>
+  <ellipse cx="164" cy="70" rx="4.6" ry="2.8" fill="#ff7a8a" opacity="0.4"/>
+</svg>

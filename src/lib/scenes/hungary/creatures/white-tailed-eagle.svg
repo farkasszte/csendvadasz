@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 170">
+  <!-- The far wing. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 55% 90%">
+    <path d="M112 76 C 92 48, 60 26, 18 16 C 48 42, 74 64, 92 82 C 66 78, 40 80, 16 90 C 52 100, 86 96, 110 88 Z" fill="#4a3728"/>
+  </g>
+  <!-- The white tail. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 10%">
+    <path d="M138 104 C 116 118, 92 126, 64 126 C 90 136, 122 130, 148 114 Z" fill="#f4f1de"/>
+    <path d="M136 112 C 118 122, 100 126, 78 126 C 100 132, 124 128, 144 118 Z" fill="#e6e2d4"/>
+  </g>
+  <!-- Body. -->
+  <ellipse cx="152" cy="88" rx="44" ry="26" fill="#6b4e35"/>
+  <ellipse cx="158" cy="96" rx="26" ry="13" fill="#8a6a4f"/>
+  <!-- The near wing, huge and dark. -->
+  <path d="M152 74 C 172 50, 202 34, 240 30 C 214 52, 190 70, 176 84 C 200 82, 222 86, 244 94 C 212 104, 178 102, 158 94 Z" fill="#5c4334"/>
+  <path d="M166 76 C 186 58, 210 46, 236 42 C 210 58, 190 72, 178 84 Z" fill="#8a6a4f" opacity="0.75"/>
+  <!-- White head, hooked yellow beak: an eagle, not a hawk. -->
+  <circle cx="196" cy="76" r="19" fill="#c9a27a"/>
+  <path d="M210 70 C 224 70, 234 78, 231 88 C 224 82, 216 80, 209 80 Z" fill="#e0a33c"/>
+  <!-- Signature eye. -->
+  <circle cx="202" cy="71" r="3.8" fill="#2b2b3a"/>
+  <circle cx="200.8" cy="69.8" r="1.05" fill="#ffffff"/>
+  <ellipse cx="196" cy="84" rx="4.2" ry="2.6" fill="#ff7a8a" opacity="0.35"/>
+</svg>

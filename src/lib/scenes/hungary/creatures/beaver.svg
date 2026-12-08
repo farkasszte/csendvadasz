@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 104">
+  <!-- The flat paddle tail: wide and blunt, not tapered. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M40 76 C 26 74, 12 78, 4 88 C 12 96, 28 96, 42 88 Z" fill="#5c4334"/>
+    <path d="M34 80 C 24 80, 16 83, 10 88 C 18 92, 28 91, 38 86 Z" fill="#7a5a44" opacity="0.6"/>
+  </g>
+  <!-- Feet on the bottom edge. -->
+  <ellipse cx="62" cy="96" rx="12" ry="6" fill="#5c4334"/>
+  <ellipse cx="92" cy="96" rx="12" ry="6" fill="#4a3728"/>
+  <!-- Stout body. -->
+  <ellipse cx="84" cy="70" rx="40" ry="28" fill="#7a5a44"/>
+  <path d="M44 70 A 40 28 0 0 0 124 70 A 40 28 0 0 0 44 70 Z" fill="#2b2b3a" opacity="0.09"/>
+  <ellipse cx="86" cy="82" rx="28" ry="12" fill="#a8805c"/>
+  <!-- Head: blunt, round, small ears. -->
+  <circle cx="120" cy="54" r="21" fill="#7a5a44"/>
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <circle cx="112" cy="36" r="5" fill="#5c4334"/>
+    <circle cx="130" cy="38" r="5" fill="#5c4334"/>
+  </g>
+  <ellipse cx="136" cy="62" rx="9" ry="8" fill="#8a6a4f"/>
+  <circle cx="139" cy="58" r="2.4" fill="#2b2b3a"/>
+  <!-- The orange front teeth. -->
+  <rect x="136" y="64" width="4" height="9" rx="1.6" fill="#e0a33c"/>
+  <rect x="141" y="64" width="3.4" height="8" rx="1.4" fill="#d9972f"/>
+  <!-- Signature eye. -->
+  <circle cx="128" cy="49" r="3.6" fill="#2b2b3a"/>
+  <circle cx="126.9" cy="47.9" r="1" fill="#ffffff"/>
+  <ellipse cx="120" cy="62" rx="4" ry="2.6" fill="#ff7a8a" opacity="0.4"/>
+</svg>

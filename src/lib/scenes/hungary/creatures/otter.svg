@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 92">
+  <!-- Long, tapering tail: what separates an otter from a beaver. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 40%">
+    <path d="M42 62 C 30 64, 16 70, 4 80 C 18 78, 32 72, 46 68 Z" fill="#7a5a44"/>
+  </g>
+  <!-- Legs, short, feet on the bottom edge. -->
+  <rect x="62" y="74" width="9" height="18" rx="4" fill="#7a5a44"/>
+  <rect x="92" y="74" width="9" height="18" rx="4" fill="#5c4334"/>
+  <ellipse cx="66" cy="90" rx="8" ry="4" fill="#5c4334"/>
+  <ellipse cx="96" cy="90" rx="8" ry="4" fill="#5c4334"/>
+  <!-- Long low body. -->
+  <ellipse cx="86" cy="62" rx="46" ry="20" fill="#7a5a44"/>
+  <path d="M40 62 A 46 20 0 0 0 132 62 A 46 20 0 0 0 40 62 Z" fill="#2b2b3a" opacity="0.09"/>
+  <ellipse cx="88" cy="72" rx="34" ry="9" fill="#c9a27a"/>
+  <!-- Head: flat, small ears, blunt muzzle. -->
+  <circle cx="126" cy="56" r="18" fill="#7a5a44"/>
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <circle cx="118" cy="42" r="4.5" fill="#5c4334"/>
+    <circle cx="132" cy="40" r="4.5" fill="#5c4334"/>
+  </g>
+  <ellipse cx="140" cy="62" rx="9" ry="7" fill="#c9a27a"/>
+  <ellipse cx="147" cy="60" rx="4.5" ry="3.4" fill="#2b2b3a"/>
+  <!-- Whiskers: the otter's own giveaway. -->
+  <g stroke="#f4f1de" stroke-width="1" stroke-linecap="round" opacity="0.85">
+    <path d="M145 64 L 149 68"/>
+    <path d="M144 62 L 150 63"/>
+    <path d="M144 66 L 148 71"/>
+  </g>
+  <!-- Signature eye. -->
+  <circle cx="133" cy="52" r="3.4" fill="#2b2b3a"/>
+  <circle cx="132" cy="51" r="0.95" fill="#ffffff"/>
+  <ellipse cx="126" cy="64" rx="3.8" ry="2.4" fill="#ff7a8a" opacity="0.4"/>
+</svg>

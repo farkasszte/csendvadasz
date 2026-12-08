@@ -1,12 +1,12 @@
 <script lang="ts">
   /**
-   * A Note in the tales Scene: a village signboard, planed wood in a frame of
+   * A Note in the Hungarian Scene: a village signboard, planed wood in a frame of
    * weathered farm timber, on two nails, with a small carved heart where a
    * woodworker would have left one. Drawn at the Note's own size
-   * (`tales/noteShape.ts`), so stretching it never thickens the frame.
+   * (`hungary/noteShape.ts`), so stretching it never thickens the frame.
    */
 
-  import { signBoard } from "#lib/scenes/tales/noteShape.ts";
+  import { signBoard } from "#lib/scenes/hungary/noteShape.ts";
 
   let { width, height }: { width: number; height: number } = $props();
 

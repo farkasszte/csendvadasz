@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 86">
+  <!-- The crest, its signature. -->
+  <path d="M62 20 C 66 8, 74 2, 80 6 C 74 12, 70 18, 68 24 Z" fill="#2b2b3a"/>
+  <!-- Tail. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <path d="M36 50 C 24 54, 14 60, 6 68 C 18 68, 30 62, 40 56 Z" fill="#3d4050"/>
+    <path d="M36 50 C 26 54, 16 58, 8 64 C 18 64, 28 60, 38 54 Z" fill="#f4f1de"/>
+  </g>
+  <!-- Legs, red, feet on the bottom edge. -->
+  <rect x="50" y="66" width="3" height="18" rx="1.5" fill="#c9483a"/>
+  <path d="M46 84 C 46 82.4, 48 81.8, 50.6 81.8 L 54 81.8 C 56 81.8, 56 84, 54 84 Z" fill="#c9483a"/>
+  <rect x="62" y="66" width="3" height="18" rx="1.5" fill="#a83a2e"/>
+  <path d="M58 84 C 58 82.4, 60 81.8, 62.6 81.8 L 66 81.8 C 68 81.8, 68 84, 66 84 Z" fill="#a83a2e"/>
+  <!-- Body. -->
+  <ellipse cx="54" cy="52" rx="26" ry="18" fill="#3d4050"/>
+  <ellipse cx="58" cy="58" rx="18" ry="11" fill="#f4f1de"/>
+  <!-- Wing, dark with a green sheen. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 100% 0%">
+    <ellipse cx="48" cy="48" rx="18" ry="11" fill="#2f3340"/>
+    <path d="M34 46 C 44 42, 56 42, 64 46" fill="none" stroke="#4f7a4a" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <!-- Head. -->
+  <circle cx="72" cy="34" r="13" fill="#3d4050"/>
+  <path d="M82 32 L 94 35 L 82 39 Z" fill="#2b2b3a"/>
+  <!-- Signature eye. -->
+  <circle cx="77" cy="31" r="3.2" fill="#2b2b3a"/>
+  <circle cx="76.1" cy="30.1" r="0.9" fill="#ffffff"/>
+  <ellipse cx="70" cy="41" rx="3.4" ry="2.2" fill="#ff7a8a" opacity="0.45"/>
+</svg>

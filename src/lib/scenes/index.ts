@@ -50,10 +50,10 @@ import savannaIcon from "./savanna/icon.svg";
 import SavannaNoteArt from "./savanna/NoteArt.svelte";
 import { SAVANNA_ROSTER } from "./savanna/roster";
 import SpaceAmbient from "./space/AmbientLife.svelte";
-import TalesAmbient from "./tales/AmbientLife.svelte";
-import talesIcon from "./tales/icon.svg";
-import { TALES_NOTE } from "./tales/note";
-import { TALES_ROSTER } from "./tales/roster";
+import HungaryAmbient from "./hungary/AmbientLife.svelte";
+import hungaryIcon from "./hungary/icon.svg";
+import { HUNGARY_NOTE } from "./hungary/note";
+import { HUNGARY_ROSTER } from "./hungary/roster";
 import spaceIcon from "./space/icon.svg";
 import { SPACE_NOTE } from "./space/note";
 import { SPACE_ROSTER } from "./space/roster";
@@ -230,16 +230,16 @@ export const SCENES: Record<SceneId, SceneDef> = {
     note: MYTHICAL_NOTE,
     isNew: true,
   },
-  tales: {
-    id: "tales",
-    icon: talesIcon,
-    roster: TALES_ROSTER,
-    Ambient: TalesAmbient,
+  hungary: {
+    id: "hungary",
+    icon: hungaryIcon,
+    roster: HUNGARY_ROSTER,
+    Ambient: HungaryAmbient,
     // Nyílt rét a falu és az erdő között, mint a szavannán.
     depthFade: false,
     departure: "run",
     whilePaused: "listen",
-    note: TALES_NOTE,
+    note: HUNGARY_NOTE,
     isNew: true,
   },
   halloween: {

@@ -1,6 +1,6 @@
 /**
- * How a Note looks in the tales Scene: a village signboard in the sky over
- * the road, planed wood in a weathered frame. See `tales/noteShape.ts`.
+ * How a Note looks in the Hungarian Scene: a village signboard in the sky over
+ * the road, planed wood in a weathered frame. See `hungary/noteShape.ts`.
  */
 
 import type { NoteLook } from "../index.ts";
@@ -8,7 +8,7 @@ import { PEN_COLOURS } from "../noteArt.ts";
 import NoteArt from "./NoteArt.svelte";
 import { signBoard } from "./noteShape.ts";
 
-export const TALES_NOTE: NoteLook = {
+export const HUNGARY_NOTE: NoteLook = {
   Art: NoteArt,
   writing: (width, height) => signBoard(width, height).writing,
   // The planed board; the frame round it is the border the teacher grabs.

@@ -1,11 +1,11 @@
-/* The tales Scene's own styles: its Ambient Life, its page colour and its
+/* The Hungarian Scene's own styles: its Ambient Life, its page colour and its
    Too Loud haze. Its Creatures are drawn as the savanna's are and move with
    the shared part animations (routes/layout.css, scenes/savanna/creatures.css).
-   Everything here is prefixed `tales-`, so nothing reaches another Scene. */
+   Everything here is prefixed `hungary-`, so nothing reaches another Scene. */
 
 /* --- Ambient Life -------------------------------------------------------- */
 
-@keyframes tales-reed {
+@keyframes hungary-reed {
   0%,
   100% {
     transform: rotate(-1.6deg);
@@ -15,15 +15,15 @@
   }
 }
 
-.tales-reed {
-  animation-name: tales-reed;
+.hungary-reed {
+  animation-name: hungary-reed;
   animation-timing-function: ease-in-out;
   animation-iteration-count: infinite;
   transform-origin: 50% 100%;
 }
 
 /* Fireflies drift a little and dim as they go, never flashing. */
-@keyframes tales-firefly {
+@keyframes hungary-firefly {
   0% {
     transform: translate3d(0, 0, 0);
     opacity: 0.15;
@@ -46,14 +46,14 @@
   }
 }
 
-.tales-firefly {
-  animation-name: tales-firefly;
+.hungary-firefly {
+  animation-name: hungary-firefly;
   animation-timing-function: ease-in-out;
   animation-iteration-count: infinite;
 }
 
 /* A far skein of cranes crosses the whole sky, very slowly. */
-@keyframes tales-birds {
+@keyframes hungary-birds {
   from {
     transform: translateX(-110%);
   }
@@ -62,29 +62,29 @@
   }
 }
 
-.tales-birds {
-  animation: tales-birds 190s linear infinite;
+.hungary-birds {
+  animation: hungary-birds 190s linear infinite;
   animation-delay: -40s;
 }
 
 /* --- The page, and Too Loud ---------------------------------------------- */
 
 /* The page behind the Scene, so a phone's over-scroll is warm meadow too. */
-html:has(.scene-stage[data-scene="tales"]),
-html:has(.scene-stage[data-scene="tales"]) body {
+html:has(.scene-stage[data-scene="hungary"]),
+html:has(.scene-stage[data-scene="hungary"]) body {
   background: #a8c07a;
 }
 
-html[data-scene="tales"]:not(:has(.scene-stage)) body {
+html[data-scene="hungary"]:not(:has(.scene-stage)) body {
   background: #f2c98a;
 }
 
-.scene-stage[data-scene="tales"][data-murky="true"] {
+.scene-stage[data-scene="hungary"][data-murky="true"] {
   filter: saturate(0.62) brightness(0.93) blur(1px);
 }
 
 /* Too Loud rolls a warm dusk haze in off the fields. */
-.scene-stage[data-scene="tales"] .too-loud-veil {
+.scene-stage[data-scene="hungary"] .too-loud-veil {
   background:
     radial-gradient(
       ellipse 60% 18% at 25% 74%,
@@ -106,20 +106,20 @@ html[data-scene="tales"]:not(:has(.scene-stage)) body {
   transition: opacity 1.2s ease-in-out;
 }
 
-.scene-stage[data-scene="tales"][data-murky="true"] .too-loud-veil {
+.scene-stage[data-scene="hungary"][data-murky="true"] .too-loud-veil {
   opacity: 0.4;
 }
 
 /* When animals run away the freeze and the bolting carry the message, so the
    haze is only a hint. */
-.scene-stage[data-scene="tales"][data-scares="true"][data-murky="true"] {
+.scene-stage[data-scene="hungary"][data-scares="true"][data-murky="true"] {
   filter: saturate(0.85) brightness(0.96);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tales-reed,
-  .tales-firefly,
-  .tales-birds {
+  .hungary-reed,
+  .hungary-firefly,
+  .hungary-birds {
     animation: none;
   }
 }

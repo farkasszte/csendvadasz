@@ -69,12 +69,12 @@ logója és a teacher.dev, illetve az EdTech-a-thon márkajelei nem kerültek á
     sün megfordulásának javítását (`scenes/forest/roster.ts`) és a Vercel
     gyorsítótár-fejléceket (`vercel.json`). A Cloudflare-es hosztingot nem
     vettük át: a projekt továbbra is Vercelre deployol.
-11. **Magyar népmesék jelenet.** Új, saját jelenet (`src/lib/scenes/tales/`):
-    magyar faluszél a mesevilágból — tornácos házak, gémeskút, nádas tó, rét —,
-    17 meselénnyel (kakas, nyúl, béka, egér, veréb, gömböc, róka, farkas,
-    medve, szarka, gólya, boszorkány, ördög, lidérc, csodaszarvas, turul, táltos
-    paripa), saját ambient élettel (nád, szentjánosbogarak, darvak) és saját
-    cégéres jegyzet-táblával. A stílus és a szabályok a
+11. **Magyar táj jelenet.** Új, saját jelenet (`src/lib/scenes/hungary/`):
+    magyar faluszél a mesevilág helyett a valós magyar élővilággal —
+    fogoly, nyúl, béka, egér, veréb, ürge, róka, szarka, gólya, őz, túzok,
+    vidra, hód, bíbic, valamint a három ragadozó: hiúz, rétisas, vaddisznó.
+    Saját ambient élet (nád, szentjánosbogarak, darvak), gólyafészek a
+    kéményen és cégéres jegyzet-tábla. A stílus és a szabályok a
     `docs/svg-art-brief.md` 15. pontjában.
 12. **Kódbontás jelenetenként.** A jelenetek rajza külön darabban töltődik
     (`scenes/art.svelte.ts`), így a belépő kliens csomag ~2 MB helyett
@@ -106,7 +106,7 @@ src/lib/scenes/types.ts
 src/lib/scenes/artwork.test.ts
 src/lib/scenes/forest/roster.ts
 src/lib/scenes/mythical/* (új)
-src/lib/scenes/tales/* (új)
+src/lib/scenes/hungary/* (új)
 src/lib/session/session.svelte.ts
 src/lib/components/ArrivalCounter.svelte
 src/lib/components/Creature.svelte

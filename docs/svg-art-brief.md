@@ -690,19 +690,20 @@ widow's peak); nothing from _Hocus Pocus_. The finale, Jack O. Lantern, a
 gentle giant of vines and autumn leaves with a glowing carved-pumpkin head,
 comes from public-domain folklore: the Green Man and Stingy Jack's lantern.
 
-## 15. Magyar népmesék (the tales Scene)
+## 15. Magyar táj (the Hungarian Scene)
 
-A Hungarian village at the edge of a wood, late on a summer afternoon: two
-thatched cottages, a sweep well by the road, a reedy pond under the wood, and
-an open meadow running to the bottom of the screen. It is the world the folk
-tales are told from, and its Creatures are the tale animals and tale figures,
-from the rooster of the diamond half-penny to the turul and the wondrous stag
-(`tales/roster.ts` has all seventeen).
+A Hungarian village edge on a summer afternoon: two thatched cottages, a sweep
+well by the road, a stork's nest on a chimney, a reedy pond under the wood, and
+an open meadow running to the bottom of the screen. It is the animals a class
+would meet on a walk out of the village, not folk tale characters: the
+partridge, the suslik and the bustard of the puszta, the hare and the mouse of
+the fields, the stork on the roof, the roe deer at the wood, and the three
+hunters the class waits for (`hungary/roster.ts` has all seventeen).
 
 It is drawn in the savanna's cartoon style, so §1 and §2 apply as they do
 there: flat fills, the signature eye (`#2b2b3a` circle, white upper-left dot),
-the pink blush `#ff7a8a` at 0.45–0.55, and shading that is the same shape
-again in `#2b2b3a` at 0.07–0.18. What it adds:
+the pink blush `#ff7a8a` at 0.35–0.45, and shading that is the same shape again
+in `#2b2b3a` at 0.07–0.18. What it adds:
 
 - **Palette.** §1's ink, cream, white, blush and yellow, plus: sky high
   `#9fc0da`, sky low `#f6d9a0`, horizon glow `#f2c98a`, far hill `#b3c491`,
@@ -710,26 +711,29 @@ again in `#2b2b3a` at 0.07–0.18. What it adds:
   cottage wall `#f4ead3`, thatch `#b07f3f`, thatch shade `#8c6230`, timber
   `#7a5a3d`, dark timber `#5c4334`, pond `#9cc4d4`, pond edge `#7fa5b4`,
   reed `#8f9c5e` and reed light `#a8b978`.
+- **Nothing is smaller than 40px.** A mouse drawn true to scale is a smudge on
+  a projector, so the smallest animals are drawn at 40–44px of a 1920px Scene
+  and the rest of the Roster is spaced above them: the mouse 40, the sparrow
+  42, the frog 44, and the hare 62 so the difference between them still reads.
 - **Ground animals** walk the savanna's band with the savanna's motions, feet
   on the bottom edge of their viewBox. The pond and the road are scenery only:
   nothing swims.
-- **The tale figures are friendly, never frightening.** The witch is a
-  grandmotherly figure on a broom (`hover`), the devil is a small horned imp
-  with a forked tail and a smile, the lidérc is a calm flame with a face — the
-  same signature eyes and the same blush as the animals. Nothing has fangs,
-  claws out or a scowl.
+- **No lookalikes.** Each animal has a silhouette the others cannot be mistaken
+  for: the beaver's flat paddle tail against the otter's long taper, the
+  lapwing's crest against the stork's height, the partridge's plump body
+  against the sparrow's small one, the suslik's upright stance against the
+  mouse's low scuttle, the lynx's tufted ears against the fox's brush.
 - **Part groups** set `transform-box: fill-box` and their joint inline as the
   savanna's do (§8), and use the shared classes (`part-tail`, `part-ears`,
-  `part-wings`, `part-head`, `part-pulse` for the lidérc's flame).
-- **Ids** follow §2.5: none, or prefixed with the slug. The backdrop's one
-  gradient is `tales-backdrop-sky`; every other id of the Scene's Ambient Life
-  is prefixed `tales-`.
+  `part-wings`).
+- **Ids** follow §2.5: none. The backdrop's one gradient is
+  `hungary-backdrop-sky`.
 
 Ambient Life is reed clumps along the pond and the road that sway from their
 roots, fireflies drifting and dimming over the meadow, and a far skein of
 cranes crossing the sky about every three minutes. Too Loud rolls a warm dusk
-haze in off the fields (`tales/scene.css`).
+haze in off the fields (`hungary/scene.css`).
 
 **The Note** is a village signboard: planed wood in a weathered frame, four
 nails and shallow grain along the frame, drawn at the Note's own size
-(`tales/noteShape.ts`), so stretching it never thickens the frame.
+(`hungary/noteShape.ts`), so stretching it never thickens the frame.

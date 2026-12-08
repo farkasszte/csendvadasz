@@ -12,7 +12,7 @@
    * signature eye that every Creature has. It is also slow: this runs on a
    * projector all day.
    *
-   * The artwork is `src/lib/scenes/tales/ambient/`; the scatter below is what
+   * The artwork is `src/lib/scenes/hungary/ambient/`; the scatter below is what
    * places it. Positions are fixed rather than random, so the Scene looks the
    * same each time a teacher opens it.
    */
@@ -39,7 +39,7 @@
 
 {#each reeds as reed (reed.x)}
   <div
-    class="tales-reed pointer-events-none absolute"
+    class="hungary-reed pointer-events-none absolute"
     style="left:calc(var(--world-left) + {reed.x} * var(--wu)); bottom:{reed.base}%; width:calc({reed.size} * var(--wu)); z-index:{reed.layer}; animation-duration:{reed.sway}s; animation-delay:{reed.delay}s;"
   >
     <!-- eslint-disable-next-line svelte/no-at-html-tags -->
@@ -49,7 +49,7 @@
 
 {#each fireflies as fly (fly.x)}
   <div
-    class="tales-firefly pointer-events-none absolute"
+    class="hungary-firefly pointer-events-none absolute"
     style="left:calc(var(--world-left) + {fly.x} * var(--wu)); bottom:{fly.base}%; width:calc({fly.size} * var(--wu)); z-index:820; animation-duration:{fly.duration}s; animation-delay:{fly.delay}s;"
   >
     <!-- eslint-disable-next-line svelte/no-at-html-tags -->
@@ -59,7 +59,7 @@
 
 <!-- The crane skein crosses the sky about once every three minutes. -->
 <div
-  class="tales-birds pointer-events-none absolute top-[9%] left-0 w-[26%]"
+  class="hungary-birds pointer-events-none absolute top-[9%] left-0 w-[26%]"
   style="z-index:700;"
 >
   <!-- eslint-disable-next-line svelte/no-at-html-tags -->

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="tales-backdrop-sky" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="hungary-backdrop-sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#9fc0da"/>
       <stop offset="0.45" stop-color="#cfe0e6"/>
       <stop offset="0.78" stop-color="#f6d9a0"/>
@@ -9,7 +9,7 @@
   </defs>
 
   <!-- A late afternoon sky, warm at the horizon. -->
-  <rect width="1920" height="1080" fill="url(#tales-backdrop-sky)"/>
+  <rect width="1920" height="1080" fill="url(#hungary-backdrop-sky)"/>
 
   <!-- The sun, low on the left, clear of the middle of the sky. -->
   <circle cx="250" cy="240" r="120" fill="#ffd166" opacity="0.22"/>
@@ -52,6 +52,17 @@
     <!-- Chimney. -->
     <rect x="470" y="600" width="26" height="44" fill="#8c6230"/>
     <rect x="466" y="596" width="34" height="10" rx="3" fill="#7a5a3d"/>
+    <!-- A stork's nest on the chimney: twigs heaped round the cap. -->
+    <ellipse cx="483" cy="586" rx="26" ry="10" fill="#8a6a4f"/>
+    <ellipse cx="483" cy="583" rx="22" ry="8" fill="#c9a27a"/>
+    <g stroke="#5c4334" stroke-width="2.4" stroke-linecap="round">
+      <path d="M462 584 L 504 582"/>
+      <path d="M464 589 L 502 587"/>
+      <path d="M468 579 L 498 583"/>
+      <path d="M470 592 L 496 581"/>
+      <path d="M474 578 L 492 590"/>
+    </g>
+
   </g>
 
   <!-- The sweep well at the edge of the road. -->
