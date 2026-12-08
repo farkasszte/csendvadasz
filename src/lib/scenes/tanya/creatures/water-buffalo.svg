@@ -29,24 +29,28 @@
   <!-- Has és váll: világosabb réteg. -->
   <path d="M56 110 C 90 100, 150 100, 190 108 C 182 120, 140 126, 104 126 C 76 126, 60 120, 56 110 Z" fill="#5d5c66" opacity="0.8"/>
 
-  <!-- Fej: alacsonyan tartott, széles koponya. -->
-  <path d="M176 62 C 190 58, 206 64, 214 76 C 220 86, 218 98, 208 104 C 196 110, 180 106, 174 96 C 168 86, 168 70, 176 62 Z" fill="#4b4a52"/>
-  <!-- Orr és pofa. -->
-  <ellipse cx="212" cy="94" rx="9" ry="7" fill="#7c7a84"/>
-  <ellipse cx="216" cy="92" rx="2.2" ry="2.6" fill="#2b2b3a"/>
-  <ellipse cx="216" cy="98" rx="2.2" ry="2.6" fill="#2b2b3a"/>
+  <!-- Fej: alacsonyan hordott, széles koponya, széles pofával. -->
+  <path d="M172 68 C 180 54, 202 50, 216 58 C 228 66, 232 78, 234 90 C 236 102, 232 112, 220 114 C 204 116, 186 106, 178 94 C 170 82, 168 74, 172 68 Z" fill="#4b4a52"/>
+  <!-- Pofa: széles, világosabb, két orrlyukkal. -->
+  <path d="M218 84 C 230 84, 238 91, 239 100 C 239 109, 231 115, 221 114 C 212 113, 208 104, 209 95 C 210 88, 213 85, 218 84 Z" fill="#7c7a84"/>
+  <ellipse cx="233" cy="96" rx="2.6" ry="3" fill="#2b2b3a"/>
+  <ellipse cx="233" cy="103" rx="2.6" ry="3" fill="#2b2b3a"/>
 
-  <!-- Fül: kicsi, a szarv alatt. -->
-  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
-    <path d="M186 66 C 182 58, 184 52, 190 54 C 194 56, 194 62, 192 68 Z" fill="#3f3e46"/>
-    <path d="M200 62 C 198 54, 202 50, 206 54 C 208 58, 206 62, 204 66 Z" fill="#3f3e46"/>
+  <!-- Fül: lelógó, a szarv töve alatt. -->
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 0%">
+    <path d="M192 70 C 184 72, 179 79, 182 87 C 189 84, 194 78, 197 72 Z" fill="#3f3e46"/>
+    <path d="M206 68 C 201 73, 200 81, 204 87 C 209 83, 211 77, 211 70 Z" fill="#3f3e46"/>
   </g>
 
-  <!-- Szarv: hátrafelé ívelő, vastag, világos. -->
-  <path d="M182 64 C 164 56, 148 46, 140 32 C 148 40, 162 48, 186 56 Z" fill="#d9d0b0"/>
-  <path d="M192 60 C 178 48, 172 34, 174 20 C 182 32, 188 46, 198 56 Z" fill="#e6dfc4"/>
+  <!-- Szarv: rövid, masszív, simán hátra- és felfelé ívelő, tompa végű tülök. -->
+  <path d="M208 60 C 197 41, 180 27, 166 19 C 161 17, 159 22, 163 27 C 179 37, 195 53, 201 71 Z" fill="#d9d0b0"/>
+  <path d="M208 60 C 199 44, 184 32, 172 24 C 168 22, 167 26, 170 29 C 183 39, 196 53, 202 67 Z" fill="#e6dfc4"/>
+  <path d="M216 66 C 206 48, 191 35, 178 27 C 173 25, 171 30, 175 34 C 189 44, 204 59, 209 76 Z" fill="#cfc5a4"/>
+
+  <!-- Homloktincs a szarvak között. -->
+  <path d="M198 60 C 203 55, 211 55, 216 60 C 210 62, 203 62, 198 60 Z" fill="#3f3e46"/>
 
   <!-- Szignatúra-szem. -->
-  <circle cx="196" cy="78" r="4" fill="#2b2b3a"/>
-  <circle cx="194.6" cy="76.6" r="1.1" fill="#ffffff"/>
+  <circle cx="206" cy="76" r="4.2" fill="#2b2b3a"/>
+  <circle cx="204.5" cy="74.5" r="1.2" fill="#ffffff"/>
 </svg>

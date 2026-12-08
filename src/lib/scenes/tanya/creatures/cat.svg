@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 57">
+  <!-- Macska: cirmos udvari macska, felálló farokkal. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 0% 100%">
+    <path d="M18 40 C 10 38, 6 30, 8 22 C 12 26, 14 32, 20 34 Z" fill="#9a8a72"/>
+    <path d="M8 22 C 7 19, 8 17, 10 16 C 11 18, 10 20, 9 22 Z" fill="#5d5346"/>
+  </g>
+
+  <!-- Négy mancs. -->
+  <g fill="#9a8a72">
+    <rect x="24" y="44" width="7" height="12" rx="3.4"/>
+    <rect x="34" y="46" width="7" height="10" rx="3.4" fill="#8a7b64"/>
+    <rect x="46" y="44" width="7" height="12" rx="3.4"/>
+    <rect x="54" y="46" width="7" height="10" rx="3.4" fill="#8a7b64"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="42" cy="36" rx="21" ry="13" fill="#9a8a72"/>
+  <ellipse cx="44" cy="41" rx="15" ry="7" fill="#c9bda4" opacity="0.85"/>
+
+  <!-- Cirmok. -->
+  <g stroke="#5d5346" stroke-width="2.4" stroke-linecap="round" opacity="0.55">
+    <path d="M34 28 L 36 34"/>
+    <path d="M42 27 L 44 33"/>
+    <path d="M50 29 L 51 35"/>
+  </g>
+
+  <!-- Fej és fülek. -->
+  <circle cx="60" cy="22" r="12" fill="#9a8a72"/>
+  <g class="part-ears" style="transform-box: fill-box; transform-origin: 50% 100%">
+    <path d="M52 12 L 54 3 L 60 10 Z" fill="#9a8a72"/>
+    <path d="M64 10 L 70 4 L 71 13 Z" fill="#8a7b64"/>
+  </g>
+  <path d="M66 24 L 68 26 L 66 28 Z" fill="#d98f8a"/>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="63" cy="19" r="2.8" fill="#2b2b3a"/>
+  <circle cx="62.2" cy="18.2" r="0.8" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 94">
+  <!-- Lúd: fehér, hosszú nyakkal, narancssárga csőrrel. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M26 62 C 16 56, 8 54, 2 58 C 10 62, 16 64, 22 68 Z" fill="#f2efe2"/>
+  </g>
+
+  <!-- Két láb. -->
+  <g stroke="#e9a93c" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M54 76 L 54 92"/>
+    <path d="M72 76 L 72 92"/>
+  </g>
+  <g stroke="#d98f2a" stroke-width="3.4" stroke-linecap="round" fill="none">
+    <path d="M48 93 L 60 93"/>
+    <path d="M66 93 L 78 93"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="56" cy="58" rx="34" ry="20" fill="#f7f5ea"/>
+  <ellipse cx="58" cy="66" rx="26" ry="10" fill="#e6e1cd" opacity="0.9"/>
+
+  <!-- Szárny. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <ellipse cx="52" cy="56" rx="22" ry="12" fill="#efece0"/>
+    <path d="M38 54 C 46 50, 60 50, 70 54" fill="none" stroke="#d9d2ba" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Nyak: hosszú, felfelé ívelő. -->
+  <path d="M76 50 C 84 40, 88 26, 96 16 L 108 24 C 100 32, 96 44, 92 58 Z" fill="#f7f5ea"/>
+  <!-- Fej és csőr. -->
+  <ellipse cx="102" cy="18" rx="13" ry="11" fill="#f7f5ea"/>
+  <path d="M112 14 L 126 18 L 112 24 Z" fill="#e9a93c"/>
+  <path d="M112 13 C 114 10, 117 10, 118 13 Z" fill="#d98f2a"/>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="103" cy="14" r="3" fill="#2b2b3a"/>
+  <circle cx="102" cy="13" r="0.85" fill="#ffffff"/>
+</svg>

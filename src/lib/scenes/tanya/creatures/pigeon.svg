@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 57">
+  <!-- Galamb: kékesszürke udvari galamb. -->
+  <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
+    <path d="M18 34 C 10 32, 4 34, 1 38 C 8 40, 14 40, 20 38 Z" fill="#6f8296"/>
+  </g>
+
+  <!-- Két vékony láb. -->
+  <g stroke="#c9748a" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <path d="M34 46 L 34 56"/>
+    <path d="M44 46 L 44 56"/>
+  </g>
+  <g stroke="#b05f74" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <path d="M31 56 L 37 56"/>
+    <path d="M41 56 L 47 56"/>
+  </g>
+
+  <!-- Test. -->
+  <ellipse cx="38" cy="36" rx="20" ry="13" fill="#8fa3b8"/>
+  <ellipse cx="40" cy="40" rx="14" ry="7" fill="#b9c8d6" opacity="0.85"/>
+
+  <!-- Szárny. -->
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 100% 20%">
+    <ellipse cx="36" cy="34" rx="14" ry="9" fill="#77899d"/>
+    <path d="M26 33 C 32 30, 42 30, 48 33" fill="none" stroke="#5f7185" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Nyak és fej. -->
+  <path d="M52 30 C 56 24, 58 20, 62 18 L 66 28 C 62 30, 58 34, 56 38 Z" fill="#7f97ad"/>
+  <circle cx="62" cy="18" r="10" fill="#7f97ad"/>
+  <path d="M70 16 L 74 19 L 70 22 Z" fill="#6b7a88"/>
+  <circle cx="62" cy="21" r="2.6" fill="#7fa88a"/>
+
+  <!-- Szignatúra-szem. -->
+  <circle cx="65" cy="14" r="2.6" fill="#2b2b3a"/>
+  <circle cx="64.2" cy="13.2" r="0.75" fill="#ffffff"/>
+</svg>
