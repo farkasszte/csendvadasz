@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 84">
-  <!-- Fark: legyezős, repülés közben. -->
+  <!-- Farok: egyenes, keskeny ék, hogy ne olvadjon össze a szárnyakkal. -->
   <g class="part-tail" style="transform-box: fill-box; transform-origin: 100% 50%">
-    <path d="M34 44 C 22 44, 10 48, 2 54 C 12 58, 24 54, 36 50 Z" fill="#7a5a3d"/>
-    <path d="M34 40 C 24 38, 14 38, 6 40 C 16 46, 26 46, 36 44 Z" fill="#8a6a4f"/>
+    <path d="M37 43 L 37 52 L 5 56 L 5 47 Z" fill="#7a5a3d"/>
   </g>
   <!-- Távoli szárny: lefelé csap. -->
   <g class="part-wings" style="transform-box: fill-box; transform-origin: 70% 10%">
@@ -11,10 +10,10 @@
   <!-- Test. -->
   <ellipse cx="46" cy="42" rx="20" ry="12" fill="#a87a34"/>
   <ellipse cx="52" cy="46" rx="12" ry="7" fill="#f4f1de"/>
-  <!-- Közeli szárny: felfelé csap, evezőtollakkal. -->
+  <!-- Közeli szárny: egyetlen forma, világos belső csíkkal. -->
   <g class="part-wings" style="transform-box: fill-box; transform-origin: 60% 90%">
-    <path d="M46 34 C 44 22, 38 10, 28 2 C 34 14, 38 26, 40 36 Z" fill="#8a6428"/>
-    <path d="M52 34 C 54 20, 54 10, 50 2 C 52 14, 52 26, 48 36 Z" fill="#a87a34"/>
+    <path d="M46 34 C 43 22, 37 10, 27 2 C 33 14, 38 26, 41 36 Z" fill="#8a6428"/>
+    <ellipse cx="38" cy="20" rx="2.6" ry="8" transform="rotate(-26 38 20)" fill="#c99b4a" opacity="0.85"/>
   </g>
   <!-- Fej. -->
   <circle cx="62" cy="34" r="10" fill="#a87a34"/>
