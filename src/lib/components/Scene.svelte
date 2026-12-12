@@ -15,6 +15,7 @@
   import type { SceneArt } from "#lib/scenes/art.svelte.ts";
   import type { CreatureInstance } from "#lib/session/session.svelte.ts";
   import { welcomeFor } from "#lib/scenes/welcome.ts";
+  import { settings } from "#lib/settings/settings.svelte.ts";
   import Creature from "./Creature.svelte";
 
   let {
@@ -61,6 +62,14 @@
   const welcome = $derived(
     welcomeFor(scene.welcomes, creatures, newestId, fleeing),
   );
+
+  /**
+   * A Scene that follows the season has a second backdrop for the southern
+   * hemisphere, where December is summer (`winter/ambient/backdrop-south`).
+   */
+  const south = $derived(
+    settings.hemisphere === "south" && "backdrop-south" in art.ambientArt,
+  );
 </script>
 
 <div
@@ -70,6 +79,7 @@
   data-frozen={frozen}
   data-scares={scares}
   data-welcome={welcome}
+  data-hemisphere={south ? "south" : undefined}
 >
   <!--
     The whole landscape in one piece of artwork. It sits inside the container
@@ -78,7 +88,7 @@
   -->
   <div class="backdrop absolute inset-y-0">
     <!-- eslint-disable-next-line svelte/no-at-html-tags -->
-    {@html art.ambientArt.backdrop}
+    {@html south ? art.ambientArt["backdrop-south"] : art.ambientArt.backdrop}
   </div>
 
   {#if scene.Ambient}

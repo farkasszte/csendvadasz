@@ -40,6 +40,11 @@ export type LoudResponse = "flee" | "pause";
  * elszökik).
  */
 export type CounterMode = "arrived" | "present";
+/**
+ * Melyik félgömbön van az osztály, az egyetlen évszakkövető jelenethez: a
+ * Snowdrift északon havas alkony, délen napsütéses nyár, napszemüveggel.
+ */
+export type Hemisphere = "north" | "south";
 
 export const COUNTER_MODES: CounterMode[] = ["arrived", "present"];
 
@@ -91,6 +96,8 @@ interface StoredSettings {
   showCounter: boolean;
   /** A számláló mit számol: a megérkezetteket vagy a most itt lévőket. */
   counterMode: CounterMode;
+  /** Északi vagy déli félteke (a téli jelenet délen nyarat mutat). */
+  hemisphere: Hemisphere;
   /** A munkajelleg-kártyákra mentett cél és ritmus. */
   workTypes: Record<WorkType, WorkTypeSetting>;
 }
@@ -107,6 +114,7 @@ const DEFAULTS: StoredSettings = {
   showMeter: false,
   showCounter: false,
   counterMode: "arrived",
+  hemisphere: "north",
   workTypes: DEFAULT_WORK_TYPES,
 };
 
@@ -318,6 +326,15 @@ class Settings {
 
   set loudResponse(value: LoudResponse) {
     this.#stored = { ...this.#stored, loudResponse: value };
+    this.#save();
+  }
+
+  get hemisphere() {
+    return this.#stored.hemisphere;
+  }
+
+  set hemisphere(value: Hemisphere) {
+    this.#stored = { ...this.#stored, hemisphere: value };
     this.#save();
   }
 

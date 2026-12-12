@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -17 117 147.5">
+<ellipse cx="56" cy="126" rx="30" ry="4.5" fill="#2b2b3a" opacity=".22"/>
+<g class="part-arms" style="transform-box:fill-box;transform-origin:100% 100%">
+<path d="M31.2 86L12.2 75L9.8 79L28.8 90Z" fill="#5a4434"/><circle cx="30" cy="88" r="2.3" fill="#5a4434"/><circle cx="11" cy="77" r="2.3" fill="#5a4434"/><circle cx="8.4" cy="75.5" r="7.5" fill="#ef476f"/>
+</g>
+<g class="part-arms" style="transform-box:fill-box;transform-origin:0% 100%">
+<path d="M83.2 91.9L102.2 79.9L99.8 76.1L80.8 88.1Z" fill="#5a4434"/><circle cx="82" cy="90" r="2.3" fill="#5a4434"/><circle cx="101" cy="78" r="2.3" fill="#5a4434"/><path d="M107 80.2L110 52.2L106 51.8L103 79.8Z" fill="#b9875a"/><circle cx="105" cy="80" r="2" fill="#b9875a"/><circle cx="108" cy="52" r="2" fill="#b9875a"/><ellipse cx="108.6" cy="43" rx="7" ry="9.5" fill="#b9875a"/><circle cx="104" cy="76" r="7.5" fill="#ef476f"/>
+</g>
+<circle cx="56" cy="93" r="32" fill="#ffffff"/>
+<path d="M42.5 64Q56 68 69.5 64A32 32 0 0 1 85.2 106Q56 110 26.8 106A32 32 0 0 1 42.5 64Z" fill="#f4f1de"/>
+<path d="M24.1 90Q56 94 87.9 90A32 32 0 0 1 84.3 108Q56 112 27.7 108A32 32 0 0 1 24.1 90Z" fill="#5f6b7d"/>
+<path d="M52.5 73.1L46.1 81.5L51.1 85.3L57.5 76.9Z" fill="#ef476f"/><circle cx="55" cy="75" r="3.2" fill="#ef476f"/><circle cx="48.6" cy="83.4" r="3.2" fill="#ef476f"/><path d="M54.5 76.9L60.9 85.3L65.9 81.5L59.5 73.1Z" fill="#ef476f"/><circle cx="57" cy="75" r="3.2" fill="#ef476f"/><circle cx="63.4" cy="83.4" r="3.2" fill="#ef476f"/>
+<path d="M39.5 60.6C48 65.6 64 65.6 72.5 60.6C77 58.6 80.6 66.4 75.4 70.8C65 77.6 47 77.6 36.6 70.8C31.4 66.4 35 58.6 39.5 60.6Z" fill="#ef476f"/>
+<circle cx="56" cy="74.6" r="4.3" fill="#ef476f"/><circle cx="56" cy="74.6" r="4.3" fill="#2b2b3a" opacity=".16"/>
+<circle cx="56" cy="44" r="24" fill="#ffffff"/><circle cx="46" cy="43" r="4.4" fill="#2b2b3a"/><circle cx="44.7" cy="41.6" r="1.3" fill="#ffffff"/><circle cx="66" cy="43" r="4.4" fill="#2b2b3a"/><circle cx="64.7" cy="41.6" r="1.3" fill="#ffffff"/><ellipse cx="40" cy="52.5" rx="4.4" ry="2.8" fill="#ff7a8a" opacity=".55"/><ellipse cx="72" cy="52.5" rx="4.4" ry="2.8" fill="#ff7a8a" opacity=".55"/><path d="M50 57.4Q56 63.4 62 57.4Q56 66 50 57.4Z" fill="#2b2b3a"/><g class="wear-shades" display="none"><rect x="38.8" y="37.4" width="14.4" height="11" rx="4.4" fill="#2b2b3a"/><path d="M41.6 42L44.8 39.4L46.6 39.4L43.4 42Z" fill="#ffffff" opacity=".55"/><rect x="58.8" y="37.4" width="14.4" height="11" rx="4.4" fill="#2b2b3a"/><path d="M61.6 42L64.8 39.4L66.6 39.4L63.4 42Z" fill="#ffffff" opacity=".55"/><rect x="52" y="39.2" width="8" height="2.6" fill="#2b2b3a"/></g><path d="M52 50A4 4 0 0 1 59.4 47.9Q62.6 51.6 63.6 54.2Q63.9 55.5 62.6 55.5Q57 55.2 53.6 53.2Q52.2 52 52 50Z" fill="#ff9f5a"/>
+<g transform="translate(-10 -9)"><circle cx="47" cy="16" r="14" fill="#ffffff"/><circle cx="85" cy="16" r="14" fill="#ffffff"/><circle cx="66" cy="9" r="16" fill="#ffffff"/><path d="M43 18L89 18L89.4 43C77 38.4 55 38.4 42.6 43Z" fill="#ffffff"/><path d="M55 12Q53 22 56 33L58.4 32.6Q56.6 22 57.6 12.6Z" fill="#2b2b3a" opacity=".12"/><path d="M77 12Q79 22 76 33L73.6 32.6Q75.4 22 74.4 12.6Z" fill="#2b2b3a" opacity=".12"/><path d="M42.7 34.6C55 30 77 30 89.3 34.6L89.4 43C77 38.4 55 38.4 42.6 43Z" fill="#ef476f"/></g>
+</svg>

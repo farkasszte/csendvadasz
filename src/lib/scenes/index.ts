@@ -31,6 +31,11 @@ import JungleAmbient from "./jungle/AmbientLife.svelte";
 import jungleIcon from "./jungle/icon.svg";
 import { JUNGLE_NOTE } from "./jungle/note";
 import { JUNGLE_ROSTER } from "./jungle/roster";
+import WinterAmbient from "./winter/AmbientLife.svelte";
+import { drawSnowperson, everyone } from "./winter/arrivals";
+import winterIcon from "./winter/icon.svg";
+import { WINTER_NOTE } from "./winter/note";
+import { WINTER_ROSTER } from "./winter/roster";
 import type { DepartureStyle } from "./motion";
 import MythicalAmbient from "./mythical/AmbientLife.svelte";
 import mythicalIcon from "./mythical/icon.svg";
@@ -264,6 +269,20 @@ export const SCENES: Record<SceneId, SceneDef> = {
     whilePaused: "listen",
     note: TANYA_NOTE,
     isNew: true,
+  },
+  winter: {
+    id: "winter",
+    icon: winterIcon,
+    roster: WINTER_ROSTER,
+    Ambient: WinterAmbient,
+    depthFade: false,
+    departure: "run",
+    // A hóemberek már a terem felé állnak, ezért csak megállnak.
+    whilePaused: "listen",
+    note: WINTER_NOTE,
+    isNew: true,
+    // A teljes készlet felé terel, hogy a figura-választék összeálljon (fullSet.ts).
+    arrivals: { available: everyone, draw: drawSnowperson },
   },
   halloween: {
     id: "halloween",

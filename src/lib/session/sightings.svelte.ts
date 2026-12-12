@@ -37,6 +37,11 @@ class Sightings {
     this.#counts = load();
   }
 
+  /** How many different Creatures the Class on screen has collected. */
+  get collected(): number {
+    return Object.keys(this.#counts).length;
+  }
+
   count(sceneId: string, slug: string): number {
     return this.#counts[key(sceneId, slug)] ?? 0;
   }

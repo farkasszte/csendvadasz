@@ -4,8 +4,10 @@
    * row of buttons, now that there are too many Scenes to take in at a
    * glance; it opens the same list as the menu in the bottom right.
    *
-   * Tagged "New" while the list has a new Scene in it that the teacher has
-   * not seen yet (`newScenes.svelte.ts`).
+   * Tagged while the list has a new Scene in it that the teacher has not
+   * seen yet (`newScenes.svelte.ts`): "Limited time" if one of them is a
+   * Limited-time Scene, since that is the one that will not wait, and "New"
+   * otherwise.
    */
 
   import type { App } from "#lib/app.svelte.ts";
@@ -20,7 +22,9 @@
 
   let open = $state(false);
   let container: HTMLElement;
-  let flagged = $derived(newScenes.unseen(today.day).length > 0);
+  let unseen = $derived(newScenes.unseen(today.day));
+  let flagged = $derived(unseen.length > 0);
+  let flag: UiKey = "scene.new";
 
   /**
    * The start card sits mid-screen, so the list opens whichever way has
@@ -68,7 +72,9 @@
     aria-controls="start-scene-menu"
     aria-label="{t('scene.change')}: {t(
       `scene.${app.scene.id}.name` as UiKey,
-    )}{flagged ? ` (${t('scene.newScenes')})` : ''}"
+    )}{flagged
+      ? ` (${t(flag === 'scene.new' ? 'scene.newScenes' : flag)})`
+      : ''}"
     onclick={toggle}
   >
     <span
@@ -102,10 +108,10 @@
     </svg>
     {#if flagged && !open}
       <span
-        class="pointer-events-none absolute -top-2 -right-2 rounded-full bg-orange-500 px-1.5 py-px text-[0.65rem] font-semibold tracking-wide text-white uppercase shadow ring-2 ring-white"
+        class="pointer-events-none absolute -top-2 -right-2 rounded-full bg-orange-500 px-1.5 py-px text-[0.65rem] font-semibold tracking-wide whitespace-nowrap text-white uppercase shadow ring-2 ring-white"
         aria-hidden="true"
       >
-        {t("scene.new")}
+        {t(flag)}
       </span>
     {/if}
   </button>

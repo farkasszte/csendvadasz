@@ -20,6 +20,9 @@
     );
     return artUrls[key];
   }
+
+  /** How a Creature file keeps its sunglasses off (`winter/scene.css`). */
+  const HIDDEN_SHADES = 'class="wear-shades" display="none"';
 </script>
 
 <script lang="ts">
@@ -32,6 +35,7 @@
   import type { App } from "#lib/app.svelte.ts";
   import { isAvailable, SCENES } from "#lib/scenes/index.ts";
   import { ensureSceneArt, sceneArt } from "#lib/scenes/art.svelte.ts";
+  import { settings } from "#lib/settings/settings.svelte.ts";
   import { today } from "#lib/today.svelte.ts";
   import type { RarityTier, SceneId } from "#lib/scenes/types.ts";
   import { TIER_WEIGHTS } from "#lib/session/roll.ts";
@@ -57,6 +61,16 @@
   $effect(() => {
     void ensureSceneArt(sceneId);
   });
+
+  /**
+   * A déli féltekén a téli jelenet nyarat mutat, napszemüveggel — ilyenkor a
+   * kártyák is napszemüveget kapnak.
+   */
+  const shades = $derived(
+    settings.hemisphere === "south" &&
+      !!art &&
+      "backdrop-south" in art.ambientArt,
+  );
 
   const TIERS: RarityTier[] = ["common", "uncommon", "rare"];
 
@@ -235,14 +249,23 @@
                       ? 'border-amber-300 bg-amber-50'
                       : 'border-slate-200'}"
                   >
+                    <!-- Snowpeople are white, and would be lost on a white card. -->
                     <div
-                      class="flex h-12 w-full items-center justify-center"
-                      class:unseen={count === 0}
+                      class="flex h-12 w-full items-center justify-center {sceneId ===
+                      'winter'
+                        ? 'rounded-md bg-slate-200 p-0.5'
+                        : ''}"
                     >
                       <img
+                        class:unseen={count === 0}
                         src={artUrl(
-                          `${sceneId}/${def.slug}`,
-                          art?.creatureArt[def.slug] ?? "",
+                          `${sceneId}/${def.slug}${shades ? "/shades" : ""}`,
+                          shades
+                            ? (art?.creatureArt[def.slug] ?? "").replace(
+                                HIDDEN_SHADES,
+                                'class="wear-shades"',
+                              )
+                            : (art?.creatureArt[def.slug] ?? ""),
                         )}
                         alt=""
                         draggable="false"

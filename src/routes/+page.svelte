@@ -17,6 +17,7 @@
   import SettingsPanel from "#lib/components/SettingsPanel.svelte";
   import Timer from "#lib/components/Timer.svelte";
   import BrandChip from "#lib/components/BrandChip.svelte";
+  import HemisphereToggle from "#lib/components/HemisphereToggle.svelte";
   import LanguagePicker from "#lib/components/LanguagePicker.svelte";
   import PageMeta from "#lib/components/PageMeta.svelte";
   import InfoDrawer, { FAQ_IDS } from "#lib/components/InfoDrawer.svelte";
@@ -24,6 +25,7 @@
   import PausedPill from "#lib/components/PausedPill.svelte";
   import { drawFramesFrom } from "#lib/frames.ts";
   import { current, t, tIn } from "#lib/i18n/index.svelte.ts";
+  import { today } from "#lib/today.svelte.ts";
   import {
     copyStyles,
     documentPictureInPicture,
@@ -79,6 +81,8 @@
   let infoOpen = $state(false);
   let classesOpen = $state(false);
   let classMenuOpen = $state(false);
+  /** Asking before taking a restore back (`classes.undoRestore`). */
+  let confirmingUndo = $state(false);
   let sceneMenuOpen = $state(false);
   let fullScreen = $state(false);
   let controlsVisible = $state(true);
@@ -121,6 +125,14 @@
    */
   const topBarVisible = $derived(
     controlsVisible || !app.listening || classMenuOpen || sceneMenuOpen,
+  );
+
+  /**
+   * A panel or dialog is up over the Scene. The corner buttons beneath it
+   * are out of reach until it closes, for the keyboard as well as the mouse.
+   */
+  const modalOpen = $derived(
+    settingsOpen || collectionOpen || classesOpen || infoOpen || app.blocked,
   );
 
   /**
@@ -225,7 +237,10 @@
      or touch events of its own, and must not let the controls fade. -->
 <svelte:window
   onmousemove={wake}
-  onkeydown={wake}
+  onkeydown={(event) => {
+    if (event.key === "Escape") confirmingUndo = false;
+    wake();
+  }}
   ontouchstart={wake}
   onpointerdown={wake}
   onpointermove={wake}
@@ -366,6 +381,57 @@
           bind:open={classMenuOpen}
           onedit={() => (classesOpen = true)}
         />
+        {#if classes.canUndoRestore(today.now)}
+          <!-- For a little while after restoring a backup: take it back. -->
+          <div class="relative shrink-0">
+            <button
+              class="flex h-11 shrink-0 items-center gap-2 rounded-full bg-white/95 px-4 text-sm font-medium text-slate-700 shadow-lg hover:bg-white"
+              class:bg-slate-100={confirmingUndo}
+              title={t("backup.undoHint")}
+              aria-expanded={confirmingUndo}
+              onclick={() => (confirmingUndo = !confirmingUndo)}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="size-4 shrink-0"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11" />
+              </svg>
+              <span class="max-sm:sr-only">{t("backup.undo")}</span>
+            </button>
+            {#if confirmingUndo}
+              <!-- Undoing throws away whatever came after the restore, so it
+                 asks first, as Reset does. -->
+              <div
+                class="absolute top-full left-0 z-10 mt-2 flex w-72 max-w-[calc(100vw-2rem)] flex-wrap items-center gap-2 rounded-2xl bg-white/95 px-4 py-3 shadow-lg"
+                role="alertdialog"
+                aria-label={t("backup.undo")}
+              >
+                <span class="w-full text-sm text-slate-700">
+                  {t("backup.undoQuestion")}
+                </span>
+                <button
+                  class="rounded-full bg-rose-600 px-4 py-2 text-sm font-medium text-white"
+                  onclick={() => classes.undoRestore() && location.reload()}
+                >
+                  {t("backup.undoYes")}
+                </button>
+                <button
+                  class="rounded-full border border-slate-300 px-4 py-2 text-sm hover:bg-slate-50"
+                  onclick={() => (confirmingUndo = false)}
+                >
+                  {t("common.cancel")}
+                </button>
+              </div>
+            {/if}
+          </div>
+        {/if}
       </div>
       <div class="pointer-events-auto flex shrink-0 gap-2">
         <!-- Only once listening: neither the Timer nor a Note is shown over
@@ -570,17 +636,27 @@
         visible={controlsVisible || settingsOpen || collectionOpen}
         onopensettings={() => (settingsOpen = true)}
       />
+    {/if}
 
-      <!-- Bottom right: which Scene is on screen, and every animal the class
-         has spotted. Mirrors the help button, and like it sits above the
-         control bar on a phone. -->
-      <div
-        class="safe-edges pointer-events-none absolute right-0 bottom-0 z-40 p-4 transition-opacity duration-300 max-sm:bottom-16"
-        class:opacity-0={!topBarVisible}
-        aria-hidden={!topBarVisible}
-        inert={!topBarVisible}
-      >
-        <div class="pointer-events-auto flex gap-2">
+    <!-- Bottom right: the hemisphere switch, for a Scene that has a southern
+       look, and during a Session which Scene is on screen and every animal
+       the class has spotted. Mirrors the help button, and like it sits
+       above the control bar on a phone. -->
+    <div
+      class="safe-edges pointer-events-none absolute right-0 bottom-0 z-40 p-4 transition-opacity duration-300 {app.listening
+        ? 'max-sm:bottom-16'
+        : ''}"
+      class:opacity-0={!topBarVisible}
+      aria-hidden={!topBarVisible || modalOpen}
+      inert={!topBarVisible || modalOpen}
+    >
+      <div class="pointer-events-auto flex gap-2">
+        <!-- Not on the start card: it is a dialog, and the Scene behind it
+             is not yet the teacher's to change. -->
+        {#if app.listening && "backdrop-south" in (sceneArt(app.scene.id)?.ambientArt ?? {})}
+          <HemisphereToggle />
+        {/if}
+        {#if app.listening}
           <ScenePicker {app} bind:open={sceneMenuOpen} />
           <button
             class="grid size-11 place-items-center rounded-full bg-white/95 text-slate-700 shadow-lg hover:bg-white"
@@ -603,9 +679,9 @@
               />
             </svg>
           </button>
-        </div>
+        {/if}
       </div>
-    {/if}
+    </div>
 
     {#if floatError}
       <p

@@ -26,16 +26,22 @@
 </script>
 
 <div
-  class="w-64 max-w-full space-y-1.5 rounded-2xl bg-white/95 px-3 py-2 shadow-lg"
+  class="w-72 max-w-full space-y-1.5 rounded-2xl bg-white/95 px-3 py-2 shadow-lg"
   role="group"
   aria-label={t("settings.meter")}
 >
-  <div class="flex items-center justify-between gap-2 text-xs">
-    <span class="font-semibold tracking-wide text-slate-500 uppercase">
+  <!-- The status wraps onto its own line, and then onto more lines, rather
+       than being cut off: some Scenes and languages have long ones. -->
+  <div
+    class="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-xs"
+  >
+    <span
+      class="font-semibold tracking-wide whitespace-nowrap text-slate-500 uppercase"
+    >
       {t("settings.meter")}
     </span>
     <span
-      class="flex items-center gap-1.5 truncate font-medium {tooLoud
+      class="flex min-w-0 items-center gap-1.5 font-medium {tooLoud
         ? 'text-rose-800'
         : 'text-emerald-800'}"
     >
@@ -45,7 +51,7 @@
           : 'bg-emerald-500'}"
         aria-hidden="true"
       ></span>
-      <span class="truncate">
+      <span>
         {tooLoud
           ? tIn(sceneId, "meter.paused")
           : tIn(sceneId, "meter.arriving")}

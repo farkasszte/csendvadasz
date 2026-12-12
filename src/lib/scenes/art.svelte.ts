@@ -95,6 +95,12 @@ const loaders: Record<SceneId, () => Promise<SceneArt>> = {
       listeningArt: art.LISTENING_ART,
       ambientArt: art.AMBIENT_ART,
     })),
+  winter: () =>
+    import("./winter/artwork").then((art) => ({
+      creatureArt: art.CREATURE_ART,
+      listeningArt: art.LISTENING_ART,
+      ambientArt: art.AMBIENT_ART,
+    })),
 };
 
 /** A már letöltött rajzok; reaktív, hogy a Jelenet a maga idejében rajzoljon. */

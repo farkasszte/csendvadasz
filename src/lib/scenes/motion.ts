@@ -44,6 +44,16 @@ export type MotionStyle =
   | "waft"
   /** Space: steady passes across the sky, like a spacecraft in orbit. */
   | "orbit"
+  /** Snowdrift fliers: a slow, upright wander kept to the top of the sky. */
+  | "aloft"
+  /** The same top of the sky, a little quicker and banking as it turns. */
+  | "swoop"
+  /** Snowdrift: `graze`, kept to the open snow in front of the square. */
+  | "stroll"
+  /** Snowdrift: `trot`, kept to the same open snow. */
+  | "bustle"
+  /** Snowdrift: `hop`, kept to the same open snow. */
+  | "bounce"
   /** Space: long, fast, straight runs with no rests, like a meteor. */
   | "streak"
   /** Space: a slow, unhurried drift that stops for long spells. */
@@ -159,6 +169,14 @@ export const SAND_BOTTOM = 0.98;
 
 /** The open plain in the savanna backdrop, as fractions of Scene height. */
 const PLAIN = { top: 0.62, bottom: 0.97 };
+
+/**
+ * The open snow at the front of Snowdrift, as fractions of Scene
+ * height. It starts below the feet of the cabin and the lampposts (0.665 and
+ * 0.672), so a snowperson is always in front of them and on the ground, and
+ * never on the pond.
+ */
+const SQUARE = { top: 0.71, bottom: 0.97 };
 
 const WATER: Region = { xMin: 0.06, xMax: 0.94, yMin: 0.1, yMax: 0.78 };
 
@@ -403,6 +421,74 @@ export const MOTION_PROFILES: Record<MotionStyle, MotionProfile> = {
     tilts: true,
     ground: false,
     band: PLAIN,
+  },
+  aloft: {
+    region: { xMin: 0.06, xMax: 0.94, yMin: 0.05, yMax: 0.26 },
+    speed: 0.014,
+    agility: 0.5,
+    reachX: 1,
+    reachY: 0.1,
+    restChance: 0.15,
+    rest: [1.5, 4],
+    pulse: 0,
+    flips: false,
+    tilts: false,
+    ground: false,
+  },
+  stroll: {
+    region: { xMin: 0.04, xMax: 0.96, yMin: 0, yMax: 1 },
+    speed: 0.012,
+    agility: 2,
+    reachX: 0.4,
+    reachY: 0,
+    restChance: 0.75,
+    rest: [4, 12],
+    pulse: 0,
+    flips: true,
+    tilts: false,
+    ground: true,
+    band: SQUARE,
+  },
+  bustle: {
+    region: { xMin: 0.04, xMax: 0.96, yMin: 0, yMax: 1 },
+    speed: 0.025,
+    agility: 3,
+    reachX: 0.6,
+    reachY: 0,
+    restChance: 0.5,
+    rest: [1.5, 5],
+    pulse: 0,
+    flips: true,
+    tilts: false,
+    ground: true,
+    band: SQUARE,
+  },
+  bounce: {
+    region: { xMin: 0.04, xMax: 0.96, yMin: 0, yMax: 1 },
+    speed: 0.05,
+    agility: 8,
+    reachX: 0.12,
+    reachY: 0,
+    restChance: 0.9,
+    rest: [1.5, 6],
+    pulse: 0,
+    flips: true,
+    tilts: false,
+    ground: true,
+    band: SQUARE,
+  },
+  swoop: {
+    region: { xMin: 0.06, xMax: 0.94, yMin: 0.05, yMax: 0.26 },
+    speed: 0.024,
+    agility: 0.6,
+    reachX: 1,
+    reachY: 0.3,
+    restChance: 0,
+    rest: [0, 0],
+    pulse: 0,
+    flips: false,
+    tilts: true,
+    ground: false,
   },
   orbit: {
     region: SKY,

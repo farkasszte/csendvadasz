@@ -12,6 +12,8 @@
 
   import { t } from "#lib/i18n/index.svelte.ts";
   import type { App } from "#lib/app.svelte.ts";
+  import { backupReminder } from "#lib/classes/backupReminder.svelte.ts";
+  import { today } from "#lib/today.svelte.ts";
 
   let {
     app,
@@ -126,10 +128,21 @@
       {/if}
 
       <button
-        class="rounded-full border border-slate-300 px-3 py-2 text-sm hover:bg-slate-50 sm:px-4"
+        class="relative rounded-full border border-slate-300 px-3 py-2 text-sm hover:bg-slate-50 sm:px-4"
+        title={backupReminder.due(today.day)
+          ? t("backup.reminderFlag")
+          : undefined}
         onclick={onopensettings}
       >
         {t("controls.settings")}
+        {#if backupReminder.due(today.day)}
+          <!-- Before the December break: a backup is waiting in Settings. -->
+          <span
+            class="absolute -top-0.5 -right-0.5 size-3 rounded-full bg-amber-500 ring-2 ring-white"
+            aria-hidden="true"
+          ></span>
+          <span class="sr-only">{t("backup.reminderFlag")}</span>
+        {/if}
       </button>
     </div>
   </div>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 130.5">
+<ellipse cx="56" cy="126" rx="30" ry="4.5" fill="#2b2b3a" opacity=".22"/>
+<g class="part-arms" style="transform-box:fill-box;transform-origin:100% 100%">
+<path d="M31.2 86L12.2 75L9.8 79L28.8 90Z" fill="#5a4434"/><circle cx="30" cy="88" r="2.3" fill="#5a4434"/><circle cx="11" cy="77" r="2.3" fill="#5a4434"/><circle cx="8.4" cy="75.5" r="7.5" fill="#2e8b57"/>
+</g>
+<g class="part-arms" style="transform-box:fill-box;transform-origin:0% 100%">
+<path d="M83.2 90L102.2 79L99.8 75L80.8 86Z" fill="#5a4434"/><circle cx="82" cy="88" r="2.3" fill="#5a4434"/><circle cx="101" cy="77" r="2.3" fill="#5a4434"/><circle cx="103.6" cy="75.5" r="7.5" fill="#2e8b57"/>
+</g>
+<circle cx="56" cy="93" r="32" fill="#ffffff"/>
+<path d="M42.5 64Q56 68 69.5 64A32 32 0 0 1 85.2 106Q56 110 26.8 106A32 32 0 0 1 42.5 64Z" fill="#3fae6d"/>
+<path d="M24.6 99Q56 103 87.4 99A32 32 0 0 1 85.2 106Q56 110 26.8 106A32 32 0 0 1 24.6 99Z" fill="#2e8b57"/>
+<ellipse cx="56" cy="88" rx="14" ry="11.5" fill="#c8ecd0"/>
+<g transform="translate(-10 -17)"><circle cx="48" cy="30" r="12" fill="#3fae6d"/><circle cx="84" cy="30" r="12" fill="#3fae6d"/><circle cx="66" cy="58" r="31" fill="#3fae6d"/><circle cx="48" cy="29" r="7.6" fill="#ffffff"/><circle cx="84" cy="29" r="7.6" fill="#ffffff"/><circle cx="49" cy="30" r="3.4" fill="#2b2b3a"/><circle cx="85" cy="30" r="3.4" fill="#2b2b3a"/><circle cx="66" cy="61" r="23" fill="#ffffff"/><circle cx="56" cy="60" r="4.4" fill="#2b2b3a"/><circle cx="54.7" cy="58.6" r="1.3" fill="#ffffff"/><circle cx="76" cy="60" r="4.4" fill="#2b2b3a"/><circle cx="74.7" cy="58.6" r="1.3" fill="#ffffff"/><ellipse cx="50" cy="69.5" rx="4.4" ry="2.8" fill="#ff7a8a" opacity=".55"/><ellipse cx="82" cy="69.5" rx="4.4" ry="2.8" fill="#ff7a8a" opacity=".55"/><path d="M60 74.4Q66 80.4 72 74.4Q66 83 60 74.4Z" fill="#2b2b3a"/><g class="wear-shades" display="none"><rect x="48.8" y="54.4" width="14.4" height="11" rx="4.4" fill="#2b2b3a"/><path d="M51.6 59L54.8 56.4L56.6 56.4L53.4 59Z" fill="#ffffff" opacity=".55"/><rect x="68.8" y="54.4" width="14.4" height="11" rx="4.4" fill="#2b2b3a"/><path d="M71.6 59L74.8 56.4L76.6 56.4L73.4 59Z" fill="#ffffff" opacity=".55"/><rect x="62" y="56.2" width="8" height="2.6" fill="#2b2b3a"/></g><path d="M62 67A4 4 0 0 1 69.4 64.9Q72.6 68.6 73.6 71.2Q73.9 72.5 72.6 72.5Q67 72.2 63.6 70.2Q62.2 69 62 67Z" fill="#ff9f5a"/></g>
+</svg>

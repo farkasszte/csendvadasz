@@ -1,0 +1,192 @@
+/* Snowdrift's own styles: its Ambient Life, its page colour, its
+   Too Loud flurry and its southern look. Its Creatures use the shared part
+   classes at their usual pace. Every class here is prefixed `winter-`,
+   except `.wear-shades`, which the Creature files carry. */
+
+/* --- Ambient Life -------------------------------------------------------- */
+
+/* Each sheet of snow is one tile of flakes, repeated, sliding down and a
+   little sideways, and starting again seamlessly a tile later. */
+@keyframes winter-snow {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: calc(6 * var(--wu)) var(--winter-tile);
+  }
+}
+
+.winter-snow {
+  inset: 0;
+  background-repeat: repeat;
+  animation: winter-snow linear infinite;
+}
+
+.winter-snow-far {
+  --winter-tile: calc(24 * var(--wu));
+  /* One flake per tile from each layer, scattered by where it sits. */
+  background-image:
+    radial-gradient(
+      circle at 18% 22%,
+      rgb(255 255 255 / 0.8) 0 calc(0.22 * var(--wu)),
+      transparent calc(0.26 * var(--wu))
+    ),
+    radial-gradient(
+      circle at 62% 8%,
+      rgb(255 255 255 / 0.7) 0 calc(0.18 * var(--wu)),
+      transparent calc(0.22 * var(--wu))
+    ),
+    radial-gradient(
+      circle at 84% 58%,
+      rgb(255 255 255 / 0.75) 0 calc(0.2 * var(--wu)),
+      transparent calc(0.24 * var(--wu))
+    ),
+    radial-gradient(
+      circle at 38% 74%,
+      rgb(255 255 255 / 0.7) 0 calc(0.18 * var(--wu)),
+      transparent calc(0.22 * var(--wu))
+    );
+  background-size: var(--winter-tile) var(--winter-tile);
+  animation-duration: 26s;
+}
+
+.winter-snow-near {
+  --winter-tile: calc(40 * var(--wu));
+  background-image:
+    radial-gradient(
+      circle at 12% 64%,
+      rgb(255 255 255 / 0.9) 0 calc(0.36 * var(--wu)),
+      transparent calc(0.42 * var(--wu))
+    ),
+    radial-gradient(
+      circle at 48% 18%,
+      rgb(255 255 255 / 0.85) 0 calc(0.42 * var(--wu)),
+      transparent calc(0.48 * var(--wu))
+    ),
+    radial-gradient(
+      circle at 78% 82%,
+      rgb(255 255 255 / 0.9) 0 calc(0.34 * var(--wu)),
+      transparent calc(0.4 * var(--wu))
+    );
+  background-size: var(--winter-tile) var(--winter-tile);
+  animation-duration: 19s;
+}
+
+/* The southern sun breathes slowly: its halo, never a flash. */
+@keyframes winter-sun {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+.winter-sun {
+  animation: winter-sun 9s ease-in-out infinite;
+}
+
+.winter-sun > svg {
+  display: block;
+  width: 100%;
+}
+
+/* The penguin on the pond (north) or in the bay (south). It stays put:
+   pinned by its feet (or its waterline) just right of the pond's middle. */
+.winter-glider-skate {
+  top: 62.4%;
+  transform: translate(-50%, -94%);
+}
+
+.winter-glider-swim {
+  top: 62.6%;
+  transform: translate(-50%, -82%);
+}
+
+.winter-glider svg {
+  display: block;
+  width: 100%;
+}
+
+/* --- The southern look ---------------------------------------------------- */
+
+/* December is summer south of the equator: every snow person puts on the
+   sunglasses its file carries hidden (`display="none"` on the group). */
+.scene-stage[data-hemisphere="south"] .wear-shades {
+  display: inline;
+}
+
+/* --- The page and Too Loud ---------------------------------------------- */
+
+html:has(.scene-stage[data-scene="winter"]),
+html:has(.scene-stage[data-scene="winter"]) body {
+  background: #adc2da;
+}
+
+html:has(.scene-stage[data-scene="winter"][data-hemisphere="south"]),
+html:has(.scene-stage[data-scene="winter"][data-hemisphere="south"]) body {
+  background: #dfc07c;
+}
+
+/* Before the Scene mounts, a rough copy of its backdrop, so a reload of a
+   saved square doesn't flash the savanna (see app.html). */
+html[data-scene="winter"]:not(:has(.scene-stage)) body {
+  background: linear-gradient(
+    #2a2c62 0%,
+    #5a5296 30%,
+    #c9a3c4 47%,
+    #cdd8ea 56%,
+    #adc2da 100%
+  );
+}
+
+/* Too Loud: one still, pale veil over the square. Kept dull on purpose.
+   Drawn once, as a still layer, so it never becomes a show. */
+.scene-stage[data-scene="winter"][data-murky="true"] {
+  filter: saturate(0.6) brightness(1.04) blur(1px);
+}
+
+.scene-stage[data-scene="winter"] .too-loud-veil {
+  background: linear-gradient(
+    to top,
+    #eef3f9 0%,
+    #eef3f9 40%,
+    rgb(226 233 244 / 0.8) 100%
+  );
+}
+
+.scene-stage[data-scene="winter"][data-murky="true"] .too-loud-veil {
+  opacity: 0.5;
+}
+
+/* When Creatures run away the freeze and the bolting carry the message, so
+   the veil is only a hint (the veil's own opacity is set in layout.css). */
+.scene-stage[data-scene="winter"][data-scares="true"][data-murky="true"] {
+  filter: saturate(0.88) brightness(1.01);
+}
+
+/* Snow Reader's book and mittens. The twig arms sway on the shoulders
+   (part-arms, rotate -7deg to 7deg); this moves what they hold by the same
+   amount as the twigs' lower ends, so hands, book and arms travel together. */
+@keyframes winter-held {
+  0%,
+  100% {
+    transform: translateX(2.1px) rotate(2.4deg);
+  }
+  50% {
+    transform: translateX(-2.1px) rotate(-2.4deg);
+  }
+}
+
+.creature .part-held {
+  animation: winter-held 2000ms ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow,
+  .winter-sun,
+  .creature .part-held {
+    animation: none;
+  }
+}
